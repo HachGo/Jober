@@ -1,0 +1,7 @@
+# Plan limits (req.md §6, develop.md §11). Change here, no app release needed.
+# free / vip: number of uses per period; omit (null) for unlimited.
+features:
+  resume_tailor:   {period: month, free: 3}     # RES-1, RES-2
+  resume_export:   {period: month, free: 1}     # RES-4 (PDF versions)
+  user_sources:    {period: total, free: 3}     # SRC-2
+  chat_message:    {period: day,   free: 20}    # CHAT-1 (phase 2)
