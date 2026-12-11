@@ -1,0 +1,27 @@
+# Seed sites for the harness eval. Entry points a user or admin would paste, NOT
+# hand-picked list pages: the agent has to find its own way to job postings.
+
+# Internet companies: campus home pages
+https://jobs.bytedance.com/campus
+https://join.qq.com/
+https://zhaopin.meituan.com/web/campus
+https://campus.jd.com/
+https://talent.baidu.com/jobs/list
+https://hr.xiaomi.com/campus
+https://campus.163.com/
+https://campus-talent.alibaba.com/
+https://campus.didiglobal.com/
+
+# Hardware / manufacturing
+https://career.huawei.com/reccampportal/portal5/campus-recruitment.html
+
+# SOE / finance
+https://career.cmbchina.com/
+https://job.10086.cn/
+
+# Platforms
+https://www.iguopin.com/
+
+# University career centres
+https://www.job.sjtu.edu.cn/
+https://career.zju.edu.cn/

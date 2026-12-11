@@ -1,0 +1,16 @@
+{
+ "seed": "https://jobs.bilibili.com/campus",
+ "list_url": "https://jobs.bilibili.com/campus/positions?type=3",
+ "detail_pattern": "^https://jobs\\.bilibili\\.com/campus/positions/\\d+$",
+ "item_sig": "div.space>a.bili-item-card",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.bili-ant-page>li.ant-pagination-next",
+  "total": 83
+ },
+ "template": null
+}

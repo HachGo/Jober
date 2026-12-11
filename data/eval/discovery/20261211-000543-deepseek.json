@@ -1,0 +1,408 @@
+[
+ {
+  "seed": "https://campus.163.com/",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://campus.163.com/app/detail/index?id=4920&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4921&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4858&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4856&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4855&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4922&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4857&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4843&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4842&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4844&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4811&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4815&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4813&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4806&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4807&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4808&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4809&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4810&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4812&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4814&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4805&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4798&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4799&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4800&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4801&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4803&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4793&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4794&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4795&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4796&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4797&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4790&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4791&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4792&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4789&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4935&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4918&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4917&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4853&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4848&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4847&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4846&projectId=103"
+  ],
+  "postings": [
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4920&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "服务端开发工程师（统招统分）",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1. 负责网易云音乐平台/社区/会员/曲库/长音频/广告/风控/社交创新等核心业务的后端研发，或参与 DevOps/微服务/可观测性/Agent工具等中间件平台的技术建设（统招统分）；\n2. 针对高并发场景进行系统调优，包括 JVM 调优、数据库索引优化、缓存设计、接口限流降级策略设计等；\n3. 参与服务稳定性与可观测体系建设，实现服务状态实时监控、故障预警与快速定位；\n4. 关注前沿技术发展，探索 AI 研发方式在开发提效、 业务创新等场景的落地实践，推动团队技术研究和演进。",
+     "requirements": [
+      "本科及以上学历，计算机相关专业，具备扎实的 Java 编程基础，熟练使用 Spring 等常用开发框架，熟悉常用设计模式，有高质量代码追求，具备良好的编程习惯；",
+      "有强烈的技术好奇心与自主学习能力，能快速掌握新技术栈，及时关注和学习业界最新技术；",
+      "良好的沟通能力与团队协作意识，适应敏捷开发模式，能高效完成开发任务；",
+      "熟练使用 AI Coding 工具，具备AI工程意识，理解并熟练掌握SDD（规约驱动开发）研发范式优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1826
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4921&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "iOS开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、参与网易云音乐主App iOS开发工作，包含底层架构、平台基础/社区/商业化等业务；\n2、负责域内技术事项落地，与业务深度结合，促进业务增长和技术能力沉淀；\n3、联动各端完成技术方案设计、功能开发，并持续提升业务场景用户体验；\n4、关注大前端领域前沿技术，并进行预研和业务侧应用。",
+     "requirements": [
+      "本科及以上学历，熟悉iOS相关技术，熟悉客户端研发流程；",
+      "能够进行高质量AI Coding，有Harness/Loop Engineering/SDD 等AI实践案例优先；",
+      "具备良好的团队精神和沟通意识，有严谨的工作作风、良好的抗压能力、较强分析和解决问题的能力；",
+      "关注体验，具备性能分析与调优经验，致力于提供给用户最舒适丝滑的体验，乐于创新，对业务和新技术保持热情；",
+      "有强烈的责任心，具备良好的沟通能力和优秀的团队协作能力，具备攻坚克难的钻研精神。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1680
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4858&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "AI Agent 应用开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责 Agent 产品的大前端交互与应用开发，参与产品从方案设计到开发上线的完整流程。 2、在团队支持下学习并应用任务编排、工具调用、RAG/知识库等 Agent 技术，推动现有业务场景 Agent 化，并持续优化产品效果与体验。",
+     "requirements": [
+      "本科及以上学历，计算机、软件工程等相关专业优先。",
+      "编程和软件工程基础扎实，至少熟悉一门主流语言，如 Java、Python、JavaScript/TypeScript、Swift、Kotlin 等。",
+      "熟悉 Web、iOS、Android、Windows/macOS 中至少一种技术栈及其运行原理，有完整应用开发或从 0 到 1 的项目实践。",
+      "对 LLM 和 Agent 产品开发有兴趣，了解 Prompt、RAG、Tool/Function Calling 等基本概念。",
+      "具有好奇心、自驱力，以及良好的学习、沟通和问题解决能力。",
+      "有 Agent、RAG、MCP/Skill、跨端或全栈项目，以及相关实习、开源或技术分享经历者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1828
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4856&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "大模型算法工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州",
+      "北京"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责公司大语言模型的研发与优化，提高算法准确率和效率；\n2、深入研究大模型预训练，后训练等相关技术，推动公司在人工智能领域的创新发展；\n3、分析业务需求，设计并实现适用于不同场景的算法解决方案；\n4、探索大模型在AI Agent场景中的应用。",
+     "requirements": [
+      "计算机相关专业，硕士及以上学历；",
+      "熟悉深度学习、自然语言处理等领域的基本原理和常用算法；",
+      "善于使用AI coding工具，有好奇心，喜欢尝试AI相关产品；",
+      "掌握Python、C++等编程语言，熟悉模型训练推理框架；",
+      "有较强的学习能力、沟通能力和团队协作精神，能承受工作压力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1573
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4855&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "计算机视觉 / 多模态大模型算法工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州",
+      "北京"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责有道词典笔、有道词典等产品的核心视觉与多模态算法研发，覆盖 OCR、文档解析、图文理解、多模态生成与交互等方向，从技术调研到线上落地全流程负责。 2、负责文档解析与知识抽取：版面结构化提取，表格、公式、图表、手写内容识别，提升复杂学习资料的自动化处理与搜索体验。 3、研究并落地多模态大模型在教育与学习场景下的应用，探索视觉与文本的联合建模、指令微调与数据构建方法；并逐步向多模态 Agent 方向延伸，结合视觉理解、工具调用与任务规划构建智能体能力。 4、研发图像与文档翻译相关算法，包括复杂场景下的文字检测识别、版面分析、排版与字体还原。 5、负责算法的工程化与性能优化，包括模型训练、精度与速度调优、端侧部署，持续提升识别准确率、响应速度与鲁棒性。 6、跟进计算机视觉、多模态与大模型领域的最新进展，结合产品需求做创新应用；团队深度使用 AI 编程工具与 Agent 工作流，鼓励用 AI 重构研发流程本身。 7、积极参与团队技术讨论，协作解决技术难题，推动项目高质量、按期交付；团队所处方向变化快，愿意持续接触新问题、快速切入并推动落地。",
+     "requirements": [
+      "1、硕士及以上学历，人工智能、计算机视觉、多模态学习或相关专业背景。",
+      "2、精通 Python 编程，熟练掌握 PyTorch 等深度学习框架，具备良好的代码风格与工程习惯；善用 AI 编程工具提升研发效率，并能对生成结果做出独立判断。",
+      "3、熟悉主流视觉与多模态算法，了解 Transformer、ViT、OCR、VLM 等模型的结构与训练技巧（预训练 / SFT / 数据构建与清洗）。",
+      "4、具备以下任一方向经验者优先：OCR 与文档解析、公式与手写识别、图像 / 文档翻译、多模态大模型训练与评测、Agent 与工具调用。",
+      "5、有 C++ 开发经验者优先；熟悉端侧 / 移动端推理部署与优化（量化、蒸馏、算子加速、NPU 适配等）者加分。",
+      "6、有相关顶会论文、开源项目或竞赛成绩者加分。",
+      "7、学习欲望强、钻研精神足，能快速理解并应用新技术；动手能力强，能在复杂约束下推进项目落地。",
+      "8、积极主动、责任心强，具备良好的沟通能力与团队协作精神。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 2376
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4844&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "内容极客专项-市场营销",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "这个岗位不是\"写文案的\"，而是基于商品卖点，做打动用户的内容——让用户看完想了解、想买。\n你会做什么\n- 基于商品卖点，提炼用户听得懂、愿意看的表达；\n- 围绕严选核心品类，创作打动用户的内容（商品内容、平台内容等多场景）；\n- 研究目标用户、竞品和评论区反馈，持续打磨内容表达；\n- 参与内容效果复盘，沉淀不同品类的内容模板和爆款规律。",
+     "requirements": [
+      "能把商品卖点翻译成用户语言；",
+      "对小红书/抖音等内容生态敏感，知道\"真种草\"和“像广告”的区别；",
+      "有审美、有文案感，能写出自然、有画面感、有代入感的表达；",
+      "有自己的内容判断，不迷信热点，能解释为什么一个内容会火；",
+      "理解内容最终服务营销目标（拉新、转化、复购）；",
+      "对消费趋势、宠物/家清/居家等场景有观察。",
+      "投递时请附上相关的作品集。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1834
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4810&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "商务合作专员（车载行业）",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责网易云音乐车载 / 智能座舱行业的商务合作拓展、维护与深度经营，建立车企、Tier1等伙伴长期战略合作关系； 2、围绕用户增长、商业化营收核心目标，深度挖掘车企及智能座舱业务诉求，独立策划定制化合作方案、商务谈判、资源对接及全流程落地推进； 3、主动运用AI 工具及 AI 分析能力，开展行业、用户、竞品及业务链路洞察，优化合作策略与业务流程，持续实现业务提效与价值放大； 4、实时跟踪汽车行业、智能座舱、车载文娱赛道政策与市场动态，定期做竞品布局、合作模式及打法拆解分析，输出策略建议与落地应对方案。",
+     "requirements": [
+      "2027届本科及以上学历，传媒、市场营销、商务管理等相关专业优先；对车企、车载生态、智能座舱、车载文娱赛道有基础认知，有车企项目、车载相关实习经历优先；",
+      "拥有良好的沟通表达、跨团队协作能力，思路清晰，善于结构化梳理信息，具备不错的观察能力与独立思考判断力；",
+      "工作主动性强，拥有较强目标意识、抗压能力与责任心，做事注重结果，可以跟进多线程项目，配合团队推进任务落地闭环；",
+      "热爱车载智能化、车载 AI 相关行业，学习接受速度快，乐于钻研行业新技术、新业态，敢于尝试业务创新，愿意长期深耕车联网车载赛道。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1888
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4803&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "产品策划（用户增长）",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、增长策略策划与落地：负责网易云音乐用户增长（含拉新、召回、转化等）相关产品策略的规划与设计，推动增长机制与玩法落地； 2、数据驱动与实验迭代：建立敏锐的数据洞察能力，围绕用户生命周期关键转化指标，设计 AB 实验并持续优化产品链路与增长逻辑； 3、跨团队协同推动：深度协同研发、设计、运营及市场团队，精准把控项目进度与实施质量，确保增长目标的高效达成； 4、行业与用户洞察：持续关注泛娱乐及音乐赛道的用户增长趋势、竞品动态与前沿增长玩法，探索创新的增长场景与模式。",
+     "requirements": [
+      "基本要求：2027届应届毕业生，本科及以上学历，专业不限（计算机、统计学、数学、工业工程、心理学等相关专业优先）；",
+      "增长与数据敏感度：对用户增长与产品设计有浓厚兴趣，具备出色的逻辑思维与数据分析能力，对漏斗转化、A/B 测试、用户生命周期模型等有基础认知与思考；",
+      "用户洞察与产品感觉：热爱泛娱乐/音乐领域，关注互联网流行趋势与创新玩法，能够敏锐捕捉用户真实需求并转化为清晰的产品方案；",
+      "推动力与沟通协作：具备较强的沟通表达能力、跨团队协同能力与执行力，有主人公意识，能够抗压并积极推动项目落地；",
+      "加分项：有知名互联网公司产品策划、用户增长或数据分析实习经验者优先；有增长类项目落地成功案例者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1912
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4792&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "数据采集开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1. 参与网络数据采集系统的设计、开发、维护与优化，完成互联网公开数据的采集、解析、清洗和结构化处理；\n2. 参与爬虫程序的持续运营与迭代，及时发现并解决页面结构变化、接口变化、数据异常等问题，保障数据采集的稳定性和准确性；\n3. 参与爬虫性能及采集策略优化，包括任务调度、请求效率、资源占用、代理策略、异常重试及反爬机制分析等；\n4. 参与 Web / App 数据采集相关技术研究，包括网络协议分析、动态页面解析、接口分析及自动化采集等；\n5. 对采集数据进行基础统计、分析及质量校验，与数据工程、数据分析及业务团队协作，持续提升数据采集系统的有效性和可靠性；\n6. 持续关注数据采集、网络协议、自动化、AI Coding 等相关技术发展，并探索新技术在实际业务场景中的应用。",
+     "requirements": [
+      "2027届本科及以上学历，计算机、软件工程、网络工程、信息安全、人工智能等相关专业；",
+      "具备扎实的计算机基础，熟悉数据结构、算法、操作系统、计算机网络等基础知识；",
+      "熟悉 Python 编程语言，具备良好的代码能力和工程意识；",
+      "了解常见网络数据采集技术，有 Selenium、Scrapy、Playwright 等框架使用经验者优先；",
+      "熟悉 HTTP / HTTPS 等网络协议，能够理解常见 Web 请求、响应、Cookie、Session 等机制；",
+      "了解 HTML、JavaScript、CSS、XPath、正则表达式等 Web 基础技术，能够分析常见网页结构；",
+      "具备较强的问题分析和解决能力，能够针对复杂技术问题主动定位、分析并寻找解决方案；",
+      "对数据采集、网络协议、自动化、逆向分析等技术方向有兴趣，愿意持续深入学习；",
+      "具备良好的沟通协作能力，积极主动、自驱力强，有较强的责任心和执行力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 2068
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4846&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "【博后专项】高性能计算博士后",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "phd",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "研究方向：\n1、开展高性能计算和AI交差课题相关研究；\n2、大规模分布式训练性能优化，如高质量高性能的优化器；\n3、AI神经网络研究，设计低计算量高质量的神经网络；\n4、鼓励发表高水平研究成果。",
+     "requirements": [
+      "获得博士学位不超过三年（含应届），计算机及其他相关理工类专业；",
+      "熟悉ARM64、X86、GPU、NPU体系结构；",
+      "熟悉并行编程框架(MPI/OpenMP/CUDA/OpenCL等)，有高性能计算开发、调优、算法设计开发经验者优先；",
+      "熟悉PyTorch、TensorFlow等框架，对训练框架做过深度优化者优先；",
+      "有较强的独立科研能力与团队合作能力，以第一作者在相关领域发表过高水平论文。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1633
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://campus.163.com/",
+   "list_url": "https://campus.163.com/app/job/position?id=103",
+   "detail_pattern": "^https://campus\\.\\d+\\.com/app/detail/index\\?id=\\d+\\&projectId=\\d+$",
+   "item_sig": "div.p-name>a.f-cp",
+   "item_kind": "click",
+   "learned_from": 4,
+   "click_on": "title",
+   "pager": {
+    "kind": "click",
+    "text": "下一页",
+    "sig": "ul.ant-pagination>li.ant-pagination-next",
+    "total": null
+   }
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 18618,
+  "seconds": 423.2,
+  "listed": 44,
+  "list_pages": 5,
+  "stated_total": null,
+  "pager": "click",
+  "valid_count": 10
+ }
+]

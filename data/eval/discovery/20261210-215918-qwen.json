@@ -1,0 +1,40 @@
+[
+ {
+  "seed": "https://jobs.bytedance.com/campus",
+  "mode": "agent",
+  "status": "failed",
+  "summary": "llm error: HTTP 400: {\"error\":{\"message\":\"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\"type\":\"Arrearage\",\"param\":null,\"code\":\"Arrearage\"},\"id\":\"chatcmpl-7ffbf406-1b3a-94cc-88b6-de52b26705ce\",\"request_id\":\"7ffbf406",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [],
+   "tokens": 0,
+   "llm_calls": 0,
+   "stop_reason": "llm error: HTTP 400: {\"error\":{\"message\":\"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\"type\":\"Arrearage\",\"param\":null,\"code\":\"Arrearage\"},\"id\":\"chatcmpl-7ffbf406-1b3a-94cc-88b6-de52b26705ce\",\"request_id\":\"7ffbf406"
+  },
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 13.5,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://jobs.bytedance.com/campus/position",
+  "mode": "agent",
+  "status": "failed",
+  "summary": "llm error: HTTP 400: {\"error\":{\"message\":\"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\"type\":\"Arrearage\",\"param\":null,\"code\":\"Arrearage\"},\"id\":\"chatcmpl-432dafe6-4070-9637-99f7-b6540b1d66f9\",\"request_id\":\"432dafe6",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [],
+   "tokens": 0,
+   "llm_calls": 0,
+   "stop_reason": "llm error: HTTP 400: {\"error\":{\"message\":\"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\"type\":\"Arrearage\",\"param\":null,\"code\":\"Arrearage\"},\"id\":\"chatcmpl-432dafe6-4070-9637-99f7-b6540b1d66f9\",\"request_id\":\"432dafe6"
+  },
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 10.1,
+  "valid_count": 0
+ }
+]

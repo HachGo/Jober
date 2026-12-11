@@ -1,0 +1,16 @@
+{
+ "seed": "https://zhaopin.meituan.com/web/campus",
+ "list_url": "https://zhaopin.meituan.com/web/campus",
+ "detail_pattern": "^https://zhaopin\\.meituan\\.com/web/position/detail\\?jobUnionId=\\d+\\&highlightType=campus$",
+ "item_sig": "div.postion_list_wrapper>div.position_list_item.cursor_pointer",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "2",
+  "sig": "li.mtd-pagination-item>button.mtd-button.mtd-button-ghost",
+  "total": null
+ },
+ "template": null
+}

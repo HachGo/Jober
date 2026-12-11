@@ -1,0 +1,433 @@
+[
+ {
+  "seed": "https://jobs.bytedance.com/campus",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "Opened https://jobs.bytedance.com/campus/position, which lists individual postings each with its own /campus/position/<id>/detail URL. Collected 5 postings (4 internships + 1 2027届 campus full-time role). inspect_job confirmed two of them are single job postings with title, city, type and requirements.",
+  "found": [
+   "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+   "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+   "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+   "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+   "https://jobs.bytedance.com/campus/position/7628894203847117109/detail"
+  ],
+  "postings": [
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "社交策略运营实习生 - 抖音社交与互动",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：抖音社交与互动团队服务于抖音连接人与人的愿景，希望为用户提供更好的社交、创作体验，以拓宽抖音的使用场景，成为更多人打开和使用抖音的新理由，提升抖音的用户规模。我们是一支有朝气、背景多元的团队，致力为用户提供最佳的产品体验，热衷听取用户声音和反馈，也运用科学严谨的分析方法，仔细衡量我们的工作成果。抖音社交与互动欢迎你的加入，和我们一起做有挑战的事情。\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、深度参与抖音社交资产（表情、气泡、精灵装扮等）的内容运营与资源上新，支持IP联动、主题活动等项目落地，对资源使用与运营效果负责；\n2、支持火花、火人等社交互动玩法的策略运营，参与玩法内容池建设、效果评测与用户反馈收集，协助沉淀IP形象设定与玩法资源库；\n3、协助采集并解读线上数据，开展用户调研，深入私信、群聊等社交场景挖掘用户需求，为运营策略优化提供数据支撑；\n4、支持内容传播与活动运营的横向工作，包括官号文案撰写、社群管理、热点话题策划及基础数据分析等。",
+     "requirements": [
+      "本科及以上学历在读，专业不限；",
+      "每周可到岗4天以上，实习期不少于3个月；",
+      "对内容、社交、直播等产品有浓厚兴趣，深度使用抖音、微信、QQ、Soul等主流社交产品，网感好、有用户意识；",
+      "具备较强的逻辑思维与沟通协调能力，责任心强，能够高效支持跨团队协作与多线任务推进；",
+      "具备基础的数据分析能力，熟练使用Excel，了解SQL、Python或其他数据分析工具者优先；",
+      "学习能力强，能快速拓展知识与能力边界，有内容运营、用户运营、活动运营或社群、自媒体运营相关实习及项目经历者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "社交策略运营实习生 - 抖音社交与互动 - 字节跳动",
+    "error": null,
+    "tokens": 1808
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "印尼商家商品策略运营实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、协助策略团队展开Fashion行业商家商品的经营研究工作，包括行业的趋势分析、商家运营动作分析、商家商品策略下钻、数据收集整理与解读、业务指标的下钻分析等；\n2、结合对市场营销、电商生态的理解，深度参与业务执行，包括协助电商商家端、行业端沟通，协助部门进行信息梳理、项目跟进和其他日常运营；\n3、基于对业务全貌、电商活动玩法的深入了解，与策略、运营、市场等团队并肩作战，共同推动重点业务开展。",
+     "requirements": [
+      "本科及以上学历在读；",
+      "有相关研究、电商商家商品策略的实习经验优先；",
+      "有基础的数据分析和整理能力，必须熟练Excel公式应用和可视化图表等，能使用SQL、Python、Tableau等更佳；",
+      "有扎实的项目管理能力，包括跨团队协作和沟通、信息整理汇总、结构化提炼总结、清晰有逻辑的表达和写作；",
+      "英语可作为工作语言。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "印尼商家商品策略运营实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1650
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、结合内容特性，制定各行业的完整运营方案，根据消费电子行业的特性、发展阶段及竞争趋势制定行业策略及商家的发展运营策略；\n2、对3C消费电子等行业有较高兴趣且具备一定了解，有较强的好奇心和快速学习的能力；\n3、了解短视频和直播流量规律，关注内容电商的玩法；\n4、善于主动学习、积极与商家沟通，了解商家痛点、解决商家日常运营问题；\n5、根据商家运营策略和销售规划有针对性地配合平台政策、项目玩法来提升商家销售。",
+     "requirements": [
+      "本科及以上学历在读，电子商务等相关专业优先；",
+      "聪明、学习能力强、有独立解决问题的能力；",
+      "关注自媒体KOL，对内容电商有一定了解；",
+      "能够支持实习6个月以上。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1571
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。我们的工作内容包括大规模推荐算法的优化、复杂约束的优化问题的解决、多模态大模型的落地，并着力研究下一代AI Search和Chatbot的核心研发技术，包括不限于Multi-Agent、Agentic RL、Harness、Loop Engineering，探索强化学习在大模型时代的新范式。在这里，你可以深入钻研机器学习算法的改进和优化，探索前沿的技术；可以感受不同文化的碰撞，激发认知；可以通过对产品和内容生态的深度分析，影响产品未来的发展方向。\n1、负责国际化短视频中图文场景的算法工作，共同搭建业界领先的推荐系统，为用户提供一流的产品体验；\n2、深度结合机器学习技术和各场景业务（内容消费，社交，推送，关注等），优化模型和策略，持续提升推荐效果；\n3、应用先进的机器学习技术解决各种在线/离线，大数据量/小数据量，长期/短期信号等不同场景遇到的各种挑战，包括标签缺失，反馈周期长，收敛速度慢，信号相关性弱等；\n4、和产品以及运营团队紧密合作，对用户、作者的行为做深入的理解和分析，制定针对性的算法策略促进生态良性发展。",
+     "requirements": [
+      "2027届获得硕士及以上学位，计算机相关专业；",
+      "具备优秀的编码能力，扎实的数据结构和算法功底；",
+      "优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；",
+      "对技术有热情，有良好的沟通表达能力和团队精神；",
+      "熟悉机器学习、自然语言处理、数据挖掘中一项或多项，对推荐系统、计算广告、搜索引擎相关领域有经验者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法 - 字节跳动",
+    "error": null,
+    "tokens": 1819
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7628894203847117109/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "抖音多业务场景的大模型训练与应用-抖音AI",
+     "job_type": "intern",
+     "cities": [
+      "北京"
+     ],
+     "degree": "phd",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "团队介绍：抖音AI团队主要负责抖音项目以及团队内的AI落地相关基础建设工作。我们的职责是用前沿的AI技术去赋能抖音应用以及抖音团队。团队主要负责抖音AI基础建设，包括但不限于模型训练、Agent相关的工程链路开发、通用Agent工具抽象以及AI Native的各类产品开发工作。课题介绍：抖音研发团队，负责抖音短视频、直播、中长视频、搜索、图文、音乐、社交通讯、医疗等业务技术开发，以及字节跳动旗下产品的客服平台、业务安全、用户增长、用户体验、抖音账号、AI技术研究与赋能等中台团队的研发工作。本次课题共涉及5个方向：1、用户体验：抖音场景下的端侧大模型架构与推理加速体系研究；2、抖音直播：迭代3D生成大模型，优化数据、编码和模型架构，提升3D资产生成效率和品质；3、汽水音乐：聚焦音乐生成大模型的核心算法研究与优化，旨在攻克上述技术瓶颈，提升AI音乐创作的质量、可控性与创新性，赋能短视频配乐、虚拟偶像等多元应用场景；4、AI技术研究与赋能：随着大模型在代码生成与软件开发中的应用不断深化，构建端到端AI Coding模型已成为提升研发效率的关键方向。本课题聚焦从数据构建、模型训练（SFT/RL）、到推理部署的全链路优化，探索从需求理解，代码生成与修复，与功能上线的一体化建模方法。重点解决领域知识注入、大规模SFT训练、Agentic RL等问题，推动AI在抖音等真实业务研发场景中的规模化落地；5、小荷健康：围绕问诊、工具调用、科普与病例分析，提升医疗大模型任务规划与推理能力，保证结果准确稳定可用。",
+     "requirements": [
+      "2027届及以后毕业，博士在读，计算机、软件工程、人工智能等相关专业背景",
+      "优秀的问题分析与解决能力，能够深入解决大模型训练及应用中的复杂问题",
+      "具备数据构建、指令微调及模型开发经验",
+      "熟悉大模型相关技术，掌握相关训练推理框架，对大模型预训练、指令微调、Agent训练，RL等方向有深入研究和实践",
+      "加分项：熟悉代码领域，熟悉Agent训练和Agentic RL训练，熟悉MoE模型训练者优先",
+      "加分项：以第一作者在ICML、ICLR、NeurIPS、ACL、ICSE、FSE等顶级学术会议发表过高影响力研究成果者优先",
+      "加分项：在ACM/ICPC、NOI/IOI、Kaggle等编程或AI竞赛中获奖者优先",
+      "加分项：主导或参与过具有广泛影响力的AI开源或闭源项目者优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "【实习】抖音多业务场景的大模型训练与应用-抖音AI - 字节跳动",
+    "error": null,
+    "tokens": 2658
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "open_url",
+     "args": {
+      "url": "https://jobs.bytedance.com/campus/position"
+     },
+     "thought": "The campus home page has a \"职位\" link to the position list. I'll open it directly to reach the job list.",
+     "result": "RESULT: navigated\n\nURL: https://jobs.bytedance.com/campus/position\nTITLE: 字节跳动校园招聘\n\nVISIBLE TEXT (6985 chars, first 2500):\n首页\n技术人才项目\n职位\n招聘动态\n产品与技术\n成长与回报\n社会招聘\n登录\n输入城市或职位进行搜索\n搜索职位\n筛选 清除\n招聘项目\n实习 前沿技术领域人才实习招聘\nSeed大模型人才实习招聘\n日常实习 项目说明\nByteIntern 项目说明\n正式 Seed大模型人才校招\n2027届校园招聘\n2027届前沿技术领域人才校招\n职位类别\n研发\n运营\n产品\n职能 / 支持\n设计\n销售\n市场\n游戏策划\n工作地点\n北京\n上海\n深圳\n杭州\n广州\n成都\n西安\n更多 搜索\n开启新的工作（6372）\n社交策略运营实习生 - 抖音社交与互动\n深圳\n实习\n运营\n日常实习\n职位 ID：A10258A\n团队介绍：抖音社交与互动团队服务于抖音连接人与人的愿景，希望为用户提供更好的社交、创作体验，以拓宽抖音的使用场景，成为更多人打开和使用抖音的新理由，提升抖音的用户规模。我们是一支有朝气、背景多元的团队，致力为用户提供最佳的产品体验，热衷听取用户声音和反馈，也运用科学严谨的分析方法，仔细衡量我们的工作成果。抖音社交与互动欢迎你的加入，和我们一起做有挑战的事情。\n日常实习",
+     "tokens": 3598,
+     "seconds": 9.0
+    },
+    {
+     "n": 2,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       39,
+       40,
+       41,
+       42,
+       43
+      ]
+     },
+     "thought": "Elements 39-43 are individual job postings (title + city + type + ID) each with a /detail URL. Collecting 5 of them.",
+     "result": "Collected so far: 5 (target 5).\n- '社交策略运营实习生 - 抖音社交与互动 | 深圳实习运营日常实习职位 ID：A10258A | 团队' -> https://jobs.bytedance.com/campus/position/7716808470288566533/detail\n- '印尼商家商品策略运营实习生 - TikTok Shop | 深圳实习运营日常实习职位 ID：A131' -> https://jobs.bytedance.com/campus/position/7715365673125988613/detail\n- '菲律宾3C行业商家运营支持实习生 - TikTok Shop | 深圳实习运营日常实习职位 ID：A' -> https://jobs.bytedance.com/campus/position/7714635577396513077/detail\n- '图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法 | 北京、上海正式' -> https://jobs.bytedance.com/campus/position/7668648217572182325/detail\n- '【实习】抖音多业务场景的大模型训练与应用-抖音AI | 北京实习研发 - 算法前沿技术领域人才实习招' -",
+     "tokens": 4553,
+     "seconds": 1.7
+    },
+    {
+     "n": 3,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://jobs.bytedance.com/campus/position/7716808470288566533/detail"
+     },
+     "thought": "Verify the first collected URL opens a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='字节跳动' title='社交策略运营实习生 - 抖音社交与互动' type=intern cities=['深圳'] deadline=None confidence=0.95\nrequirements: 6 items; page text 1258 chars",
+     "tokens": 4945,
+     "seconds": 17.1
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail"
+     },
+     "thought": "Verify a second URL (the 2027届 campus algorithm role) is a single posting.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='字节跳动' title='图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法' type=fulltime cities=['北京', '上海'] deadline=None confidence=0.95\nrequirements: 5 items; page text 1367 chars",
+     "tokens": 5114,
+     "seconds": 17.8
+    },
+    {
+     "n": 5,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "Opened https://jobs.bytedance.com/campus/position, which lists individual postings each with its own /campus/position/<id>/detail URL. Collected 5 postings (4 internships + 1 2027届 campus full-time role). inspect_job confirmed two of them are single job postings with title, city, type and requirements."
+     },
+     "thought": "Collected 5 individual campus/internship job posting URLs from the ByteDance campus position list and verified two of them with inspect_job.",
+     "result": "Finished.",
+     "tokens": 5371,
+     "seconds": 1.3
+    }
+   ],
+   "tokens": 23581,
+   "llm_calls": 5,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://jobs.bytedance.com/campus",
+   "list_url": "https://jobs.bytedance.com/campus/position",
+   "detail_pattern": "^https://jobs\\.bytedance\\.com/campus/position/\\d+/detail$",
+   "item_sig": "div.listItems__1q9i5>a",
+   "item_kind": "link",
+   "learned_from": 5
+  },
+  "nav_tokens": 23581,
+  "extract_tokens": 9506,
+  "seconds": 93.9,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://jobs.bytedance.com/campus/position",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+   "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+   "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+   "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+   "https://jobs.bytedance.com/campus/position/7628894203847117109/detail"
+  ],
+  "postings": [
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "社交策略运营实习生 - 抖音社交与互动",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：抖音社交与互动团队服务于抖音连接人与人的愿景，希望为用户提供更好的社交、创作体验，以拓宽抖音的使用场景，成为更多人打开和使用抖音的新理由，提升抖音的用户规模。我们是一支有朝气、背景多元的团队，致力为用户提供最佳的产品体验，热衷听取用户声音和反馈，也运用科学严谨的分析方法，仔细衡量我们的工作成果。抖音社交与互动欢迎你的加入，和我们一起做有挑战的事情。\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、深度参与抖音社交资产（表情、气泡、精灵装扮等）的内容运营与资源上新，支持IP联动、主题活动等项目落地，对资源使用与运营效果负责；\n2、支持火花、火人等社交互动玩法的策略运营，参与玩法内容池建设、效果评测与用户反馈收集，协助沉淀IP形象设定与玩法资源库；\n3、协助采集并解读线上数据，开展用户调研，深入私信、群聊等社交场景挖掘用户需求，为运营策略优化提供数据支撑；\n4、支持内容传播与活动运营的横向工作，包括官号文案撰写、社群管理、热点话题策划及基础数据分析等。",
+     "requirements": [
+      "本科及以上学历在读，专业不限；",
+      "每周可到岗4天以上，实习期不少于3个月；",
+      "对内容、社交、直播等产品有浓厚兴趣，深度使用抖音、微信、QQ、Soul等主流社交产品，网感好、有用户意识；",
+      "具备较强的逻辑思维与沟通协调能力，责任心强，能够高效支持跨团队协作与多线任务推进；",
+      "具备基础的数据分析能力，熟练使用Excel，了解SQL、Python或其他数据分析工具者优先；",
+      "学习能力强，能快速拓展知识与能力边界，有内容运营、用户运营、活动运营或社群、自媒体运营相关实习及项目经历者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "社交策略运营实习生 - 抖音社交与互动 - 字节跳动",
+    "error": null,
+    "tokens": 1808
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "印尼商家商品策略运营实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、协助策略团队展开Fashion行业商家商品的经营研究工作，包括行业的趋势分析、商家运营动作分析、商家商品策略下钻、数据收集整理与解读、业务指标的下钻分析等；\n2、结合对市场营销、电商生态的理解，深度参与业务执行，包括协助电商商家端、行业端沟通，协助部门进行信息梳理、项目跟进和其他日常运营；\n3、基于对业务全貌、电商活动玩法的深入了解，与策略、运营、市场等团队并肩作战，共同推动重点业务开展。",
+     "requirements": [
+      "本科及以上学历在读；",
+      "有相关研究、电商商家商品策略的实习经验优先；",
+      "有基础的数据分析和整理能力，必须熟练Excel公式应用和可视化图表等，能使用SQL、Python、Tableau等更佳；",
+      "有扎实的项目管理能力，包括跨团队协作和沟通、信息整理汇总、结构化提炼总结、清晰有逻辑的表达和写作；",
+      "英语可作为工作语言。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "印尼商家商品策略运营实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1650
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、结合内容特性，制定各行业的完整运营方案，根据消费电子行业的特性、发展阶段及竞争趋势制定行业策略及商家的发展运营策略；\n2、对3C消费电子等行业有较高兴趣且具备一定了解，有较强的好奇心和快速学习的能力；\n3、了解短视频和直播流量规律，关注内容电商的玩法；\n4、善于主动学习、积极与商家沟通，了解商家痛点、解决商家日常运营问题；\n5、根据商家运营策略和销售规划有针对性地配合平台政策、项目玩法来提升商家销售。",
+     "requirements": [
+      "本科及以上学历在读，电子商务等相关专业优先；",
+      "聪明、学习能力强、有独立解决问题的能力；",
+      "关注自媒体KOL，对内容电商有一定了解；",
+      "能够支持实习6个月以上。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1571
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。我们的工作内容包括大规模推荐算法的优化、复杂约束的优化问题的解决、多模态大模型的落地，并着力研究下一代AI Search和Chatbot的核心研发技术，包括不限于Multi-Agent、Agentic RL、Harness、Loop Engineering，探索强化学习在大模型时代的新范式。在这里，你可以深入钻研机器学习算法的改进和优化，探索前沿的技术；可以感受不同文化的碰撞，激发认知；可以通过对产品和内容生态的深度分析，影响产品未来的发展方向。1、负责国际化短视频中图文场景的算法工作，共同搭建业界领先的推荐系统，为用户提供一流的产品体验；2、深度结合机器学习技术和各场景业务（内容消费，社交，推送，关注等），优化模型和策略，持续提升推荐效果；3、应用先进的机器学习技术解决各种在线/离线，大数据量/小数据量，长期/短期信号等不同场景遇到的各种挑战，包括标签缺失，反馈周期长，收敛速度慢，信号相关性弱等；4、和产品以及运营团队紧密合作，对用户、作者的行为做深入的理解和分析，制定针对性的算法策略促进生态良性发展。",
+     "requirements": [
+      "2027届获得硕士及以上学位，计算机相关专业；",
+      "具备优秀的编码能力，扎实的数据结构和算法功底；",
+      "优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；",
+      "对技术有热情，有良好的沟通表达能力和团队精神；",
+      "熟悉机器学习、自然语言处理、数据挖掘中一项或多项，对推荐系统、计算广告、搜索引擎相关领域有经验者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法 - 字节跳动",
+    "error": null,
+    "tokens": 1811
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7628894203847117109/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "抖音多业务场景的大模型训练与应用-抖音AI",
+     "job_type": "intern",
+     "cities": [
+      "北京"
+     ],
+     "degree": "phd",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：抖音AI团队主要负责抖音项目以及团队内的AI落地相关基础建设工作。我们的职责是用前沿的AI技术去赋能抖音应用以及抖音团队。团队主要负责抖音AI基础建设，包括但不限于模型训练、Agent相关的工程链路开发、通用Agent工具抽象以及AI Native的各类产品开发工作。课题介绍：抖音研发团队，负责抖音短视频、直播、中长视频、搜索、图文、音乐、社交通讯、医疗等业务技术开发，以及字节跳动旗下产品的客服平台、业务安全、用户增长、用户体验、抖音账号、AI技术研究与赋能等中台团队的研发工作。本次课题共涉及5个方向：1、用户体验：抖音场景下的端侧大模型架构与推理加速体系研究；2、抖音直播：迭代3D生成大模型，优化数据、编码和模型架构，提升3D资产生成效率和品质；3、汽水音乐：聚焦音乐生成大模型的核心算法研究与优化，旨在攻克上述技术瓶颈，提升AI音乐创作的质量、可控性与创新性，赋能短视频配乐、虚拟偶像等多元应用场景；4、AI技术研究与赋能：随着大模型在代码生成与软件开发中的应用不断深化，构建端到端AI Coding模型已成为提升研发效率的关键方向。本课题聚焦从数据构建、模型训练（SFT/RL）、到推理部署的全链路优化，探索从需求理解，代码生成与修复，与功能上线的一体化建模方法。重点解决领域知识注入、大规模SFT训练、Agentic RL等问题，推动AI在抖音等真实业务研发场景中的规模化落地；5、小荷健康：围绕问诊、工具调用、科普与病例分析，提升医疗大模型任务规划与推理能力，保证结果准确稳定可用。",
+     "requirements": [
+      "2027届及以后毕业，博士在读，计算机、软件工程、人工智能等相关专业背景",
+      "优秀的问题分析与解决能力，能够深入解决大模型训练及应用中的复杂问题",
+      "具备数据构建、指令微调及模型开发经验",
+      "熟悉大模型相关技术，掌握相关训练推理框架，对大模型预训练、指令微调、Agent训练，RL等方向有深入研究和实践",
+      "加分项：熟悉代码领域，熟悉Agent训练和Agentic RL训练，熟悉MoE模型训练者优先",
+      "加分项：以第一作者在ICML、ICLR、NeurIPS、ACL、ICSE、FSE等顶级学术会议发表过高影响力研究成果者优先",
+      "加分项：在ACM/ICPC、NOI/IOI、Kaggle等编程或AI竞赛中获奖者优先",
+      "加分项：主导或参与过具有广泛影响力的AI开源或闭源项目者优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "【实习】抖音多业务场景的大模型训练与应用-抖音AI - 字节跳动",
+    "error": null,
+    "tokens": 2658
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://jobs.bytedance.com/campus",
+   "list_url": "https://jobs.bytedance.com/campus/position",
+   "detail_pattern": "^https://jobs\\.bytedance\\.com/campus/position/\\d+/detail$",
+   "item_sig": "div.listItems__1q9i5>a",
+   "item_kind": "link",
+   "learned_from": 5
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 9498,
+  "seconds": 75.8,
+  "valid_count": 5
+ }
+]

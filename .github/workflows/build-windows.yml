@@ -1,0 +1,122 @@
+name: Build Windows
+
+# Builds the Tauri desktop app (apps/desktop) for Windows x64:
+#   - job_get_<version>_x64-setup.exe    NSIS installer (per-user, no admin needed)
+#   - job_get_<version>_x64_zh-CN.msi    MSI installer (per-machine, for IT installs)
+#   - job_get_<version>_x64_portable.exe the app itself, runs without installing
+#                                        (needs WebView2, built into Windows 10/11)
+#
+# Push a tag like v0.2.0  -> all three attached to a DRAFT GitHub Release.
+# Run manually (Actions tab -> Build Windows -> Run workflow) -> all three as artifacts.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write # create the draft release and upload assets
+
+concurrency:
+  group: build-windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      # Production API base URL, e.g. https://api.example.com/v1. Set it under
+      # Settings -> Secrets and variables -> Actions -> Variables. Empty = localhost (dev).
+      VITE_API_URL: ${{ vars.VITE_API_URL }}
+    defaults:
+      run:
+        working-directory: apps/desktop
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: apps/desktop/pnpm-lock.yaml
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: apps/desktop/src-tauri -> target
+          shared-key: windows-release
+
+      - name: Install frontend dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Set release version and API origin
+        id: prep
+        shell: bash
+        run: |
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            export RELEASE_VERSION="${GITHUB_REF_NAME#v}"
+          fi
+          node scripts/ci-prepare-tauri.mjs
+          echo "version=$(node -p "require('./src-tauri/tauri.conf.json').version")" >> "$GITHUB_OUTPUT"
+
+      # Tag push: build and attach the installers to a draft release.
+      - name: Build and create draft release
+        if: github.ref_type == 'tag'
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: apps/desktop
+          tauriScript: pnpm tauri
+          tagName: ${{ github.ref_name }}
+          releaseName: job_get ${{ github.ref_name }}
+          releaseBody: |
+            Windows x64 builds of job_get ${{ github.ref_name }}.
+            - `*-setup.exe`: recommended installer, installs for the current user (no admin)
+            - `*.msi`: installer for managed / IT installs (needs admin)
+            - `*_portable.exe`: runs without installing (needs WebView2, built into Windows 10/11)
+          releaseDraft: true
+          prerelease: false
+
+      # Manual run: build only.
+      - name: Build
+        if: github.ref_type != 'tag'
+        uses: tauri-apps/tauri-action@v0
+        with:
+          projectPath: apps/desktop
+          tauriScript: pnpm tauri
+
+      - name: Package portable exe
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem src-tauri/target/release -Filter *.exe -File | Select-Object -First 1
+          if (-not $exe) { throw "no app .exe found in src-tauri/target/release" }
+          New-Item -ItemType Directory -Force out | Out-Null
+          Copy-Item $exe.FullName "out/job_get_${{ steps.prep.outputs.version }}_x64_portable.exe"
+          Copy-Item src-tauri/target/release/bundle/nsis/*-setup.exe out/
+          Copy-Item src-tauri/target/release/bundle/msi/*.msi out/
+          Get-ChildItem out | Format-Table Name, Length
+
+      - name: Attach portable exe to the draft release
+        if: github.ref_type == 'tag'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "$GITHUB_REF_NAME" out/*_portable.exe --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: job_get-windows-${{ steps.prep.outputs.version }}-run${{ github.run_number }}
+          path: apps/desktop/out/*
+          if-no-files-found: error
+          retention-days: 14

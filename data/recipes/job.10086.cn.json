@@ -1,0 +1,16 @@
+{
+ "seed": "https://job.10086.cn/",
+ "list_url": "https://job.10086.cn/",
+ "detail_pattern": null,
+ "item_sig": "div.box>a",
+ "item_kind": "click",
+ "learned_from": 4,
+ "click_on": "title",
+ "pager": {
+  "kind": "none",
+  "text": null,
+  "sig": null,
+  "total": null
+ },
+ "template": null
+}

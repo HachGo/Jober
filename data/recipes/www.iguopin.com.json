@@ -1,0 +1,16 @@
+{
+ "seed": "https://www.iguopin.com/",
+ "list_url": "https://www.iguopin.com/job/list",
+ "detail_pattern": "^https://www\\.iguopin\\.com/job/detail\\?id=\\d+$",
+ "item_sig": "div.job-card>div.job-left",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.ant-pagination>li.ant-pagination-next",
+  "total": null
+ },
+ "template": null
+}

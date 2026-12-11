@@ -1,0 +1,35 @@
+{
+ "seed": "https://join.qq.com/",
+ "list_url": "https://join.qq.com/post.html",
+ "detail_pattern": "^https://join\\.qq\\.com/post_detail\\.html\\?postid=\\d+$",
+ "item_sig": "ul.post_list>li.post_box",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "2",
+  "sig": "ul.el-pager>li.number",
+  "total": 987
+ },
+ "template": {
+  "url": "https://join.qq.com/post_detail.html?postid={}",
+  "field": "postId",
+  "keys": [
+   "bgs",
+   "groupTag",
+   "id",
+   "position",
+   "positionFamily",
+   "positionSource",
+   "positionTitle",
+   "positionUrl",
+   "postId",
+   "projectId",
+   "projectName",
+   "recruitLabelName",
+   "workCities"
+  ],
+  "params": {}
+ }
+}

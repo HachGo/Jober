@@ -1,0 +1,16 @@
+{
+ "seed": "https://campus-talent.alibaba.com/",
+ "list_url": "https://campus-talent.alibaba.com/campus/position?batchId=100000760001",
+ "detail_pattern": "^https://campus\\-talent\\.alibaba\\.com/campus/position/\\d+\\?deptCodes=$",
+ "item_sig": "div.PositionListCard--pcPositionListCard--cdsEg95>a.PositionListCard--linkContainer--zGIc15D",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页，当前第1页",
+  "sig": "div.next-pagination-pages>button.next-btn.next-medium",
+  "total": 455
+ },
+ "template": null
+}

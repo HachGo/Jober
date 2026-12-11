@@ -1,0 +1,2961 @@
+[
+ {
+  "seed": "https://jobs.bytedance.com/campus",
+  "mode": "agent",
+  "status": "error",
+  "summary": "ValidationError: 1 validation error for JobExtraction\ngrad_years.1\n  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev",
+  "found": [
+   "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+   "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+   "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+   "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+   "https://jobs.bytedance.com/campus/position/7628894203847117109/detail"
+  ],
+  "postings": [
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "社交策略运营实习生 - 抖音社交与互动",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：抖音社交与互动团队服务于抖音连接人与人的愿景，希望为用户提供更好的社交、创作体验，以拓宽抖音的使用场景，成为更多人打开和使用抖音的新理由，提升抖音的用户规模。我们是一支有朝气、背景多元的团队，致力为用户提供最佳的产品体验，热衷听取用户声音和反馈，也运用科学严谨的分析方法，仔细衡量我们的工作成果。抖音社交与互动欢迎你的加入，和我们一起做有挑战的事情。\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、深度参与抖音社交资产（表情、气泡、精灵装扮等）的内容运营与资源上新，支持IP联动、主题活动等项目落地，对资源使用与运营效果负责；\n2、支持火花、火人等社交互动玩法的策略运营，参与玩法内容池建设、效果评测与用户反馈收集，协助沉淀IP形象设定与玩法资源库；\n3、协助采集并解读线上数据，开展用户调研，深入私信、群聊等社交场景挖掘用户需求，为运营策略优化提供数据支撑；\n4、支持内容传播与活动运营的横向工作，包括官号文案撰写、社群管理、热点话题策划及基础数据分析等。",
+     "requirements": [
+      "本科及以上学历在读，专业不限；",
+      "每周可到岗4天以上，实习期不少于3个月；",
+      "对内容、社交、直播等产品有浓厚兴趣，深度使用抖音、微信、QQ、Soul等主流社交产品，网感好、有用户意识；",
+      "具备较强的逻辑思维与沟通协调能力，责任心强，能够高效支持跨团队协作与多线任务推进；",
+      "具备基础的数据分析能力，熟练使用Excel，了解SQL、Python或其他数据分析工具者优先；",
+      "学习能力强，能快速拓展知识与能力边界，有内容运营、用户运营、活动运营或社群、自媒体运营相关实习及项目经历者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "社交策略运营实习生 - 抖音社交与互动 - 字节跳动",
+    "error": null,
+    "tokens": 1808
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "印尼商家商品策略运营实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、协助策略团队展开Fashion行业商家商品的经营研究工作，包括行业的趋势分析、商家运营动作分析、商家商品策略下钻、数据收集整理与解读、业务指标的下钻分析等；\n2、结合对市场营销、电商生态的理解，深度参与业务执行，包括协助电商商家端、行业端沟通，协助部门进行信息梳理、项目跟进和其他日常运营；\n3、基于对业务全貌、电商活动玩法的深入了解，与策略、运营、市场等团队并肩作战，共同推动重点业务开展。",
+     "requirements": [
+      "本科及以上学历在读；",
+      "有相关研究、电商商家商品策略的实习经验优先；",
+      "有基础的数据分析和整理能力，必须熟练Excel公式应用和可视化图表等，能使用SQL、Python、Tableau等更佳；",
+      "有扎实的项目管理能力，包括跨团队协作和沟通、信息整理汇总、结构化提炼总结、清晰有逻辑的表达和写作；",
+      "英语可作为工作语言。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "印尼商家商品策略运营实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1650
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、结合内容特性，制定各行业的完整运营方案，根据消费电子行业的特性、发展阶段及竞争趋势制定行业策略及商家的发展运营策略；\n2、对3C消费电子等行业有较高兴趣且具备一定了解，有较强的好奇心和快速学习的能力；\n3、了解短视频和直播流量规律，关注内容电商的玩法；\n4、善于主动学习、积极与商家沟通，了解商家痛点、解决商家日常运营问题；\n5、根据商家运营策略和销售规划有针对性地配合平台政策、项目玩法来提升商家销售。",
+     "requirements": [
+      "本科及以上学历在读，电子商务等相关专业优先；",
+      "聪明、学习能力强、有独立解决问题的能力；",
+      "关注自媒体KOL，对内容电商有一定了解；",
+      "能够支持实习6个月以上。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1571
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。我们的工作内容包括大规模推荐算法的优化、复杂约束的优化问题的解决、多模态大模型的落地，并着力研究下一代AI Search和Chatbot的核心研发技术，包括不限于Multi-Agent、Agentic RL、Harness、Loop Engineering，探索强化学习在大模型时代的新范式。在这里，你可以深入钻研机器学习算法的改进和优化，探索前沿的技术；可以感受不同文化的碰撞，激发认知；可以通过对产品和内容生态的深度分析，影响产品未来的发展方向。\n1、负责国际化短视频中图文场景的算法工作，共同搭建业界领先的推荐系统，为用户提供一流的产品体验；\n2、深度结合机器学习技术和各场景业务（内容消费，社交，推送，关注等），优化模型和策略，持续提升推荐效果；\n3、应用先进的机器学习技术解决各种在线/离线，大数据量/小数据量，长期/短期信号等不同场景遇到的各种挑战，包括标签缺失，反馈周期长，收敛速度慢，信号相关性弱等；\n4、和产品以及运营团队紧密合作，对用户、作者的行为做深入的理解和分析，制定针对性的算法策略促进生态良性发展。",
+     "requirements": [
+      "2027届获得硕士及以上学位，计算机相关专业；",
+      "具备优秀的编码能力，扎实的数据结构和算法功底；",
+      "优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；",
+      "对技术有热情，有良好的沟通表达能力和团队精神；",
+      "熟悉机器学习、自然语言处理、数据挖掘中一项或多项，对推荐系统、计算广告、搜索引擎相关领域有经验者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法 - 字节跳动",
+    "error": null,
+    "tokens": 1819
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "open_url",
+     "args": {
+      "url": "https://jobs.bytedance.com/campus/position"
+     },
+     "thought": "The 职位 link points to the campus position list. I'll open it directly to see job items.",
+     "result": "RESULT: navigated\n\nURL: https://jobs.bytedance.com/campus/position\nTITLE: 字节跳动校园招聘\n\nVISIBLE TEXT (6985 chars, first 2500):\n首页\n技术人才项目\n职位\n招聘动态\n产品与技术\n成长与回报\n社会招聘\n登录\n输入城市或职位进行搜索\n搜索职位\n筛选 清除\n招聘项目\n实习 前沿技术领域人才实习招聘\nSeed大模型人才实习招聘\n日常实习 项目说明\nByteIntern 项目说明\n正式 Seed大模型人才校招\n2027届校园招聘\n2027届前沿技术领域人才校招\n职位类别\n研发\n运营\n产品\n职能 / 支持\n设计\n销售\n市场\n游戏策划\n工作地点\n北京\n上海\n深圳\n杭州\n广州\n成都\n西安\n更多 搜索\n开启新的工作（6372）\n社交策略运营实习生 - 抖音社交与互动\n深圳\n实习\n运营\n日常实习\n职位 ID：A10258A\n团队介绍：抖音社交与互动团队服务于抖音连接人与人的愿景，希望为用户提供更好的社交、创作体验，以拓宽抖音的使用场景，成为更多人打开和使用抖音的新理由，提升抖音的用户规模。我们是一支有朝气、背景多元的团队，致力为用户提供最佳的产品体验，热衷听取用户声音和反馈，也运用科学严谨的分析方法，仔细衡量我们的工作成果。抖音社交与互动欢迎你的加入，和我们一起做有挑战的事情。\n日常实习",
+     "tokens": 3592,
+     "seconds": 7.1
+    },
+    {
+     "n": 2,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       39,
+       40,
+       41,
+       42,
+       43
+      ]
+     },
+     "thought": "Elements 39-48 are individual job postings with detail URLs. I'll collect the first five.",
+     "result": "Collected so far: 5 (target 5).\n- '社交策略运营实习生 - 抖音社交与互动 | 深圳实习运营日常实习职位 ID：A10258A | 团队' -> https://jobs.bytedance.com/campus/position/7716808470288566533/detail\n- '印尼商家商品策略运营实习生 - TikTok Shop | 深圳实习运营日常实习职位 ID：A131' -> https://jobs.bytedance.com/campus/position/7715365673125988613/detail\n- '菲律宾3C行业商家运营支持实习生 - TikTok Shop | 深圳实习运营日常实习职位 ID：A' -> https://jobs.bytedance.com/campus/position/7714635577396513077/detail\n- '图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法 | 北京、上海正式' -> https://jobs.bytedance.com/campus/position/7668648217572182325/detail\n- '【实习】抖音多业务场景的大模型训练与应用-抖音AI | 北京实习研发 - 算法前沿技术领域人才实习招' -",
+     "tokens": 4529,
+     "seconds": 0.7
+    },
+    {
+     "n": 3,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://jobs.bytedance.com/campus/position/7716808470288566533/detail"
+     },
+     "thought": "Verify the first collected URL is a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='字节跳动' title='社交策略运营实习生 - 抖音社交与互动' type=intern cities=['深圳'] deadline=None confidence=0.95\nrequirements: 6 items; page text 1258 chars",
+     "tokens": 4921,
+     "seconds": 16.3
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail"
+     },
+     "thought": "Verify a second URL, the algorithm engineer posting, to confirm it's a single job page.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='字节跳动' title='图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法' type=fulltime cities=['北京', '上海'] deadline=None confidence=0.95\nrequirements: 5 items; page text 1367 chars",
+     "tokens": 5090,
+     "seconds": 19.4
+    },
+    {
+     "n": 5,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "Opened https://jobs.bytedance.com/campus/position, which lists individual postings with direct detail URLs. Collected 5 postings (4 internships + 1 new-grad algorithm role) and verified two via inspect_job — both are single job pages with title, city, type and requirements."
+     },
+     "thought": "Collected 5 individual campus job posting URLs from the ByteDance campus position list and verified two of them.",
+     "result": "Finished.",
+     "tokens": 5328,
+     "seconds": 1.7
+    }
+   ],
+   "tokens": 23460,
+   "llm_calls": 5,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 23460,
+  "extract_tokens": 6848,
+  "seconds": 87.4,
+  "valid_count": 4
+ },
+ {
+  "seed": "https://join.qq.com/",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "Reached the job list at https://join.qq.com/post.html (987 postings, e.g. \"AI全栈工程师\", \"Agent开发工程师\", \"AI应用工程师\"). However, the click and collect_jobs tools both failed repeatedly with an internal system error ('builtin_function_or_method' object has no attribute '_pw_impl_instance_'), so I could not open or resolve any individual posting. The list items are click-only (no hrefs exposed via find_elements), so no detail URLs could be extracted. I confirmed the detail URL pattern is https://join.qq.com/post_detail.html?postid=N (postid=1 loads a valid detail page shell), but real postids are only obtainable by clicking items, which the broken tools prevented. Attempts to reach a JSON list API (several /api/v1/... paths) returned 404s. Collected 0 URLs due to tool failure, not site blocking.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 3
+     },
+     "thought": "The home page has a \"岗位投递\" nav entry which should lead to the job listing page with many postings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 2467,
+     "seconds": 0.7
+    },
+    {
+     "n": 2,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/post.html"
+     },
+     "thought": "The click tool errored. Tencent campus recruiting job list is typically at https://join.qq.com/post.html. Let me try that.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 2606,
+     "seconds": 5.5
+    },
+    {
+     "n": 3,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36
+      ]
+     },
+     "thought": "Elements 27-36 are individual job postings (title + category + cities). Collect them to resolve their detail URLs.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3656,
+     "seconds": 0.8
+    },
+    {
+     "n": 4,
+     "tool": "click",
+     "args": {
+      "element": 27
+     },
+     "thought": "Click the first job title to see whether it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3777,
+     "seconds": 0.6
+    },
+    {
+     "n": 5,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "工程师"
+     },
+     "thought": "Check whether find_elements works and reveals hrefs for job items.",
+     "result": "3 elements match '工程师':\n[27] click | AI全栈工程师 | 技术 ｜ 应届毕业生 ｜CDG CSIG IEG PCG TEG WXG | 工作地点： 深圳总部 北京 上海 广州 成都 杭州\n[28] click | Agent开发工程师 | 技术 ｜ 应届毕业生 ｜CDG CSIG IEG PCG TEG WXG | 工作地点： 深圳总部 北京 上海 广州 成都\n[29] click | AI应用工程师 | 技术 ｜ 应届毕业生 ｜CSIG IEG PCG TEG WXG | 工作地点： 深圳总部 北京 上海 广州 成都",
+     "tokens": 3902,
+     "seconds": 0.7
+    },
+    {
+     "n": 6,
+     "tool": "click",
+     "args": {
+      "element": 28
+     },
+     "thought": "Retry clicking a job item to see if the error was transient and whether it opens a detail page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4164,
+     "seconds": 0.7
+    },
+    {
+     "n": 7,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/post_detail.html?postid=1"
+     },
+     "thought": "Try a likely detail URL pattern for Tencent campus jobs to see if detail pages have their own URLs.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post_detail.html?postid=1\nTITLE: 岗位详情 | 腾讯校招\n\nVISIBLE TEXT (169 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n岗位已下架\n关注腾讯招聘\n公司\n关于腾讯 腾讯公益 客服中心\n法律信息\n服务协议 隐私政策 知识产权\nCopyright © 1998 - 2026 Tencent. All Rights Reserved.\n提示\n岗位已下架\n确定\nx\n\nELEMENTS (16 total, showing 16; use find_elements to search the rest):\n[0] click | 腾讯校园招聘\n[1] click | 首页\n[2] click | 青云计划\n[3] click | 岗位投递\n[4] click | 招聘动态\n[5] click | 了解腾讯\n[6] click | 求职攻略\n[7] click | 登录\n[8] link | 关于腾讯 | https://www.tencent.com/zh-cn/index.html\n[9] link | 腾讯公益 | https://gongyi.qq.c",
+     "tokens": 4349,
+     "seconds": 5.8
+    },
+    {
+     "n": 8,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/post.html"
+     },
+     "thought": "Return to the job list page to look for detail links or postids.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 3138,
+     "seconds": 4.3
+    },
+    {
+     "n": 9,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       27,
+       28,
+       29,
+       30,
+       31
+      ]
+     },
+     "thought": "Retry collect_jobs on the five job items to resolve their detail URLs; the earlier error may have been transient.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4710,
+     "seconds": 0.7
+    },
+    {
+     "n": 10,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/job/list?page=1&pageSize=10"
+     },
+     "thought": "Try the Tencent campus recruiting job list API to obtain postids, which I can then turn into post_detail.html?postid=N URLs.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/job/list?page=1&pageSize=10\nTITLE: \n\nVISIBLE TEXT (222 chars, first 2500):\nWhitelabel Error Page\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\nThu Dec 10 22:04:51 CST 2026\nThere was an unexpected error (type=Not Found, status=404).\nNo message available\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 4886,
+     "seconds": 2.3
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/position/list?page=1&pageSize=10"
+     },
+     "thought": "Try another likely API path for the job list.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/position/list?page=1&pageSize=10\nTITLE: \n\nVISIBLE TEXT (222 chars, first 2500):\nWhitelabel Error Page\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\nThu Dec 10 22:04:54 CST 2026\nThere was an unexpected error (type=Not Found, status=404).\nNo message available\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 3405,
+     "seconds": 3.0
+    },
+    {
+     "n": 12,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/post.html"
+     },
+     "thought": "Return to the job list page.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 3571,
+     "seconds": 5.0
+    },
+    {
+     "n": 13,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       27,
+       28,
+       29,
+       30,
+       31
+      ]
+     },
+     "thought": "Retry collect_jobs on the five job items now that the list page is freshly loaded.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5408,
+     "seconds": 1.9
+    },
+    {
+     "n": 14,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/tencentcareer/api/post/Query?pageIndex=1&pageSize=10"
+     },
+     "thought": "Try the legacy Tencent career API endpoint that returns job posts with PostId values.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/404.html\nTITLE: 404 | 腾讯校招\n\nVISIBLE TEXT (74 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n您访问的页面没有找到，请返回首页重试\n返回首页\n\nELEMENTS (2 total, showing 2; use find_elements to search the rest):\n[0] click | 腾讯校园招聘\n[1] click | 返回首页",
+     "tokens": 5642,
+     "seconds": 16.2
+    },
+    {
+     "n": 15,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/position/search?page=1&pageSize=10"
+     },
+     "thought": "Try the position search API endpoint.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/position/search?page=1&pageSize=10\nTITLE: \n\nVISIBLE TEXT (222 chars, first 2500):\nWhitelabel Error Page\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\nThu Dec 10 22:05:20 CST 2026\nThere was an unexpected error (type=Not Found, status=404).\nNo message available\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 4248,
+     "seconds": 3.1
+    },
+    {
+     "n": 15,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/job/search?page=1&pageSize=10"
+     },
+     "thought": "Try the job search API endpoint.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/job/search?page=1&pageSize=10\nTITLE: \n\nVISIBLE TEXT (222 chars, first 2500):\nWhitelabel Error Page\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\nThu Dec 10 22:05:24 CST 2026\nThere was an unexpected error (type=Not Found, status=404).\nNo message available\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 0,
+     "seconds": 6.2
+    },
+    {
+     "n": 16,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/job/list?pageIndex=1&pageSize=10"
+     },
+     "thought": "Try the most likely job list API for the new join.qq.com site.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/job/list?pageIndex=1&pageSize=10\nTITLE: \n\nVISIBLE TEXT (222 chars, first 2500):\nWhitelabel Error Page\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\nThu Dec 10 22:05:27 CST 2026\nThere was an unexpected error (type=Not Found, status=404).\nNo message available\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\n[2 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 4554,
+     "seconds": 3.1
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "Reached the job list at https://join.qq.com/post.html (987 postings, e.g. \"AI全栈工程师\", \"Agent开发工程师\", \"AI应用工程师\"). However, the click and collect_jobs tools both failed repeatedly with an internal system error ('builtin_function_or_method' object has no attribute '_pw_impl_instance_'), so I could not open or resolve any individual posting. The list items are click-only (no hrefs exposed via find_elements), so no detail URLs could be extracted. I confirmed the detail URL pattern is https://join.qq.com/post_detail.html?postid=N (postid=1 loads a valid detail page shell), but real postids are only obtainable by clicking items, which the broken tools prevented. Attempts to reach a JSON list API (several /api/v1/... paths) returned 404s. Collected 0 URLs due to tool failure, not site blocking."
+     },
+     "thought": "The click/collect tools are broken and job items have no hrefs, so I cannot collect posting URLs. Report as blocked with explanation.",
+     "result": "Finished.",
+     "tokens": 4960,
+     "seconds": 2.1
+    }
+   ],
+   "tokens": 69443,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 69443,
+  "extract_tokens": 0,
+  "seconds": 72.6,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://zhaopin.meituan.com/web/campus",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "The Meituan campus page (https://zhaopin.meituan.com/web/campus) loads a list of 543 postings, and job items [63]-[72] are clearly individual postings (title + type + city + duties). However, they are rendered as `click` elements with no hrefs, and both the `click` and `collect_jobs` tools failed repeatedly with an internal error (\"AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\"). find_elements and open_url worked, but a guessed detail URL (/web/campus/position) returned 404, so no individual job posting URLs could be resolved or verified. No URLs collected due to the tool failure.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71
+      ]
+     },
+     "thought": "These are individual job postings (title + type + city + duties). Collecting them should resolve to detail URLs.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4685,
+     "seconds": 1.3
+    },
+    {
+     "n": 2,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       63,
+       64,
+       65,
+       66,
+       67
+      ]
+     },
+     "thought": "Retry collecting the first five job items.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4800,
+     "seconds": 0.5
+    },
+    {
+     "n": 3,
+     "tool": "click",
+     "args": {
+      "element": 63
+     },
+     "thought": "Click the first job item (AI全栈工程师) to see whether it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4934,
+     "seconds": 0.8
+    },
+    {
+     "n": 4,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "工程师"
+     },
+     "thought": "Test whether the tool layer works with find_elements; also look for job links with hrefs.",
+     "result": "2 elements match '工程师':\n[63] click | AI全栈工程师 | 稀缺 | 应届 | 北京市、上海市、成都市、深圳市 | 更新于2026/08/17 | 岗位职责 | 岗位职责 | 1. 参与 AI 应用的全栈开发：负责 AI\n[64] click | AI后端开发工程师 | 稀缺 | 应届 | 北京市、上海市、成都市 | 更新于2026/08/17 | 岗位职责 | 1. 负责各类后台服务和业务系统的需求分析、系统设计、开发实现",
+     "tokens": 5065,
+     "seconds": 0.7
+    },
+    {
+     "n": 5,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72
+      ]
+     },
+     "thought": "Retry collect_jobs on all ten job items; the earlier error may have been transient.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5323,
+     "seconds": 1.0
+    },
+    {
+     "n": 6,
+     "tool": "open_url",
+     "args": {
+      "url": "https://zhaopin.meituan.com/web/campus"
+     },
+     "thought": "Test whether open_url works by loading the campus page again; if it works, I can try guessing job detail URL patterns.",
+     "result": "RESULT: navigated\n\nURL: https://zhaopin.meituan.com/web/campus\nTITLE: 校园招聘 | 美团招聘\n\nVISIBLE TEXT (2930 chars, first 2500):\n首页\nLongCat人才招聘\n北斗计划\n社会招聘\n校园招聘\n美团赛事\n了解美团\nGlobal Careers 登录\n校园招聘\nCampus Recruitment\n美团有多少年，校招就有多少年。美团创立之初，就开始招聘和培养应届生了，很多当年的应届生已经成长为业务骨干、团队负责人，成为美团的中流砥柱。 目前，校园招聘设有应届生校招、转正实习、日常实习等招聘项目。无论你在哪个年级、学什么专业，都有机会来美团学习实践，和我们一起成长，一起更好！\n更多疑问请查看 《校招行程》 、 《常见问题》 页面，也可以前往 《了解美团》\n应届校招\n北斗计划\nLongCat大模型人才校招\n食杂零售管培生计划\n国际化校招\n转正实习\n日常实习\n筛选 清除所有\n所在城市\n北京\n上海\n深圳\n成都\n香港\n广州\n武汉\n杭州\n西安\n重庆\n南京\n厦门\n所在海外国家/地区\n沙特\n全部\n利雅得\n吉达\n达曼\n麦加\n麦地那\n胡富夫\n巴西\n全部\n圣保罗\n里约热内卢\n巴西利亚\n萨尔瓦多\n福塔莱萨\n贝洛奥里藏特\n马瑙斯\n库里蒂巴\n累西腓\n阿雷格里港\n伊塔夸克塞图巴\n瓜鲁柳斯\n圣贝尔纳多杜坎普",
+     "tokens": 5470,
+     "seconds": 3.7
+    },
+    {
+     "n": 7,
+     "tool": "click",
+     "args": {
+      "element": 63
+     },
+     "thought": "Click the AI全栈工程师 job item to see if it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5612,
+     "seconds": 0.9
+    },
+    {
+     "n": 8,
+     "tool": "scroll",
+     "args": {},
+     "thought": "Scroll to load more items and test whether the tool layer recovers.",
+     "result": "RESULT: no_effect\n\nURL: https://zhaopin.meituan.com/web/campus\nTITLE: 校园招聘 | 美团招聘\n\nVISIBLE TEXT (2930 chars, first 2500):\n首页\nLongCat人才招聘\n北斗计划\n社会招聘\n校园招聘\n美团赛事\n了解美团\nGlobal Careers 登录\n校园招聘\nCampus Recruitment\n美团有多少年，校招就有多少年。美团创立之初，就开始招聘和培养应届生了，很多当年的应届生已经成长为业务骨干、团队负责人，成为美团的中流砥柱。 目前，校园招聘设有应届生校招、转正实习、日常实习等招聘项目。无论你在哪个年级、学什么专业，都有机会来美团学习实践，和我们一起成长，一起更好！\n更多疑问请查看 《校招行程》 、 《常见问题》 页面，也可以前往 《了解美团》\n应届校招\n北斗计划\nLongCat大模型人才校招\n食杂零售管培生计划\n国际化校招\n转正实习\n日常实习\n筛选 清除所有\n所在城市\n北京\n上海\n深圳\n成都\n香港\n广州\n武汉\n杭州\n西安\n重庆\n南京\n厦门\n所在海外国家/地区\n沙特\n全部\n利雅得\n吉达\n达曼\n麦加\n麦地那\n胡富夫\n巴西\n全部\n圣保罗\n里约热内卢\n巴西利亚\n萨尔瓦多\n福塔莱萨\n贝洛奥里藏特\n马瑙斯\n库里蒂巴\n累西腓\n阿雷格里港\n伊塔夸克塞图巴\n瓜鲁柳斯\n圣贝尔纳多杜坎普",
+     "tokens": 5714,
+     "seconds": 3.5
+    },
+    {
+     "n": 9,
+     "tool": "click",
+     "args": {
+      "element": 63
+     },
+     "thought": "Try clicking the first job item again after a fresh load to see if it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5886,
+     "seconds": 0.9
+    },
+    {
+     "n": 10,
+     "tool": "open_url",
+     "args": {
+      "url": "https://zhaopin.meituan.com/web/campus/position"
+     },
+     "thought": "Try a plausible job detail URL pattern to see if individual postings have addressable pages.",
+     "result": "RESULT: navigated\n\nURL: https://zhaopin.meituan.com/web/campus/position\nTITLE: 美团招聘\n\nVISIBLE TEXT (264 chars, first 2500):\n首页\nLongCat人才招聘\n北斗计划\n社会招聘\n校园招聘\n美团赛事\n了解美团\nGlobal Careers 登录\n没有找到页面\n你访问的页面没有找到，请返回首页重试\n返回首页\n一起成长，一起更好\nGrow Together, Better Together\n美团 | @2026 美团版权所有 京ICP备10211739号 京公网安备 11000002002052号 | 隐私政策 招聘意见反馈：zhaopin@meituan.com\n关注我们\n关注美团招聘公众号\n关注美团招聘小红书号\n关注美团招聘B站号\n关注美团招聘领英号\n\nELEMENTS (14 total, showing 14; use find_elements to search the rest):\n[0] link | 首页 | https://zhaopin.meituan.com/web/home\n[1] link | LongCat人才招聘 | https://zhaopin.meituan.com/longcatprogram\n[2] link | 北斗计划 | h",
+     "tokens": 6067,
+     "seconds": 3.1
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://zhaopin.meituan.com/web/campus"
+     },
+     "thought": "Return to the campus page to inspect for detail links.",
+     "result": "RESULT: navigated\n\nURL: https://zhaopin.meituan.com/web/campus\nTITLE: 校园招聘 | 美团招聘\n\nVISIBLE TEXT (2930 chars, first 2500):\n首页\nLongCat人才招聘\n北斗计划\n社会招聘\n校园招聘\n美团赛事\n了解美团\nGlobal Careers 登录\n校园招聘\nCampus Recruitment\n美团有多少年，校招就有多少年。美团创立之初，就开始招聘和培养应届生了，很多当年的应届生已经成长为业务骨干、团队负责人，成为美团的中流砥柱。 目前，校园招聘设有应届生校招、转正实习、日常实习等招聘项目。无论你在哪个年级、学什么专业，都有机会来美团学习实践，和我们一起成长，一起更好！\n更多疑问请查看 《校招行程》 、 《常见问题》 页面，也可以前往 《了解美团》\n应届校招\n北斗计划\nLongCat大模型人才校招\n食杂零售管培生计划\n国际化校招\n转正实习\n日常实习\n筛选 清除所有\n所在城市\n北京\n上海\n深圳\n成都\n香港\n广州\n武汉\n杭州\n西安\n重庆\n南京\n厦门\n所在海外国家/地区\n沙特\n全部\n利雅得\n吉达\n达曼\n麦加\n麦地那\n胡富夫\n巴西\n全部\n圣保罗\n里约热内卢\n巴西利亚\n萨尔瓦多\n福塔莱萨\n贝洛奥里藏特\n马瑙斯\n库里蒂巴\n累西腓\n阿雷格里港\n伊塔夸克塞图巴\n瓜鲁柳斯\n圣贝尔纳多杜坎普",
+     "tokens": 3694,
+     "seconds": 5.1
+    },
+    {
+     "n": 12,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       63,
+       64,
+       65
+      ]
+     },
+     "thought": "Final attempt at collect_jobs on three items to see if the tool recovers.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6435,
+     "seconds": 1.2
+    },
+    {
+     "n": 13,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "The Meituan campus page (https://zhaopin.meituan.com/web/campus) loads a list of 543 postings, and job items [63]-[72] are clearly individual postings (title + type + city + duties). However, they are rendered as `click` elements with no hrefs, and both the `click` and `collect_jobs` tools failed repeatedly with an internal error (\"AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\"). find_elements and open_url worked, but a guessed detail URL (/web/campus/position) returned 404, so no individual job posting URLs could be resolved or verified. No URLs collected due to the tool failure."
+     },
+     "thought": "Job items have no hrefs and the click/collect tools are broken, so no detail URLs can be obtained.",
+     "result": "Finished.",
+     "tokens": 6769,
+     "seconds": 1.7
+    }
+   ],
+   "tokens": 70454,
+   "llm_calls": 13,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 70454,
+  "extract_tokens": 0,
+  "seconds": 30.3,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://campus.jd.com/",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "Reached the JD campus jobs list (https://campus.jd.com/#/jobs) which shows job items (e.g. 前端开发工程师, 技术产品经理, 物流运营, etc.), but every job item is a click-only element with no href and opens in place. The click and collect_jobs tools repeatedly failed with an internal AttributeError ('builtin_function_or_method' object has no attribute '_pw_impl_instance_'), so I could not open or resolve any individual posting URL. The guessed detail route /#/jobs/detail returned 404. No job URLs could be collected.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "The \"招聘职位\" nav link should lead to the job list page with many postings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3157,
+     "seconds": 0.7
+    },
+    {
+     "n": 2,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.jd.com/#/jobs"
+     },
+     "thought": "Open the jobs list page directly since the click errored.",
+     "result": "RESULT: navigated\n\nURL: https://campus.jd.com/#/jobs\nTITLE: 京东校招\n\nVISIBLE TEXT (160 chars, first 2500):\n首页 招聘职位 招聘动态 人才项目 关于京东\n登录\n1\n2\n3\n4\n职位类别\n工作地点\n所属业务\n搜索职位\n京东招聘公众号\n关注了解最新资讯\n职位类别 不限\n工作地点 不限\n所属业务 不限\n职位推荐 0个\n没有对应职位，看下其他的结果吧～\n社会招聘\nCopyright © 2004-2025 京东JD.com 版权所有\n\nELEMENTS (13 total, showing 13; use find_elements to search the rest):\n[0] link | 首页 | https://campus.jd.com/#/\n[1] link | 招聘职位 | https://campus.jd.com/#/jobs\n[2] link | 招聘动态 | https://campus.jd.com/#/news\n[3] link | 人才项目 | https://campus.jd.com/#/talentProject\n[4] link | 关于京东 | https://campus.jd.com/#/about\n[5] click | 登录\n[6] click",
+     "tokens": 3278,
+     "seconds": 1.6
+    },
+    {
+     "n": 3,
+     "tool": "click",
+     "args": {
+      "element": 10
+     },
+     "thought": "Clicking the search button should load the job list with default filters.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 2173,
+     "seconds": 0.8
+    },
+    {
+     "n": 4,
+     "tool": "scroll",
+     "args": {},
+     "thought": "Scrolling may trigger lazy loading of the job list.",
+     "result": "RESULT: changed\n\nURL: https://campus.jd.com/#/jobs\nTITLE: 京东校招\n\nVISIBLE TEXT (6234 chars, first 2500):\n首页 招聘职位 招聘动态 人才项目 关于京东\n登录\n1\n2\n3\n4\n职位类别\n工作地点\n所属业务\n搜索职位\nTGT专项\nTGT-顶尖青年技术天才计划\nTGT-顶尖青年技术实习生\n应届生\nJDS-新星计划\nTET-管理培训生\n新锐之星\n实习生\nJD YOUNG-实习生计划\n新锐之星实习生\n京东招聘公众号\n关注了解最新资讯\n职位类别 不限\n采销与物流 技术 产品 运营 市场与商务 设计 职能 工程 保险及金融 健康 TET 基层管理 一线销售 一线职能 一线专业\n工作地点 不限\n安徽省-安庆市 安徽省-蚌埠市 安徽省-池州市 安徽省-滁州市 安徽省-阜阳市 安徽省-合肥市 安徽省-合肥市-包河区 安徽省-淮北市 安徽省-淮南市 安徽省-黄山市 安徽省-六安市 安徽省-马鞍山市 安徽省-宿州市 安徽省-铜陵市 安徽省-芜湖市 安徽省-宣城市 安徽省-亳州市 北京 北京市-北京市-房山区 福建省-福州市 福建省-龙岩市 福建省-南平市 福建省-宁德市 福建省-莆田市 福建省-泉州市 福建省-三明市 福建省-厦门市 福建省-漳州市 甘肃省-嘉峪关市 甘肃省-金昌市 甘肃省-酒泉市 甘肃省-",
+     "tokens": 2265,
+     "seconds": 3.2
+    },
+    {
+     "n": 5,
+     "tool": "click",
+     "args": {
+      "element": 10
+     },
+     "thought": "Clicking search should load the job list with default filters.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5497,
+     "seconds": 0.7
+    },
+    {
+     "n": 6,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "工程师"
+     },
+     "thought": "Search for job titles containing 工程师 to see if any postings are rendered.",
+     "result": "1 elements match '工程师':\n[351] click | 前端开发工程师 | 热门 | 1. 结合业务打造满足用户需要、符合用户习惯的高性能产品，支持Web端（浏览器、小程序运行时、App client等）产品的研发工作； | 2. 探索",
+     "tokens": 5625,
+     "seconds": 0.9
+    },
+    {
+     "n": 7,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "热门"
+     },
+     "thought": "Find all job items marked 热门 to collect their indexes.",
+     "result": "10 elements match '热门':\n[347] click | 医师（正骨方向） | 热门 | 1.疾病诊断与评估：通过问诊、触诊、影像及相关检查，准确判断患者脊柱、关节等问题，形成诊断结论； | 2.制定并实施诊疗方案：辨证施治，运用传统中医\n[348] click | 医技 | 热门 | 1.患者评估与方案确认：对患者进行详细的病史采集和身体检查，评估患者的身体状况，确定治疗的适应症和禁忌症； | 2.推拿治疗实施：运用专业的推拿技术和手法，为患\n[349] click | 技术产品经理 | 热门 | 常规方向： | 1. 负责B端、C端产品策划工作，基于内部或外部客户业务需要，设计技术产品架构，明确产品功能需求； | 2. 跟进研发开发、测试，完成产\n[350] click | 物流规划与实施 | 热门 | 1. 根据公司业务及战略，系统参与京东物流规划工作，包括但不限于：战略研究、全球枢纽规划、智能仓网规划、快递快运网络规划、陆铁空运力规划、路由规划、时\n[351] click | 前端开发工程师 | 热门 | 1. 结合业务打造满足用户需要、符合用户习惯的高性能产品，支持Web端（浏览器、小程序运行时、App client等）产品的研发工作； | 2. 探索\n[352] click | 审核管理储备 | 热门 | 1.商品审核把关：依据法规和平台规则，审核商品",
+     "tokens": 5775,
+     "seconds": 0.8
+    },
+    {
+     "n": 8,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       347,
+       348,
+       349,
+       350,
+       351,
+       352
+      ]
+     },
+     "thought": "Collect these job posting items to resolve their detail URLs.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6492,
+     "seconds": 1.2
+    },
+    {
+     "n": 9,
+     "tool": "click",
+     "args": {
+      "element": 351
+     },
+     "thought": "Clicking the job title may open its detail page and reveal the URL pattern.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6623,
+     "seconds": 2.0
+    },
+    {
+     "n": 10,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://campus.jd.com/#/jobs"
+     },
+     "thought": "Try inspecting a plausible job detail URL to see if the tool works and reveals the URL pattern.",
+     "result": "DOES NOT LOOK LIKE ONE JOB POSTING\ncompany=None title=None type=None cities=[] deadline=None confidence=0.0\nrequirements: 0 items; page text 6234 chars",
+     "tokens": 6761,
+     "seconds": 2.5
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.jd.com/#/jobs/detail"
+     },
+     "thought": "Try a plausible job detail hash route to discover the pattern.",
+     "result": "RESULT: navigated\n\nURL: https://campus.jd.com/#/jobs/detail\nTITLE: 京东校招\n\nVISIBLE TEXT (70 chars, first 2500):\n首页 招聘职位 招聘动态 人才项目 关于京东\n登录\n404\n社会招聘\nCopyright © 2004-2025 京东JD.com 版权所有\n\nELEMENTS (7 total, showing 7; use find_elements to search the rest):\n[0] link | 首页 | https://campus.jd.com/#/\n[1] link | 招聘职位 | https://campus.jd.com/#/jobs\n[2] link | 招聘动态 | https://campus.jd.com/#/news\n[3] link | 人才项目 | https://campus.jd.com/#/talentProject\n[4] link | 关于京东 | https://campus.jd.com/#/about\n[5] click | 登录\n[6] link | 社会招聘 | https://zhaopin.jd.com/login;jsessionid=3BFB98F66EE90D0F453A8D05A65E6B86.s1",
+     "tokens": 6921,
+     "seconds": 1.5
+    },
+    {
+     "n": 12,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.jd.com/#/jobs"
+     },
+     "thought": "Return to the jobs list to inspect job item links.",
+     "result": "RESULT: navigated\n\nURL: https://campus.jd.com/#/jobs\nTITLE: 京东校招\n\nVISIBLE TEXT (6234 chars, first 2500):\n首页 招聘职位 招聘动态 人才项目 关于京东\n登录\n1\n2\n3\n4\n职位类别\n工作地点\n所属业务\n搜索职位\nTGT专项\nTGT-顶尖青年技术天才计划\nTGT-顶尖青年技术实习生\n应届生\nJDS-新星计划\nTET-管理培训生\n新锐之星\n实习生\nJD YOUNG-实习生计划\n新锐之星实习生\n京东招聘公众号\n关注了解最新资讯\n职位类别 不限\n采销与物流 技术 产品 运营 市场与商务 设计 职能 工程 保险及金融 健康 TET 基层管理 一线销售 一线职能 一线专业\n工作地点 不限\n安徽省-安庆市 安徽省-蚌埠市 安徽省-池州市 安徽省-滁州市 安徽省-阜阳市 安徽省-合肥市 安徽省-合肥市-包河区 安徽省-淮北市 安徽省-淮南市 安徽省-黄山市 安徽省-六安市 安徽省-马鞍山市 安徽省-宿州市 安徽省-铜陵市 安徽省-芜湖市 安徽省-宣城市 安徽省-亳州市 北京 北京市-北京市-房山区 福建省-福州市 福建省-龙岩市 福建省-南平市 福建省-宁德市 福建省-莆田市 福建省-泉州市 福建省-三明市 福建省-厦门市 福建省-漳州市 甘肃省-嘉峪关市 甘肃省-金昌市 甘肃省-酒泉市 甘肃",
+     "tokens": 3840,
+     "seconds": 2.1
+    },
+    {
+     "n": 13,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "前端开发工程师"
+     },
+     "thought": "Locate the front-end engineer job item to inspect its link/href.",
+     "result": "1 elements match '前端开发工程师':\n[351] click | 前端开发工程师 | 热门 | 1. 结合业务打造满足用户需要、符合用户习惯的高性能产品，支持Web端（浏览器、小程序运行时、App client等）产品的研发工作； | 2. 探索",
+     "tokens": 7183,
+     "seconds": 0.6
+    },
+    {
+     "n": 14,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       351
+      ]
+     },
+     "thought": "Retry collecting a single job item to see if the tool works now.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 7358,
+     "seconds": 0.8
+    },
+    {
+     "n": 15,
+     "tool": "click",
+     "args": {
+      "element": 351
+     },
+     "thought": "One more attempt to click the job title to open its detail panel.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 7497,
+     "seconds": 0.8
+    },
+    {
+     "n": 16,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "Reached the JD campus jobs list (https://campus.jd.com/#/jobs) which shows job items (e.g. 前端开发工程师, 技术产品经理, 物流运营, etc.), but every job item is a click-only element with no href and opens in place. The click and collect_jobs tools repeatedly failed with an internal AttributeError ('builtin_function_or_method' object has no attribute '_pw_impl_instance_'), so I could not open or resolve any individual posting URL. The guessed detail route /#/jobs/detail returned 404. No job URLs could be collected."
+     },
+     "thought": "The site's job list renders job items as click-only elements without hrefs (they open in place). The click and collect_jobs tools both fail with an internal AttributeError, so I cannot open or resolve any individual posting URL. Only open_url and inspect_job work, but there is no discoverable detail URL pattern (/#/jobs/detail returns 404).",
+     "result": "Finished.",
+     "tokens": 7865,
+     "seconds": 1.6
+    }
+   ],
+   "tokens": 88310,
+   "llm_calls": 16,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 88310,
+  "extract_tokens": 4489,
+  "seconds": 27.5,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://talent.baidu.com/jobs/list",
+  "mode": "agent",
+  "status": "error",
+  "summary": "page stayed blank (load did not commit)",
+  "found": [],
+  "postings": [],
+  "agent": null,
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 11.9,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://hr.xiaomi.com/campus",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "Opened https://hr.xiaomi.com/website/opportunities.html (探索机会), which lists 3698 postings with individual detail links on xiaomi.jobs.f.mioffice.cn. Collected 5 job detail URLs (乘员舱舒适性开发工程师, 小米汽车-售前质量PDI, 手机客服交付管理, 战略规划, 无线通信协议栈软件工程师) and verified two via inspect_job — both are single postings with title, city and requirements. Note: the 校招 filter click errored, so these are from the unfiltered list (mostly社招); campus-specific filtering wasn't applied.",
+  "found": [
+   "https://xiaomi.jobs.f.mioffice.cn/index/position/7374976847739863149/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/index/position/7377589599957385324/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/index/position/7701601647450294569/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/index/position/7700937411158133018/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/index/position/7700814909441984831/detail"
+  ],
+  "postings": [
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7374976847739863149/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "乘员舱舒适性开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 属性开发与项目交付：负责整车乘员舱舒适性属性开发及项目交付，覆盖性能目标定义与分解、开发策划、性能集成、仿真分析、试验验证及量产交付全流程；\n2. 仿真分析与优化：负责乘员舱舒适性仿真分析与优化，包括除霜除雾、吹面吹脚、采暖降温、温度场均匀性、风量分配及空调风噪等，建立仿真与试验对标机制，提升仿真精度；\n3. 试验验证与对标：负责乘员舱舒适性试验策划与实施、样车样件管理、环模舱及道路试验验证、竞品对标分析，沉淀问题总结与经验横展；\n4. 用户体验与问题攻关：负责乘员舱舒适性市场调研与用户反馈数据分析，牵头疑难问题攻关，持续推动全场景体验优化提升；\n5. 能力提升与前瞻预研：负责乘员舱舒适性开发能力建设与前瞻技术预研，包括人体热舒适性模型开发、热舒适性调控策略优化、AI 智慧空调等方向的研究与落地。",
+     "requirements": [
+      "机械、车辆、制冷与空调、暖通、热能与动力工程等相关专业，本科及以上学历；",
+      "10年以上整车空调舒适性开发经验，具备完整的新能源汽车空调舒适性量产项目开发经历，熟悉整车开发流程；",
+      "具备扎实的流体力学与传热学理论基础，精通空调系统及零部件设计，熟悉内饰工艺与造型设计约束，能主导空调舒适性与工程实现的平衡打和；",
+      "思路清晰，具备较强的沟通协作与跨部门推动力，以及较强的抗压能力、执行力与交付意识；",
+      "精通Python等编程语言，主导过热舒适性仿真（CFD 舱内温度场）或热舒适假人/主观评价体系建设，亦或有AI 智慧空调、个性化送风、热舒适调控策略等智能化方向实践经验者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "乘员舱舒适性开发工程师 - 小米社会招聘",
+    "error": null,
+    "tokens": 1537
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7377589599957385324/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "小米汽车-售前质量PDI",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 负责车辆售前质量管理体系搭建，推动交付前车辆品质持续提升；\n2. 负责交付中心PDI业务体系搭建，确保车辆高品质交付，保障交付顺利进行；\n3. 负责建立售前问题处理流程，快速拉通门店问题处理；\n4. 负责搭建PDI质量管理系统，与工厂车辆质量系统对接，快速响应并推动质量闭环；\n5. 负责质量问题及数据分析，提供问题技术支持，执行质量水平提升计划及方案；\n6. 负责PDI业务流程、系统及策略优化，以提高PDI操作高效运作；\n7. 负责推进PDI检查系统化、智能化规划及落地实施，不断提升人效；\n8. 负责优化迭代整体体系流程和系统。",
+     "requirements": [
+      "至少5年以上整车厂制造、售前、售后质量的管理经验；",
+      "有丰富的新能源车的质量技术经验；",
+      "有新能源车企的相关工作经验优先；",
+      "有区域运营落地的经验优先；",
+      "有创新思维和用户价值导向。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "小米汽车-售前质量PDI - 小米社会招聘",
+    "error": null,
+    "tokens": 1156
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7701601647450294569/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "手机客服交付管理",
+     "job_type": "fulltime",
+     "cities": [
+      "保定"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队管理与交付达成（交付达成，问题识别与改善）\n成本管控 （质量与效率）\n跨部门协同与资源拉通（跨部门协同能力与推动能力）\n规划与组织建设（团队发展规划、人才培养、氛围建设）\n业务运营体系搭建与优化",
+     "requirements": [
+      "3C品类客服管理经验（3年以上）；",
+      "具备人才识别及培养能力",
+      "具备数据分析与决策能力",
+      "具备统筹、跨部门推动能力",
+      "具备成本管控能力",
+      "具备现场调度、排班、精细化运营能力",
+      "具备问题识别、分析能力",
+      "具备行业洞察、团队规划、操盘能力；",
+      "具备创新力"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "手机客服交付管理 - 小米社会招聘",
+    "error": null,
+    "tokens": 970
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7700937411158133018/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "战略规划",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "master",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 行业研究与分析：深入研究AI可穿戴行业的发展趋势、市场规模、竞争格局以及技术创新动态，定期撰写战略报告。关注国内外相关政策法规变化，分析其对AI软件可穿戴行业的影响。跟踪竞争对手的战略动态，评估其对公司的潜在威胁和机会。\n2. 战略规划制定：根据公司整体战略目标，制定AI软件可穿戴业务的中长期战略规划，明确发展方向、目标市场、产品定位等。协同产品、研发、市场等部门，制定具体的业务发展策略和行动计划，确保战略的有效落地。\n3. 技术路线规划：负责AI可穿戴产品的技术路线规划，结合行业技术发展趋势和公司战略目标，制定技术演进路线图。与研发团队紧密合作，确保技术路线的可行性与前瞻性，推动关键技术的研发和创新。定期评估技术路线的执行情况，根据市场和技术变化及时调整技术方向。\n4. 项目协同管理：负责跨部门项目协同管理，确保战略规划与产品、研发、市场等各环节的紧密配合。组织AI软件可穿戴专项项目启动会、进度汇报会等，协调各部门资源，解决项目推进中的问题。监控项目进度和关键指标，确保项目按时、按质完成，及时调整策略以应对市场变化。",
+     "requirements": [
+      "硕士及以上学历，计算机科学、人工智能、软件工程、工商管理等相关专业。",
+      "5年以上AI或可穿戴行业工作经验，其中3年以上战略规划或相关管理经验。",
+      "具备成功推动AI软件或可穿戴产品市场拓展或项目落地的经验。",
+      "有技术路线规划和项目协同管理经验者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "战略规划 - 小米社会招聘",
+    "error": null,
+    "tokens": 1371
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7700814909441984831/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "无线通信协议栈软件工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "上海"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责无线通信协议2G/3G/4G/5G协议栈软件模块设计、开发以及白箱测试；\n2、负责维护、升级、优化无线通信协议软件模块；\n3、负责支持外场测试、入网入库认证以及一致性测试；\n4、负责无线通信协议软件集成测试环境的维护、集成测试例设计、开发以及测试；",
+     "requirements": [
+      "计算机/通信/电子信息/软件相关专业；",
+      "熟悉2G/3G/4G/5G/BT/Wifi等无线通信系统控制面或数据面协议，具备相关开发经验；",
+      "熟悉IMS协议，具备VoLTE和VoNR开发经验；",
+      "熟悉C语言和 ARM 平台debug技能；",
+      "具备嵌入式实时操作系统原理、任务管理、底层驱动经验优先；",
+      "熟悉ARM CPU架构，具备嵌入式系统优化能力优先；",
+      "具有良好的协调能力、沟通能力以及团队合作能力；",
+      "逻辑清晰，有系统思维，热爱软件开发工作。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "无线通信协议栈软件工程师 - 小米社会招聘",
+    "error": null,
+    "tokens": 1132
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "open_url",
+     "args": {
+      "url": "https://hr.xiaomi.com/website/opportunities.html"
+     },
+     "thought": "The campus page is a marketing page. The \"浏览全部职位\" link leads to the opportunities/job list page where individual postings should be.",
+     "result": "RESULT: navigated\n\nURL: https://hr.xiaomi.com/website/opportunities.html\nTITLE: 探索机会 | 小米招聘\n\nVISIBLE TEXT (832 chars, first 2500):\n在小米\n找到属于你的热爱\n覆盖AI、手机、汽车、芯片等业务方向及研发、产品、设计、职能、市场等多类型岗位。\n工作地点\n主要工作地点\n点击任意城市，直达在招职位。\nHQ · BEIJING · 010\n北京\nR&D · SHANGHAI · 021\n上海\nR&D · WUHAN · 027\n武汉\nR&D · NANJING · 025\n南京\nR&D · SHENZHEN · 0755\n深圳\nGLOBAL · OVERSEAS\n海外\n城市\n全部\n北京\n上海\n武汉\n南京\n深圳\n招聘项目\n全部\n社招\n校招\n实习\n顶尖人才\n共 3698 个职位\n乘员舱舒适性开发工程师\n北京 / 上海\n1. 属性开发与项目交付：负责整车乘员舱舒适性属性开发及项目交付，覆盖性能目标定义与分解、开发策划、性能集成、仿真分析、试验验证及量产交付全流程；\n投递\n小米汽车-售前质量PDI\n北京\n1. 负责车辆售前质量管理体系搭建，推动交付前车辆品质持续提升；\n投递\n手机客服交付管理\n保定\n团队管理与交付达成（交付达成，问题识别与改善）\n投递\n战略规划\n北京\n1.",
+     "tokens": 3104,
+     "seconds": 8.4
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 15
+     },
+     "thought": "Click the 校招 filter to show campus-recruiting postings only.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3379,
+     "seconds": 0.9
+    },
+    {
+     "n": 3,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       18,
+       20,
+       22,
+       24,
+       26
+      ]
+     },
+     "thought": "These are individual job postings with detail URLs on the mioffice job site. Collect the first several.",
+     "result": "Collected so far: 5 (target 5).\n- '乘员舱舒适性开发工程师' -> https://xiaomi.jobs.f.mioffice.cn/index/position/7374976847739863149/detail\n- '小米汽车-售前质量PDI' -> https://xiaomi.jobs.f.mioffice.cn/index/position/7377589599957385324/detail\n- '手机客服交付管理' -> https://xiaomi.jobs.f.mioffice.cn/index/position/7701601647450294569/detail\n- '战略规划' -> https://xiaomi.jobs.f.mioffice.cn/index/position/7700937411158133018/detail\n- '无线通信协议栈软件工程师' -> https://xiaomi.jobs.f.mioffice.cn/index/position/7700814909441984831/detail\nYou are back on the list page; element indexes may have changed.",
+     "tokens": 3519,
+     "seconds": 1.0
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7374976847739863149/detail"
+     },
+     "thought": "Verify the first collected URL opens a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='小米' title='乘员舱舒适性开发工程师' type=fulltime cities=['北京', '上海'] deadline=None confidence=0.95\nrequirements: 5 items; page text 714 chars",
+     "tokens": 3834,
+     "seconds": 15.8
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://xiaomi.jobs.f.mioffice.cn/index/position/7700814909441984831/detail"
+     },
+     "thought": "Verify a second collected URL is a single job posting.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='小米' title='无线通信协议栈软件工程师' type=fulltime cities=['上海'] deadline=None confidence=0.95\nrequirements: 8 items; page text 426 chars",
+     "tokens": 3998,
+     "seconds": 11.9
+    },
+    {
+     "n": 6,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "Opened https://hr.xiaomi.com/website/opportunities.html (探索机会), which lists 3698 postings with individual detail links on xiaomi.jobs.f.mioffice.cn. Collected 5 job detail URLs (乘员舱舒适性开发工程师, 小米汽车-售前质量PDI, 手机客服交付管理, 战略规划, 无线通信协议栈软件工程师) and verified two via inspect_job — both are single postings with title, city and requirements. Note: the 校招 filter click errored, so these are from the unfiltered list (mostly社招); campus-specific filtering wasn't applied."
+     },
+     "thought": "Collected 5 individual job posting URLs from Xiaomi's opportunities list and verified two of them open single job detail pages.",
+     "result": "Finished.",
+     "tokens": 4295,
+     "seconds": 1.4
+    }
+   ],
+   "tokens": 22129,
+   "llm_calls": 6,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://hr.xiaomi.com/campus",
+   "list_url": "https://hr.xiaomi.com/website/opportunities.html",
+   "detail_pattern": "^https://xiaomi\\.jobs\\.f\\.mioffice\\.cn/index/position/\\d+/detail$",
+   "item_sig": "div.job-title-row>a.job-title",
+   "item_kind": "link",
+   "learned_from": 5
+  },
+  "nav_tokens": 22129,
+  "extract_tokens": 6166,
+  "seconds": 68.5,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://campus.163.com/",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "The site (campus.163.com) is a JS single-page app whose job listings only appear after clicking nav tabs (应届生/精英实习生/日常实习生). Every click attempt failed with an internal tool error ('AttributeError: builtin_function_or_method has no attribute _pw_impl_instance_'), and the tabs expose no hrefs. Guessed job-list routes (/app/job, /app/position, /app/jobs, /app/position/list, hash routes) all redirect to the home page or render empty. The sister site campus.game.163.com had the same click failure. No individual job posting URLs could be collected.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 2
+     },
+     "thought": "The home page has nav tabs for 应届生 (new grads), 精英实习生, 日常实习生. Clicking 应届生 should lead to a job list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 2041,
+     "seconds": 1.1
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 8
+     },
+     "thought": "The previous click errored out (tool issue). \"立即投递\" should open the job listing page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 2176,
+     "seconds": 0.7
+    },
+    {
+     "n": 3,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.163.com/app/job"
+     },
+     "thought": "Clicks are failing with a tool error. I'll try a plausible job list URL directly, e.g. /app/job or /app/position.",
+     "result": "RESULT: navigated\n\nURL: https://campus.163.com/app/job\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (184 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n项目未找到\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (18 total, showing 18; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/personal/appl",
+     "tokens": 2318,
+     "seconds": 4.1
+    },
+    {
+     "n": 4,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.163.com/app/graduate"
+     },
+     "thought": "The nav tabs are click-only (no href). Common SPA routes: /app/graduate, /app/campus, /app/position. Try /app/graduate.",
+     "result": "RESULT: navigated\n\nURL: https://campus.163.com/app/index\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (183 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n立即投递\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (19 total, showing 19; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/personal/app",
+     "tokens": 2459,
+     "seconds": 10.3
+    },
+    {
+     "n": 5,
+     "tool": "click",
+     "args": {
+      "element": 2
+     },
+     "thought": "Retry clicking the 应届生 tab; the earlier AttributeError may have been transient.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 2596,
+     "seconds": 1.2
+    },
+    {
+     "n": 6,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "投递"
+     },
+     "thought": "Search for 投递 elements to see if any expose an href I can open directly instead of clicking.",
+     "result": "1 elements match '投递':\n[8] click | 立即投递",
+     "tokens": 2734,
+     "seconds": 0.8
+    },
+    {
+     "n": 7,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.163.com/app/position"
+     },
+     "thought": "Try another plausible route for the job list page.",
+     "result": "RESULT: navigated\n\nURL: https://campus.163.com/app/index\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (183 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n立即投递\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (19 total, showing 19; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/personal/app",
+     "tokens": 2864,
+     "seconds": 11.1
+    },
+    {
+     "n": 8,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.163.com/app/jobs"
+     },
+     "thought": "The 个人中心 link is /app/personal/apply — this suggests routes under /app/personal/. But the job list route is unknown. Let me try /app/apply or /app/jobs.",
+     "result": "RESULT: navigated\n\nURL: https://campus.163.com/app/index\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (183 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n立即投递\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (19 total, showing 19; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/personal/app",
+     "tokens": 3033,
+     "seconds": 10.7
+    },
+    {
+     "n": 9,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.163.com/app/position/list"
+     },
+     "thought": "Try /app/position/list as a likely job list route.",
+     "result": "RESULT: navigated\n\nURL: https://campus.163.com/app/index\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (183 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n立即投递\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (19 total, showing 19; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/personal/app",
+     "tokens": 3179,
+     "seconds": 11.4
+    },
+    {
+     "n": 10,
+     "tool": "click",
+     "args": {
+      "element": 3
+     },
+     "thought": "Retry clicking 精英实习生 tab; if the click tool works now, it should show a job list.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3325,
+     "seconds": 1.2
+    },
+    {
+     "n": 11,
+     "tool": "scroll",
+     "args": {},
+     "thought": "Scrolling may load lazy content or reveal job cards on the home page.",
+     "result": "RESULT: no_effect\n\nURL: https://campus.163.com/app/index\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (183 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n立即投递\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (19 total, showing 19; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/personal/app",
+     "tokens": 3439,
+     "seconds": 11.0
+    },
+    {
+     "n": 12,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.163.com/app/index#/job"
+     },
+     "thought": "The SPA may use hash routing. Try /app/index#/graduate or /app/index#/job. I'll try #/job first.",
+     "result": "RESULT: navigated\n\nURL: https://campus.163.com/app/index#/job\nTITLE: 网易校园招聘\n\nVISIBLE TEXT (183 chars, first 2500):\n校园招聘\n···\n首页\n···\n应届生\n···\n精英实习生\n···\n日常实习生\n···\n走进网易\n···\n个人中心\n···\n登录/注册\n立即投递\n校园招聘\n实时动态与招聘信息      了解更多公司信息 \n联系我们\n意见反馈\n相关网站\n网易社招\n互娱校招\n雷火校招\n隐私政策 © 1997-2026 网易公司版权所有 | 浙ICP备17006647号-2\n\nELEMENTS (19 total, showing 19; use find_elements to search the rest):\n[0] click | 校园招聘\n[1] link | 首页 | https://campus.163.com/app/index\n[2] click | 应届生\n[3] click | 精英实习生\n[4] click | 日常实习生\n[5] link | 走进网易 | https://campus.163.com/app/intro/company\n[6] link | 个人中心 | https://campus.163.com/app/persona",
+     "tokens": 3676,
+     "seconds": 10.7
+    },
+    {
+     "n": 13,
+     "tool": "click",
+     "args": {
+      "element": 2
+     },
+     "thought": "One more attempt at the 应届生 tab click; if it fails again, clicks are unusable.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3849,
+     "seconds": 1.2
+    },
+    {
+     "n": 14,
+     "tool": "open_url",
+     "args": {
+      "url": "https://game.campus.163.com/"
+     },
+     "thought": "The main site's job list requires clicks which are broken. The linked 互娱校招 site (game.campus.163.com) is part of the same 网易 campus recruiting family and hosts individual job postings. Let me try its job list.",
+     "result": "RESULT: navigated\n\nURL: https://campus.game.163.com/\nTITLE: 网易互娱校招官网\n\nVISIBLE TEXT (829 chars, first 2500):\n网易游戏互娱校园招聘\n立即投递\n梦幻西游\n大话西游\n蛋仔派对\n第五人格\n燕云十六声\n漫威争锋\n阴阳师\n天下\n率土之滨\n荒野行动\n巅峰极速\n七日世界\n明日之后\n一梦江湖\n决战！平安京\n星际猎人\n暗黑破坏神：不朽\n萤火突击\n遗忘之海\n光·遇\n大话西游\n一款游戏，一生朋友！《大话西游》是网易出品的中国风情义网游系列，经典回合制旗舰，亿万口碑扛鼎之作。一个经典，多个选择！大话西游IP包含《大话西游2经典版》、《大话西游2免费版》、《大话西游》手游以及《大话西游：归来》等多款端游及手游产品。二十多年品牌沉淀，隽永的国风画风、丰富的策略玩法、轻松融洽的社区氛围，持续吸引了亿万玩家进入三界江湖，开启情义之旅。\n《大话西游2经典版 《大话西游2免费版》\n《大话西游手游》 《大话西游：归来》\n不论资排辈，珍视并成就每一个好创意\n《燕云十六声》玩法策划组长\n给敢闯的人，不设限的成长\n站在UnrealFest 2024讲台上做技术分享时，我回想起几年前在台下听GDC的自己——从台下仰望到台上分享，不过一年多一点的时间。\n加入《漫威争锋》的前三年，项目正值快速爬升期。作为电气工程跨行的我，也有",
+     "tokens": 4057,
+     "seconds": 11.2
+    },
+    {
+     "n": 15,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "Click the 应届生 tab on this site to reach the job list. Clicks may work on this different site.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 4961,
+     "seconds": 1.0
+    },
+    {
+     "n": 16,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.game.163.com/job"
+     },
+     "thought": "Clicks fail everywhere. Try a direct job list route on this site, e.g. /job or /position.",
+     "result": "RESULT: navigated\n\nURL: https://campus.game.163.com/job\nTITLE: 网易互娱校招官网\n\nVISIBLE TEXT (0 chars, first 2500):\n\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\n[2 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 5125,
+     "seconds": 6.2
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "The site (campus.163.com) is a JS single-page app whose job listings only appear after clicking nav tabs (应届生/精英实习生/日常实习生). Every click attempt failed with an internal tool error ('AttributeError: builtin_function_or_method has no attribute _pw_impl_instance_'), and the tabs expose no hrefs. Guessed job-list routes (/app/job, /app/position, /app/jobs, /app/position/list, hash routes) all redirect to the home page or render empty. The sister site campus.game.163.com had the same click failure. No individual job posting URLs could be collected."
+     },
+     "thought": "The click tool consistently fails with an internal AttributeError on every element, so I cannot open the SPA job-list tabs (应届生 / 精英实习生 / 日常实习生) where individual postings live. Direct URL guesses for the job list routes all redirect to the home page or render empty. No job posting URLs could be collected.",
+     "result": "Finished.",
+     "tokens": 4359,
+     "seconds": 1.8
+    }
+   ],
+   "tokens": 56191,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 56191,
+  "extract_tokens": 0,
+  "seconds": 111.4,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://campus-talent.alibaba.com/",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "The click tool errored on the nav item, so I opened https://campus-talent.alibaba.com/campus/position directly, which loaded the campus job list (455 postings, 10 per page). Each list item is a link to its own detail page (/campus/position/<id>). I collected all 10 items on page 1 and verified two with inspect_job: \"AI应用算法工程师\" (阿里巴巴集团, 北京/广州/杭州/上海, 10 requirement items) and \"盒马星管培生（商品采购方向）\" (盒马, 上海, 5 requirement items) — both confirmed as single job postings. Collected URLs: 199907740040, 199907640058, 199907620013, 199907640056, 199907720043, 199907640071, 199907820042, 199907720105, 199910640001, 199910620002.",
+  "found": [
+   "https://campus-talent.alibaba.com/campus/position/199907740040?deptCodes=",
+   "https://campus-talent.alibaba.com/campus/position/199907640058?deptCodes=",
+   "https://campus-talent.alibaba.com/campus/position/199907620013?deptCodes=",
+   "https://campus-talent.alibaba.com/campus/position/199907640056?deptCodes=",
+   "https://campus-talent.alibaba.com/campus/position/199907720043?deptCodes="
+  ],
+  "postings": [
+   {
+    "url": "https://campus-talent.alibaba.com/campus/position/199907740040?deptCodes=",
+    "ok": true,
+    "extraction": {
+     "company": "阿里巴巴集团",
+     "title": "AI应用算法工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "广州",
+      "杭州",
+      "上海"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "将大模型能力做成可上线、可迭代、可控成本的产品能力。通过打造数据飞轮、模型适配与后训练、评测与实验等关键手段，实现端到端的闭环交付，持续提升产品的效果与稳定性。具体职责包括以下相关方向的一项或多项：1.需求与问题定义：深入业务与产品共创需求，将诉求转化为可执行的AI任务定义，明确目标、边界、优先级与验收口径。2.方案与应用架构：在Prompt、RAG、微调、Agent等路线间做技术选型与权衡，设计端到端应用架构（含上下文、工具调用、记忆、权限与安全），并完成RAG、Memory、Tool Use、多Agent等能力的工程化落地与生产级集成。3.数据飞轮与治理：搭建高效的数据采集、清洗与标注工程流水线。前瞻性地探索合成数据与模型自标注等自循环策略，同时建立完善的数据版本追踪与质量评估体系，真正打通“模型训练-业务应用-用户反馈-数据迭代”的增强回路。4.模型适配与后训练：主导基座大模型向顶尖垂直行业专家的后训练的全链路技术演进，包括高质量的SFT、RL阶段PPO、GRPO等前沿强化学习与偏好优化算法攻坚，全面突破模型在复杂业务场景下的指令遵循精度、极致可控性与长链路逻辑推理天花板，显著提升大模型在复杂业务场景下应用能力。5.评测体系与实验：面向业务目标设计评测指标与Rubric，搭建自动化评测框架（含人工评审），建立离线基准与线上实验体系（A/B、Bandit），持续监控指标漂移与策略投机以防止效果退化。6.生产交付与运营：负责系统集成与上线发布，对线上质量、稳定性与成本负责，建立监控、告警、兜底与人工接管机制，推动持续迭代。",
+     "requirements": [
+      "计算机、数学、统计学等相关专业硕士/博士优先，优秀本科生不受限制。",
+      "有顶会论文（ACL/EMNLP/ICLR/NeurIPS/ICML等）/高影响项目/开源贡献者加分。",
+      "模型与后训练：了解Transformer/LLM模型架构、演进原理与局限；具备SFT/DPO/RL等后训练与迭代能力（含数据/评估/优化），对后训练算法有实践经验和深刻认知；拥有Agentic RL训练实操经验者优先。",
+      "Agent与系统编排：能做任务拆解与多Agent协作；熟悉RAG、Memory、Tool-Use（含MCP/类协议/Skills等）并能工程化落地；独立开发过具备一定影响力AI应用者优先。",
+      "数据构建：具备Data-centric AI意识，精通后训练所需高质量数据挖掘与构造，具备合成数据（Synthetic Data）与动作轨迹（Trajectory）构建实践经验者优先。",
+      "评测与交付：能搭建评估闭环（autorater/LLM-as-judge、离线评测、A/B）；具备测试、调试、review、安全/隐私与质量门禁能力；能基于评测结果精准分析和定位问题，具备复杂多步任务的量化评估能力者优先。",
+      "工程与系统素养：能够通过Vibe Coding快速构建项目原型；理解分布式系统/数据库/计算机系统基础；精通至少一门语言，熟练掌握Python与Pytorch；熟悉Git/命令行；了解大模型训练与推理框架（Megatron-LM、vLLM、DeepSpeed/FSDP等），有分布式训练/大规模数据处理经验（Hadoop/MaxCompute等）加分。",
+      "学习力：对AI有热情、对前沿技术与产品好奇，对未知开放，能举一反三。",
+      "动手能力：积极主动体验市场中先进的模型和产品，独立阅读论文/技术报告等并快速复现，快速主动尝试落地先进开源项目，对主流AI开源项目有贡献者优先。",
+      "技术审美：对新技术有近乎本能的渴望，能区分“能跑”与“优雅”，追求简洁、可维护、可扩展；在模型/框架/工具选型上保持高信噪比决策。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "阿里巴巴校园招聘",
+    "error": null,
+    "tokens": 2791
+   },
+   {
+    "url": "https://campus-talent.alibaba.com/campus/position/199907640058?deptCodes=",
+    "ok": true,
+    "extraction": {
+     "company": "阿里巴巴集团",
+     "title": "Agent Infra工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "广州",
+      "杭州",
+      "上海",
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "负责构建支撑AI Agent全生命周期的核心基础设施，涵盖设计构建、训练优化、安全部署、高并发调度及服务化交付等，为Agent的规模化落地提供稳定、高效、安全的底层能力。具体职责包括以下相关方向的一项或多项：1.Agent基础设施：设计高并发、可扩展的Agent框架，覆盖沙箱执行、容器编排、任务调度及状态管理，支持训练优化与安全部署。2.安全与稳定性：构建沙箱隔离与委托身份认证，确保API安全调用，并实现检查点恢复机制保障长任务可靠性。3.平台服务能力：开发LLM上下文预计算、知识检索等优化能力，封装SDK/API（如向量检索、观测体系）提升推理效率。4.AI能力产品化：模块化输出开发套件（如CLI/SKLLS），降低Agent构建与调优门槛，支持算法迭代优化。5.技术前瞻与落地：跟踪Agent生态技术进展，推动新技术规模化应用，持续优化架构性能与易用性。目标：通过高效、安全、先进的基础设施，实现AI Agent从开发到生产的全流程支持，加速规模化落地。",
+     "requirements": [
+      "基础条件：计算机、软件工程、人工智能等相关专业优先。",
+      "有顶会论文/高影响项目/开源贡献者加分。",
+      "技术基础：扎实的计算机基础（OS/网络/数据库），精通至少一门编程语言（Go/Python/Java/C++/Rust/TypeScript），熟悉后端技术栈（微服务/消息队列/缓存）及云原生（K8s/Serverless）或安全隔离技术（Docker/gVisor）。",
+      "AI Agent 专精领域：深入理解大模型原理，熟悉至少一种Agent框架（LangGraph/ADK/LangChain/AutoGen/MetaGPT等）或核心组件（RAG/工具调用/SKILLS），具备Agent全生命周期管理（训练/评测/部署）经验，有强化学习或规划算法背景优先。",
+      "Agent Ops 运维实践：掌握LLMOps（模型版本/监控/部署）及AgentOps（编排/自愈/状态管理），熟悉可观测性系统（链路追踪/日志分析）。",
+      "工程与交付能力：擅长AI Coding快速原型开发，熟悉测试与变更管理（CI/静态分析），有高并发优化或多租户隔离经验。",
+      "能力特质：对AI原生应用有热情，能复现前沿技术；追求简洁可扩展的架构，沟通协作能力强。",
+      "加分项：有Agent优化实战经验、参与Agent平台开发、熟悉上下文工程或多Agent协同系统。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "阿里巴巴校园招聘",
+    "error": null,
+    "tokens": 2123
+   },
+   {
+    "url": "https://campus-talent.alibaba.com/campus/position/199907620013?deptCodes=",
+    "ok": true,
+    "extraction": {
+     "company": "阿里巴巴集团",
+     "title": "AI应用研发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "广州",
+      "杭州",
+      "厦门",
+      "上海",
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "聚焦核心业务场景，利用Agent等前沿技术推动AI落地。你将参与从需求洞察到系统构建的全流程，通过研发智能应用与工具，提升业务效率与效果，实现技术驱动业务增长的完整闭环，推动智能规模化演进，实现技术价值转化。具体职责包括以下相关方向的一项或多项：1.需求理解与归因：深入业务场景，利用数据挖掘与特征分析完成现象归因；精准识别高价值问题，将模糊的业务痛点转化为明确的 AI 解决目标。2.架构设计：面向具体业务需求，设计 AI 原生系统架构；参与 Agent 系统核心模块的规划，包括记忆管理、推理策略与工具编排，兼顾架构的灵活性、可扩展性与工程可落地性。3.知识与环境构建：搭建AI与现有业务系统的交互环境，涵盖 API 接入、RAG 知识库构建、记忆方案设计；持续优化召回质量与上下文注入策略，为模型提供准确、及时的执行环境与知识支撑。4.核心能力实现：负责Agent关键模块的工程落地，实现意图识别、任务拆解与反思纠错闭环；封装标准化SDK/API服务，构建Agent观测体系，实现全链路追踪与多维归因分析。5.系统迭代与演进：建立搭建自动化评测与回测机制，通过调优与Case分析不断收敛效果与性能提升的最优路径；沉淀方法论与可复用组件，推动 AI 能力从单点验证走向规模化落地。6.性能优化：优化高并发场景下的系统性能，通过异步处理与降级策略保障稳定性，通过低侵入性观测手段保障系统的长期稳定运行。",
+     "requirements": [
+      "计算机、软件工程、人工智能等相关专业优先。",
+      "AI编程工具重度玩家：Cursor、Claude code等AI编程工具重度或顶级玩家，具备极强的Prompt编写与调优能力，有过完整的项目级开发经验，理解如何让AI写出生产级代码。",
+      "大模型能力理解与掌握：理解主流LLM的能力与局限，能够清晰拆解任务并通过LLM或确定性逻辑兜底实现；熟悉主流大模型的应用范式(Context Engineering、Prompt Engineering、Agent、工具/函数调用等等)及主流Agent框架(如LangChain等)，具备大模型幻觉、Prompt注入等风险的工程化应对思路。",
+      "扎实的代码和工程能力：具备扎实的计算机基础知识，深入理解数据结构、算法、网络和操作系统等相关知识，能至少在一种主流编程语言（如 Java / Python / JS 等）上有深度的实践经验，掌握常见工程实践并具备优秀的Coding 能力，能够根据场景灵活选型并快速上手。",
+      "学习能力： 具备快速啃透前沿论文（Paper）的能力，并能将理论知识转化为工程代码。",
+      "开放性与动手能力： 拒绝纸上谈兵，有自己独立完成的小项目（开源项目或个人 Demo），展现极客精神。",
+      "好奇心与想象力： 面对未知事物有独特的想法，具备敏锐的问题定义能力和坚韧的解决问题能力。",
+      "审美追求： 技术亦有审美，鼓励你提出能提出打动人心、简洁优雅的好想法。",
+      "高能动性： 具备强烈的自驱力，能够主动探索边界，而不是等待被分配任务。",
+      "加分项：有AI应用或Agent实际落地经验：包括不限于RAG系统、多智能体编排、结合MCP、Skill等的Agent项目，有可展示的项目/实习成果者优先。",
+      "加分项：开源贡献或技术影响力：在Github上有高质量AI项目、技术博客或社区影响力。",
+      "加分项：对AI Infra有基本理解：了解vLLM、Ollama等推理框架原理，理解延迟优化、KV cache优化、流式输出等工程全局视角。",
+      "加分项：在 CV（计算机视觉）或 NLP（自然语言处理）方向有扎实的理论基础，有实际业务场景模型训练(SFT、RL)等经验的优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "阿里巴巴校园招聘",
+    "error": null,
+    "tokens": 2695
+   },
+   {
+    "url": "https://campus-talent.alibaba.com/campus/position/199907640056?deptCodes=",
+    "ok": true,
+    "extraction": {
+     "company": "阿里巴巴集团",
+     "title": "AI Infra工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "成都",
+      "广州",
+      "杭州",
+      "上海",
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "在这里，你将成为大模型技术落地的“幕后推手”。你将参与构建支撑千卡/万卡规模的 AI 计算基础设施，通过软硬件协同优化，解决大模型在训练、推理、调度全链路中的工程挑战。你的代码将直接决定大模型训练的效率、推理的响应速度以及集群资源的利用率，为 AI 时代的算力底座注入核心动力。具体的职责包括以下相关方向的一项或多项：1. 算力基建与分布式训练：深入分布式训练架构，优化通信与底层算子性能，解决大规模集群通信瓶颈，提升模型训练的吞吐量与计算效率。参与研究新的训练框架和模式。极致推理加速：针对大规模推理场景，研发高性能推理引擎，通过kernel、框架、与算法结合的有损优化等手段，实现极致的低延迟与高并发。2. 智能化资源调度与系统：构建大规模 GPU 集群的统一调度与编排系统，实现算力资源的弹性分配与自动化调度，设计与优化面向 AI 计算场景的高性能通信、存储系统，保障海量任务的极致的效率。3. 工程效率与平台化建设：打造一体化的平台，覆盖大模型研发和迭代的全流程，降低模型迭代门槛，提升研发效能。",
+     "requirements": [
+      "计算机、软件工程等相关专业优先。",
+      "热衷于数据结构和算法、在ACM大赛成绩优异者优先；有顶会论文/高影响项目/开源贡献者加分。",
+      "系统工程与编程能力：具备良好的系统工程基础，熟悉 Linux 开发环境，掌握 Python、Go、Java 等至少一门编程语言，具备扎实的工程实现能力。",
+      "分布式系统：了解分布式系统基本原理（如一致性、容错、扩展性等）。",
+      "AI 系统领域专业知识：对于以下领域中的一项或者多项具备专业能力：了解 AI 的基本原理与常见算法，理解模型训练任务的基本流程及其资源需求。了解主流训练推理框架（如 PyTorch、TensorFlow、vLLM、sglang）的基本使用方式及训练流程。了解异构计算或高性能计算体系，有 GPU 相关优化经验者优先。",
+      "沟通能力：能与跨域岗位，如：算法、产品等，进行良好的沟通。",
+      "跨域视野：有较宽的技术视野与知识面，对算法研发流程、数据、GPU调度、训练、推理等相关领域的技术逻辑都有涉猎。",
+      "系统思维：乐于挑战复杂系统的性能极限，具备良好的性能分析与调优能力，喜欢从底层视角拆解并解决问题。",
+      "极客精神：对 AI 大模型技术充满热情，具备快速学习新技术的能力，渴望在高性能计算领域实现技术突破。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "阿里巴巴校园招聘",
+    "error": null,
+    "tokens": 2157
+   },
+   {
+    "url": "https://campus-talent.alibaba.com/campus/position/199907720043?deptCodes=",
+    "ok": true,
+    "extraction": {
+     "company": "阿里巴巴集团",
+     "title": "AI Agent优化工程师-训练/数据/评测",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "这是一个综合的AI推理、优化的技术岗位，适合希望从事以下工作的候选人投递：● 希望从事AI应用构建与模型优化工作的候选人 ● 希望从事AI应用数据构建与自动化评测工作的候选人 ● 希望从事多模态AI应用构建与算法优化工作的候选人。围绕真实业务核心场景，参与AI应用的系统化构建与优化，把AI变为业务增长引擎，具体职责包括以下相关方向的一项或多项：1、AI应用全生命周期演进：深度参与业务问题建模、应用架构设计、上下文工程、训练数据构建、自动化评估体系、模型后训练优化等；2、数据飞轮构建：打造高质量数据生产链路，探索合成数据（Synthetic Data）与高效蒸馏技术方案，跑通“业务-模型-反馈”迭代闭环；3、评测体系构建：面向业务目标，设计完备的AI应用效果评估体系，构建自动化评估框架，建立离线评估与在线业务指标联动的量化评估能力；4、强化学习与奖励机制设计：构建可工程化的Reward体系与RL训练环境，提升模型在垂直业务场景中的可控性与泛化能力；5、AI外部能力体系搭建：实现AI应用所需的知识库（RAG）、长短期记忆系统（Memory）、工具调用、多Agent协作框架等；6、多模态AI应用开发：构建AI应用的多模态感知与推理能力，解决在UI自动化、视觉理解与审核、多模态会话等场景的落地应用问题。",
+     "requirements": [
+      "专业要求：计算机、数学、统计学等相关专业硕士/博士优先，优秀本科生不受限制；",
+      "模型理解与优化：深入理解Transformer和主流LLM模型架构演进原理，对后训练算法有实操经验和深刻认知，拥有Agentic RL训练实操经验者优先；",
+      "AI应用构建能力：掌握主流AI协议（MCP、Skills等）、记忆系统（Memory）、知识库（RAG），独立开发过具备一定影响力AI应用者优先；",
+      "代码与工程能力：较强Python编程能力，熟练掌握Pytorch，了解大模型训练与推理框架（Megatron-LM、vLLM、DeepSpeed等），能高效处理分布式环境下的工程问题；",
+      "数据构建能力：有很强的Data-centric AI的意识，精通后训练所需高质量数据挖掘与构造，具备合成数据（Synthetic Data）与动作轨迹（Trajectory）构建实操经验者优先；",
+      "评测能力：拒绝盲目调参，能针对Agent任务设计科学的评测体系（LLM-as-a-Judge），能基于评测结果精准分析和定位问题，具备复杂多步任务的量化评估能力者优先。",
+      "对新技术有近乎本能的渴望，能够独立阅读论文/技术报告等并快速复现，快速主动尝试落地先进开源项目，对主流AI开源项目有贡献者优先。",
+      "加分项：1、在AI顶会（ACL/EMNLP/ICLR/NeurIPS/ICML等）发表大模型评测、数据合成、Agent、RL相关一作或共一论文；2、知名大模型评测框架或高质量开源数据核心贡献者；3、极强的数学功底和逻辑分析能力，对高质量数据和评测有端到端闭环经验。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "阿里巴巴校园招聘",
+    "error": null,
+    "tokens": 2352
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 2
+     },
+     "thought": "The home page has a \"职位\" nav item. Clicking it should lead to the job search/list page where individual postings are listed.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 7594,
+     "seconds": 0.7
+    },
+    {
+     "n": 2,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus-talent.alibaba.com/campus/position"
+     },
+     "thought": "The click tool errored. I'll try the likely job list URL directly: /campus/position or /campus/jobs. Start with /campus/position.",
+     "result": "RESULT: navigated\n\nURL: https://campus-talent.alibaba.com/campus/position?batchId=100000760001\nTITLE: 阿里巴巴校园招聘\n\nVISIBLE TEXT (1942 chars, first 2500):\n首页\n阿里星\n职位\n业务介绍\n招聘动态\n个人中心\n更多招聘\n登录\n筛选\n清除\n项目类型\n应届生\n阿里巴巴2027届应届生\n实习生\n阿里巴巴日常实习生\n阿里巴巴研究型实习生\n顶尖人才计划\n阿里星-27届应届生\n职位类别\n技术类\n游戏类\n运营类\n产品类\n内容类\n职能类\n营销类\n设计类\n风险管理类\n销售类\n物流类\n数据类\n其他\n工作地点\n杭州\n北京\n上海\n广州\n深圳\n更多\n业务集团/公司 业务介绍\n阿里巴巴控股集团\nAI医药\n阿里安全\n达摩院\n平台技术\n总务&不动产管理部\n橙翼\n淘天集团\n淘宝平台\n智能算法产品事业部\n阿里妈妈\n业务技术-营销交易\n业务技术-用户技术\n业务技术-天猫技术\n业务技术-供应链产技\n业务技术-供给技术\n业务技术-直播技术\n业务技术-物流技术\n业务技术-原生技术\n业务技术-体验设计\n业务技术-Meta技术\n业务技术-音视频技术\n1688事业部\n淘工厂\n商业智能&决策支持\n淘宝闪购\n即时零售业务中心\n技术中心\n平台效率产品中心\n平台业务中心\n飞猪\n技术部\n大住宿\n阿里国",
+     "tokens": 7744,
+     "seconds": 7.5
+    },
+    {
+     "n": 3,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87,
+       88
+      ]
+     },
+     "thought": "Elements 79-88 are individual job postings with distinct detail URLs. Collect them.",
+     "result": "Collected so far: 10 (target 5).\n- 'AI应用算法工程师 | 更新于 2026-09-03 | 技术类 | 北京 / 广州 / 杭州 / ' -> https://campus-talent.alibaba.com/campus/position/199907740040?deptCodes=\n- 'Agent Infra工程师 | 更新于 2026-09-03 | 技术类 | 北京 / 广州 / ' -> https://campus-talent.alibaba.com/campus/position/199907640058?deptCodes=\n- 'AI应用研发工程师 | 更新于 2026-08-24 | 技术类 | 北京 / 广州 / 杭州 / ' -> https://campus-talent.alibaba.com/campus/position/199907620013?deptCodes=\n- 'AI Infra工程师 | 更新于 2026-08-24 | 技术类 | 北京 / 成都 / 广州 ' -> https://campus-talent.alibaba.com/campus/position/199907640056?deptCodes=\n- 'AI Agent优化工程师-训练/数据/评测 | 更新于 2026-08",
+     "tokens": 4877,
+     "seconds": 0.6
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://campus-talent.alibaba.com/campus/position/199907740040?deptCodes="
+     },
+     "thought": "Verify the first collected URL opens a single job posting with title and duties/requirements.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='阿里巴巴集团' title='AI应用算法工程师' type=fulltime cities=['北京', '广州', '杭州', '上海'] deadline=None confidence=0.95\nrequirements: 10 items; page text 2151 chars",
+     "tokens": 5594,
+     "seconds": 17.6
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://campus-talent.alibaba.com/campus/position/199910640001?deptCodes="
+     },
+     "thought": "Verify a second URL (盒马星管培生) is also a single posting.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='盒马' title='盒马星管培生（商品采购方向）' type=fulltime cities=['上海'] deadline=None confidence=0.9\nrequirements: 5 items; page text 739 chars",
+     "tokens": 5767,
+     "seconds": 13.3
+    },
+    {
+     "n": 6,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "The click tool errored on the nav item, so I opened https://campus-talent.alibaba.com/campus/position directly, which loaded the campus job list (455 postings, 10 per page). Each list item is a link to its own detail page (/campus/position/<id>). I collected all 10 items on page 1 and verified two with inspect_job: \"AI应用算法工程师\" (阿里巴巴集团, 北京/广州/杭州/上海, 10 requirement items) and \"盒马星管培生（商品采购方向）\" (盒马, 上海, 5 requirement items) — both confirmed as single job postings. Collected URLs: 199907740040, 199907640058, 199907620013, 199907640056, 199907720043, 199907640071, 199907820042, 199907720105, 199910640001, 199910620002."
+     },
+     "thought": "Collected 10 individual campus job posting URLs from the Alibaba campus recruitment job list, and verified two of them with inspect_job — both are single postings with title, cities and requirements.",
+     "result": "Finished.",
+     "tokens": 6165,
+     "seconds": 1.5
+    }
+   ],
+   "tokens": 37741,
+   "llm_calls": 6,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://campus-talent.alibaba.com/",
+   "list_url": "https://campus-talent.alibaba.com/campus/position?batchId=100000760001",
+   "detail_pattern": "^https://campus\\-talent\\.alibaba\\.com/campus/position/\\d+\\?deptCodes=$",
+   "item_sig": "div.PositionListCard--pcPositionListCard--cdsEg95>a.PositionListCard--linkContainer--zGIc15D",
+   "item_kind": "link",
+   "learned_from": 5
+  },
+  "nav_tokens": 37741,
+  "extract_tokens": 13409,
+  "seconds": 83.6,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://campus.didiglobal.com/",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "Opened the 滴滴 campus recruiting job list (campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs), which shows 16 校园招聘 postings. Each posting is a link to its own detail page (#/job/<uuid>). Collected 5 new-graduate (27届秋招) postings: 测试开发工程师-企业级事业部, 国际化运营分析师（葡语）, 数据分析师（国际化金融）, 数据分析师, Golang研发工程师. Verified two of them with inspect_job — both are single job postings with title, city, type and requirements.",
+  "found": [
+   "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/26474498-9b2b-4287-b4b1-8059de06f676",
+   "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/84a3b703-c978-4dce-bd9f-6c93764c8468",
+   "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/b1122e51-227a-429e-a54d-6acd2f337e3e",
+   "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/b63a0b67-25ea-4fe8-85af-710b9bb2f950",
+   "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/6c268eb9-5ee5-4566-a9cc-7cc90e7f9805"
+  ],
+  "postings": [
+   {
+    "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/26474498-9b2b-4287-b4b1-8059de06f676",
+    "ok": true,
+    "extraction": {
+     "company": "滴滴",
+     "title": "27届秋招-测试开发工程师-企业级事业部",
+     "job_type": "fulltime",
+     "cities": [
+      "天津"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "岗位职责：\n1、参与企业级产品的功能测试、回归测试及发布质量把关；\n2、运用AI工具（如AI测试生成、自修复测试框架、LLM辅助测试用例设计）提升测试覆盖率和执行效率；\n3、参与搭建和维护自动化测试流水线，将AI能力嵌入CI/CD质量门禁；\n4、探索并落地AI在测试数据生成、缺陷预测、智能回归选型等场景的应用。",
+     "requirements": [
+      "2027届毕业生，本科及以上学历，计算机科学、软件工程、人工智能、数学等相关专业；",
+      "熟悉至少一门编程语言（Python/Go/Java），了解常见测试框架；具备基本的数据结构与算法能力；",
+      "了解LLM基本原理及AI应用常见风险；有使用AI工具辅助学习或工作的实践经验；",
+      "具备良好的沟通能力和团队协作意识；有自动化测试项目经验或熟悉Git/CI/CD基础者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "滴滴 - 校园招聘",
+    "error": null,
+    "tokens": 1668
+   },
+   {
+    "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/84a3b703-c978-4dce-bd9f-6c93764c8468",
+    "ok": true,
+    "extraction": {
+     "company": "滴滴",
+     "title": "27届秋招-国际化运营分析师（国际化外卖-葡语）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "岗位职责：\n1、参与拉美市场战略研究，支持业务模式设计与落地；\n2、分析商户数据，制定增长策略并指导业务团队高效执行；\n3、优化运营政策，提升商户活跃度与经营效益；\n4、策划营销活动，协调资源推动方案实施；\n5、制定区域竞争策略，提升市场份额；\n6、协同多部门优化当地业务运营全流程。",
+     "requirements": [
+      "2027届毕业生，本科及以上学历，葡语专业优先，有互联网运营/策略相关实习经验者加分；",
+      "具备优秀的跨团队沟通能力，英语流利，葡语可作为工作语言；",
+      "逻辑严谨，数据敏感，掌握SQL者优先；",
+      "自驱力强，具备良好的团队协作能力和业务洞察力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "滴滴 - 校园招聘",
+    "error": null,
+    "tokens": 1580
+   },
+   {
+    "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/b1122e51-227a-429e-a54d-6acd2f337e3e",
+    "ok": true,
+    "extraction": {
+     "company": "滴滴",
+     "title": "27届秋招-数据分析师（国际化金融）",
+     "job_type": "fulltime",
+     "cities": [
+      "上海",
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "岗位职责：\n1、负责业务数据的梳理和报表搭建，监控核心指标异动并定位问题；\n2、参与AB测试设计，量化活动/策略效果，提出迭代优化建议；\n3、协助团队挖掘数据insights，洞察业务机会点，输出可落地的商业分析报告。",
+     "requirements": [
+      "2027届毕业生，本科及以上学历，数学/统计/计算机/金融背景优先；",
+      "良好的数据分析工具应用经验，熟练使用SQL/Excel，对数据可视化有一定认识和经验；",
+      "良好的建模实操经验，熟练使用Python/R等工具，对模型的原理和实现有一定理解；",
+      "具有良好的沟通协调能力和逻辑思维能力，有责任感、认真细心。",
+      "具备 AI 工具应用意识，乐于用新工具提升效率；有 AI 工具使用习惯或提效案例者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "滴滴 - 校园招聘",
+    "error": null,
+    "tokens": 1622
+   },
+   {
+    "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/b63a0b67-25ea-4fe8-85af-710b9bb2f950",
+    "ok": true,
+    "extraction": {
+     "company": "滴滴",
+     "title": "27届秋招-数据分析师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "岗位职责：\n1、科学方法与评估体系建设：参与实验设计、因果推断与科学评估方法的研究、验证和应用，结合业务场景优化分析框架，探索非实验场景的评估路径，沉淀可复用的方法与案例；\n2、评估产品与平台落地：参与随机实验、观测性因果推断、异动归因等评估产品建设，将科学方法与实验管理规范转化为平台能力和分析工具，提升业务评估效率与结果可信度；\n3、AI 与科学评估融合：探索大模型在实验设计、分析代码生成、结果解读与科学性检查中的应用，参与构建评估类 Skill、Agent 和自动化分析流程；通过方法校验、案例评测与结果核验，提升 AI 分析的准确性、稳定性与可复现性；\n4、关键业务评估问题分析：参与公司重要业务线的实验分析与策略效果评估，完成数据处理、方法验证和结果解读；针对无法开展 AB 实验的场景，应用适合的因果推断方法，识别方法假设与结论边界，为业务决策提供依据；\n5、科学评估文化建设：参与标准评估流程、操作规范及知识案例建设，协助开展研讨班、圆桌会和业务培训，推广科学实验与因果评估方法，提升业务团队的评估能力。",
+     "requirements": [
+      "2027届毕业生，硕士及以上学历，统计学、数据科学、数学、计算机、计量经济学等相关专业；",
+      "有数据科学、实验评估或因果分析相关科研、实习经历者优先；",
+      "具备扎实的概率论与数理统计基础，理解统计检验、回归分析及 AB 实验基本原理；对因果推断与实验科学有浓厚兴趣，了解 DID、SDID、SCM 等方法或有相关项目经历者优先；",
+      "熟练使用 SQL、Python，熟悉 Pandas、NumPy 等常用数据分析工具，能够完成数据处理、统计分析与方法验证；具备良好的数据敏感度，能结合业务问题清晰表达分析结论；",
+      "对 AI 与数据科学的结合有强烈好奇心，有使用 ChatGPT、Claude Code 等工具开展分析、编程或搭建工作流的实践；能够核验 AI 生成的代码与结论，对方法适用性和结果正确性保持独立判断。有 Agent、Skill 或自动化分析项目经历者优先；",
+      "愿意深耕科学评估与中台能力建设，善于将具体问题抽象为可复用的方法；学习主动、诚实严谨，具备良好的沟通协作能力与责任心，乐于通过技术和方法解决实际业务问题。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "滴滴 - 校园招聘",
+    "error": null,
+    "tokens": 2609
+   },
+   {
+    "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/6c268eb9-5ee5-4566-a9cc-7cc90e7f9805",
+    "ok": true,
+    "extraction": {
+     "company": "滴滴",
+     "title": "27届秋招-Golang研发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "岗位职责：\n1、参与滴滴集团内部自建私有云服务的控制台设计、研发工作，建设面向集团内部用户的私有云云产品统一门户；\n2、参与设计研发订单系统，提升用户云产品资源申请、更配、下线全生命周期易用性和体验一致性；\n3、参与建设子产品控制台，从分散到集中，统一交互风格，提升易用性和体验一致性。",
+     "requirements": [
+      "2027届毕业生，本科/硕士及以上学历，计算机相关专业优先；",
+      "计算机基础扎实：熟练掌握操作系统、数据结构与算法能力；",
+      "熟练掌握golang/C/rust 中的一种或者多种，秉承良好的代码质量和风格；",
+      "热爱编程，有强烈的求知欲、好奇心和责任心；",
+      "踏实靠谱，具备良好的沟通能力和协作能力；",
+      "热衷于钻研业界前沿技术者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "滴滴 - 校园招聘",
+    "error": null,
+    "tokens": 1608
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "The 校园招聘 nav link points to #/jobs, which should be the job list page. Expect a list of postings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 2396,
+     "seconds": 0.7
+    },
+    {
+     "n": 2,
+     "tool": "open_url",
+     "args": {
+      "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs"
+     },
+     "thought": "Open the jobs list URL directly since the click errored.",
+     "result": "RESULT: navigated\n\nURL: https://campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs\nTITLE: 滴滴 - 校园招聘\n\nVISIBLE TEXT (40756 chars, first 2500):\n校园招聘\n首页\n校园招聘\n未来精英\n滴滴生活\n日常实习\n登录\n职位筛选\n清除\n已选 0 条件 | 16 结果\n职位搜索\n项目\n2027届-秋招\n职能类型\n职位性质\n全职\n兼职\n实习\n其他\n工作地点\n北京市\n杭州市\n上海市\n天津市\n所属部门\nCTO\n国际化事业群\n用户平台部\n企业服务事业群\n在招职位 分享\n急 27届秋招-测试开发工程师-企业级事业部\n发布于 2026-11-23\n企业服务事业群\n| 全职\n全职\n| 工程-质量技术\n工程-质量技术\n| 天津市\n天津市\n岗位职责：1、参与企业级产品的功能测试、回归测试及发布质量把关；2、运用AI工具（如AI测试生成、自修复测试框架、LLM辅助测试用例设计）提升测试覆盖率和执行效率；3、参与搭建和维护自动化测试流水线，将AI能力嵌入CI/CD质量门禁；4、探索并落地AI在测试数据生成、缺陷预测、智能回归选型等场景的应用。任职要求：1、2027届毕业生，本科及以上学历，计算机科学、软件工程、人工智能、数学等相关专业；2、熟悉至少一门编程语言（Pyth",
+     "tokens": 2530,
+     "seconds": 9.4
+    },
+    {
+     "n": 3,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       21,
+       22,
+       23,
+       24,
+       25
+      ]
+     },
+     "thought": "Elements 21-36 are individual job postings with distinct #/job/<uuid> URLs. Collect the first five.",
+     "result": "Collected so far: 5 (target 5).\n- '急 | 27届秋招-测试开发工程师-企业级事业部 | 发布于 2026-11-23 | 企业服务事业' -> https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/26474498-9b2b-4287-b4b1-8059de06f676\n- '急 | 27届秋招-国际化运营分析师（国际化外卖-葡语） | 发布于 2026-10-28 | 国际' -> https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/84a3b703-c978-4dce-bd9f-6c93764c8468\n- '急 | 27届秋招-数据分析师（国际化金融） | 发布于 2026-10-28 | 国际化事业群 |' -> https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/b1122e51-227a-429e-a54d-6acd2f337e3e\n- '急 | 27届秋招-数据分析师 | 发布于 2026-10-16 | CTO | CTO | | |' -> https://campus.didiglobal.com/",
+     "tokens": 6273,
+     "seconds": 0.8
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/26474498-9b2b-4287-b4b1-8059de06f676"
+     },
+     "thought": "Verify the first collected URL opens a single job detail page with duties and requirements.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='滴滴' title='27届秋招-测试开发工程师-企业级事业部' type=fulltime cities=['天津'] deadline=None confidence=0.95\nrequirements: 4 items; page text 1349 chars",
+     "tokens": 6845,
+     "seconds": 19.5
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/84a3b703-c978-4dce-bd9f-6c93764c8468"
+     },
+     "thought": "Verify a second collected URL is also a single posting.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='滴滴' title='27届秋招-国际化运营分析师（国际化外卖-葡语）' type=fulltime cities=['北京'] deadline=None confidence=0.95\nrequirements: 4 items; page text 1189 chars",
+     "tokens": 7034,
+     "seconds": 19.4
+    },
+    {
+     "n": 6,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "Opened the 滴滴 campus recruiting job list (campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs), which shows 16 校园招聘 postings. Each posting is a link to its own detail page (#/job/<uuid>). Collected 5 new-graduate (27届秋招) postings: 测试开发工程师-企业级事业部, 国际化运营分析师（葡语）, 数据分析师（国际化金融）, 数据分析师, Golang研发工程师. Verified two of them with inspect_job — both are single job postings with title, city, type and requirements."
+     },
+     "thought": "Collected 5 distinct 2027届秋招 campus job postings from the 滴滴 campus recruiting job list, each with its own #/job/<uuid> detail URL. Two were verified via inspect_job as single postings with duties and requirements.",
+     "result": "Finished.",
+     "tokens": 7369,
+     "seconds": 1.7
+    }
+   ],
+   "tokens": 32447,
+   "llm_calls": 6,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://campus.didiglobal.com/",
+   "list_url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs",
+   "detail_pattern": null,
+   "item_sig": "div.container-aOp138AX_X>a.link-txmgVOCVz9",
+   "item_kind": "link",
+   "learned_from": 5
+  },
+  "nav_tokens": 32447,
+  "extract_tokens": 9087,
+  "seconds": 97.2,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "The campus recruitment landing page (https://career.huawei.com/cn/campus-recruitment) loaded fine, but every click action failed with a tool error (AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'), including the \"查看职位\" and \"搜索\" entries that lead to the job list. Attempts to reach the job list via direct URLs (/cn/campus-recruitment/job-list, /job-search, /job, /reccampportal/portal5/job-search.html, /job-list.html) all returned 404. Without a working click or a valid job-list URL, no individual job posting pages could be reached or collected.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "This is the campus recruitment landing page. Element [9] \"查看职位\" under 应届生职位 should lead to a job list of new-graduate postings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3781,
+     "seconds": 0.9
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 8
+     },
+     "thought": "Clicking 搜索 (Search) may open a job search page with a list of postings. If it fails, I'll try find_elements for 职位.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3914,
+     "seconds": 0.7
+    },
+    {
+     "n": 3,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html"
+     },
+     "thought": "The original site URL is the portal5 campus-recruitment page. Job lists on Huawei's career site are often at /reccampportal/portal5/campus-recruitment.html with a job list section. Let me try the known job search page path.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment\nTITLE: 校园招聘\n\nVISIBLE TEXT (2093 chars, first 2500):\n挑战课题专项招聘 校园招聘 社会招聘 博士后 走进华为 成长与生活\n登录\n搜索\n应届生职位\n2027届应届生招聘对象：\n2027年1月1日-2027年12月31日毕业的国内高校本科生与硕士研究生；\n2026年1月1日-2027年12月31日毕业的国内高校博士生与海外高校本硕博学生。\n查看职位 职位推荐\n实习生职位\n华为实习生招聘计划是面向海内外在校优秀大学生开放的实习项目，为学生提供了解华为、到企业实践的机会。\n查看职位 职位推荐\n校招活动\n最新活动\n成渝平台\n杭厦平台\n京津东北平台\n江山平台\n上合平台\n武长平台\n西安平台\n粤港澳平台\n留学生平台\n陆上行舟 | 我们一起，共赴勇敢新世界！\n2026年12月08日\n华为2027届应届生招聘录用意向书发放！\n2026年11月30日\n现场采访 | 从一场面试走向同行\n2026年11月06日\n从引路到同行 | 聆听面试官找寻同路人的分享\n2026年10月12日\n走进清北，关于选择与同行，他们这样说\n2026年9月29日\n加入华为，共创美好未来\n01 推动科技创新\n你能切实参与AI、数智化、超级计算",
+     "tokens": 4088,
+     "seconds": 7.1
+    },
+    {
+     "n": 4,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "\"查看职位\" under 应届生职位 should navigate to the new-graduate job list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4215,
+     "seconds": 1.2
+    },
+    {
+     "n": 5,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/cn/campus-recruitment/job-list"
+     },
+     "thought": "Huawei's job search page is typically at /reccampportal/portal5/campus-recruitment.html with a job list, or /cn/campus-recruitment/job-list. Let me try a plausible job list path.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment/job-list\nTITLE: \n\nVISIBLE TEXT (51 chars, first 2500):\nSorry, the page you are\nlooking for does not exist.\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 4379,
+     "seconds": 2.9
+    },
+    {
+     "n": 6,
+     "tool": "go_back",
+     "args": {},
+     "thought": "Return to the campus recruitment page to inspect its elements and find the correct job list URL.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment\nTITLE: 校园招聘\n\nVISIBLE TEXT (2093 chars, first 2500):\n挑战课题专项招聘 校园招聘 社会招聘 博士后 走进华为 成长与生活\n登录\n搜索\n应届生职位\n2027届应届生招聘对象：\n2027年1月1日-2027年12月31日毕业的国内高校本科生与硕士研究生；\n2026年1月1日-2027年12月31日毕业的国内高校博士生与海外高校本硕博学生。\n查看职位 职位推荐\n实习生职位\n华为实习生招聘计划是面向海内外在校优秀大学生开放的实习项目，为学生提供了解华为、到企业实践的机会。\n查看职位 职位推荐\n校招活动\n最新活动\n成渝平台\n杭厦平台\n京津东北平台\n江山平台\n上合平台\n武长平台\n西安平台\n粤港澳平台\n留学生平台\n陆上行舟 | 我们一起，共赴勇敢新世界！\n2026年12月08日\n华为2027届应届生招聘录用意向书发放！\n2026年11月30日\n现场采访 | 从一场面试走向同行\n2026年11月06日\n从引路到同行 | 聆听面试官找寻同路人的分享\n2026年10月12日\n走进清北，关于选择与同行，他们这样说\n2026年9月29日\n加入华为，共创美好未来\n01 推动科技创新\n你能切实参与AI、数智化、超级计算",
+     "tokens": 2401,
+     "seconds": 5.4
+    },
+    {
+     "n": 7,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "\"查看职位\" is a JS click element that should open the job list. Retrying now that the page is fully loaded.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4649,
+     "seconds": 1.3
+    },
+    {
+     "n": 8,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/cn/campus-recruitment/job-search"
+     },
+     "thought": "Huawei's job search page is typically at /reccampportal/portal5/campus-recruitment.html with a job list, or /cn/campus-recruitment/job-search. Let me try the job search path.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment/job-search\nTITLE: \n\nVISIBLE TEXT (51 chars, first 2500):\nSorry, the page you are\nlooking for does not exist.\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 4818,
+     "seconds": 2.8
+    },
+    {
+     "n": 9,
+     "tool": "go_back",
+     "args": {},
+     "thought": "Return to campus recruitment page and search elements for job-related links.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment\nTITLE: 校园招聘\n\nVISIBLE TEXT (2093 chars, first 2500):\n挑战课题专项招聘 校园招聘 社会招聘 博士后 走进华为 成长与生活\n登录\n搜索\n应届生职位\n2027届应届生招聘对象：\n2027年1月1日-2027年12月31日毕业的国内高校本科生与硕士研究生；\n2026年1月1日-2027年12月31日毕业的国内高校博士生与海外高校本硕博学生。\n查看职位 职位推荐\n实习生职位\n华为实习生招聘计划是面向海内外在校优秀大学生开放的实习项目，为学生提供了解华为、到企业实践的机会。\n查看职位 职位推荐\n校招活动\n最新活动\n成渝平台\n杭厦平台\n京津东北平台\n江山平台\n上合平台\n武长平台\n西安平台\n粤港澳平台\n留学生平台\n陆上行舟 | 我们一起，共赴勇敢新世界！\n2026年12月08日\n华为2027届应届生招聘录用意向书发放！\n2026年11月30日\n现场采访 | 从一场面试走向同行\n2026年11月06日\n从引路到同行 | 聆听面试官找寻同路人的分享\n2026年10月12日\n走进清北，关于选择与同行，他们这样说\n2026年9月29日\n加入华为，共创美好未来\n01 推动科技创新\n你能切实参与AI、数智化、超级计算",
+     "tokens": 2835,
+     "seconds": 4.3
+    },
+    {
+     "n": 10,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "\"查看职位\" should open the job list. Retrying now that the page is fully loaded and elements are enumerated.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5083,
+     "seconds": 1.5
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/reccampportal/portal5/job-search.html"
+     },
+     "thought": "Huawei's actual job search page lives under the portal5 app. A common URL is /reccampportal/portal5/campus-recruitment.html#job-list or /reccampportal/portal5/job-search.html. Let me try the job-search portal page.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/reccampportal/portal5/job-search.html\nTITLE: HTTP状态 404 - 未找到\n\nVISIBLE TEXT (114 chars, first 2500):\nHTTP状态 404 - 未找到\n类型 状态报告\n消息 请求的资源[/reccampportal/portal5/job-search.html]不可用\n描述 源服务器未能找到目标资源的表示或者是不愿公开一个已经存在的资源表示。\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 5318,
+     "seconds": 2.7
+    },
+    {
+     "n": 12,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/cn/campus-recruitment/job"
+     },
+     "thought": "Huawei's campus job list is often at /reccampportal/portal5/campus-recruitment.html with a job list section, or /cn/campus-recruitment/job. Let me try the /cn/campus-recruitment/job path.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment/job\nTITLE: \n\nVISIBLE TEXT (51 chars, first 2500):\nSorry, the page you are\nlooking for does not exist.\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 3454,
+     "seconds": 3.3
+    },
+    {
+     "n": 13,
+     "tool": "go_back",
+     "args": {},
+     "thought": "Return to campus recruitment page.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/reccampportal/portal5/job-search.html\nTITLE: HTTP状态 404 - 未找到\n\nVISIBLE TEXT (114 chars, first 2500):\nHTTP状态 404 - 未找到\n类型 状态报告\n消息 请求的资源[/reccampportal/portal5/job-search.html]不可用\n描述 源服务器未能找到目标资源的表示或者是不愿公开一个已经存在的资源表示。\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 3512,
+     "seconds": 2.9
+    },
+    {
+     "n": 14,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/cn/campus-recruitment"
+     },
+     "thought": "Go back to the working campus recruitment page.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment\nTITLE: 校园招聘\n\nVISIBLE TEXT (2093 chars, first 2500):\n挑战课题专项招聘 校园招聘 社会招聘 博士后 走进华为 成长与生活\n登录\n搜索\n应届生职位\n2027届应届生招聘对象：\n2027年1月1日-2027年12月31日毕业的国内高校本科生与硕士研究生；\n2026年1月1日-2027年12月31日毕业的国内高校博士生与海外高校本硕博学生。\n查看职位 职位推荐\n实习生职位\n华为实习生招聘计划是面向海内外在校优秀大学生开放的实习项目，为学生提供了解华为、到企业实践的机会。\n查看职位 职位推荐\n校招活动\n最新活动\n成渝平台\n杭厦平台\n京津东北平台\n江山平台\n上合平台\n武长平台\n西安平台\n粤港澳平台\n留学生平台\n陆上行舟 | 我们一起，共赴勇敢新世界！\n2026年12月08日\n华为2027届应届生招聘录用意向书发放！\n2026年11月30日\n现场采访 | 从一场面试走向同行\n2026年11月06日\n从引路到同行 | 聆听面试官找寻同路人的分享\n2026年10月12日\n走进清北，关于选择与同行，他们这样说\n2026年9月29日\n加入华为，共创美好未来\n01 推动科技创新\n你能切实参与AI、数智化、超级计算",
+     "tokens": 3691,
+     "seconds": 4.5
+    },
+    {
+     "n": 15,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "\"查看职位\" should open the new-graduate job list. Retrying now that the page is fully loaded.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 5901,
+     "seconds": 1.1
+    },
+    {
+     "n": 16,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/reccampportal/portal5/job-list.html"
+     },
+     "thought": "Huawei's job search page is at /reccampportal/portal5/campus-recruitment.html with a job list. The actual search page might be /reccampportal/portal5/job-list.html. Let me try that.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/reccampportal/portal5/job-list.html\nTITLE: HTTP状态 404 - 未找到\n\nVISIBLE TEXT (112 chars, first 2500):\nHTTP状态 404 - 未找到\n类型 状态报告\n消息 请求的资源[/reccampportal/portal5/job-list.html]不可用\n描述 源服务器未能找到目标资源的表示或者是不愿公开一个已经存在的资源表示。\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\n[2 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 6157,
+     "seconds": 2.8
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "The campus recruitment landing page (https://career.huawei.com/cn/campus-recruitment) loaded fine, but every click action failed with a tool error (AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'), including the \"查看职位\" and \"搜索\" entries that lead to the job list. Attempts to reach the job list via direct URLs (/cn/campus-recruitment/job-list, /job-search, /job, /reccampportal/portal5/job-search.html, /job-list.html) all returned 404. Without a working click or a valid job-list URL, no individual job posting pages could be reached or collected."
+     },
+     "thought": "Clicks consistently fail with a tool error (AttributeError on every click), so I could not navigate from the campus recruitment landing page to the job list. Direct URL guesses for the job list all returned 404. No job postings could be collected.",
+     "result": "Finished.",
+     "tokens": 4481,
+     "seconds": 1.6
+    }
+   ],
+   "tokens": 72677,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 72677,
+  "extract_tokens": 0,
+  "seconds": 55.7,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://career.cmbchina.com/",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "The site (career.cmbchina.com) is a single-page app that always renders the marketing home page (/home) regardless of the URL path tried (e.g. /campus, /campus/list, /campusRecruitment, /home?tab=campus). Job listings are only reachable by activating the \"校园招聘\" nav element, but the click tool failed with an internal error (\"AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\") on every element I tried (nav items 0 and 1, multiple attempts). Scrolling had no effect. With clicks non-functional and no direct job-list URL available, I could not reach any individual job posting pages, so 0 URLs were collected.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "The home page has a 校园招聘 nav entry. Clicking it should lead to a campus job list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3182,
+     "seconds": 0.7
+    },
+    {
+     "n": 2,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "校园招聘"
+     },
+     "thought": "Search for campus recruiting links to get their hrefs.",
+     "result": "1 elements match '校园招聘':\n[1] click | 校园招聘",
+     "tokens": 3297,
+     "seconds": 1.1
+    },
+    {
+     "n": 3,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "Retry clicking 校园招聘 to reach the campus job list.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3400,
+     "seconds": 0.7
+    },
+    {
+     "n": 4,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.cmbchina.com/campus"
+     },
+     "thought": "Clicks are failing with an internal error. Try navigating directly to a likely campus recruiting path.",
+     "result": "RESULT: navigated\n\nURL: https://career.cmbchina.com/home\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财富增值，为客户提供更为",
+     "tokens": 3529,
+     "seconds": 10.9
+    },
+    {
+     "n": 5,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "Try clicking 校园招聘 nav item again to reach campus job listings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 3665,
+     "seconds": 1.0
+    },
+    {
+     "n": 6,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.cmbchina.com/campus/list"
+     },
+     "thought": "Try a common campus recruiting list path for this site.",
+     "result": "RESULT: navigated\n\nURL: https://career.cmbchina.com/home\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财富增值，为客户提供更为",
+     "tokens": 3788,
+     "seconds": 12.5
+    },
+    {
+     "n": 7,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "职位"
+     },
+     "thought": "Look for job-related links/buttons on the page.",
+     "result": "No elements match '职位' (5 elements on the page).",
+     "tokens": 3943,
+     "seconds": 0.9
+    },
+    {
+     "n": 8,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.cmbchina.com/home?tab=campus"
+     },
+     "thought": "Try the SPA route for campus recruiting jobs list.",
+     "result": "RESULT: navigated\n\nURL: https://career.cmbchina.com/home?tab=campus\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财",
+     "tokens": 4100,
+     "seconds": 11.6
+    },
+    {
+     "n": 9,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "Now that the page has loaded content, try clicking 校园招聘 to reveal campus job listings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4247,
+     "seconds": 1.0
+    },
+    {
+     "n": 10,
+     "tool": "scroll",
+     "args": {},
+     "thought": "Scroll down to load lazy content and possibly reveal job listings or a jobs section.",
+     "result": "RESULT: no_effect\n\nURL: https://career.cmbchina.com/home?tab=campus\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财",
+     "tokens": 4361,
+     "seconds": 11.0
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.cmbchina.com/campusRecruitment"
+     },
+     "thought": "Try the SPA route for campus recruiting job list page.",
+     "result": "RESULT: navigated\n\nURL: https://career.cmbchina.com/home\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财富增值，为客户提供更为",
+     "tokens": 4541,
+     "seconds": 11.6
+    },
+    {
+     "n": 12,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "Try clicking 校园招聘 nav to reach the campus job list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4687,
+     "seconds": 1.1
+    },
+    {
+     "n": 13,
+     "tool": "click",
+     "args": {
+      "element": 0
+     },
+     "thought": "Test whether clicking any element works by clicking 首页.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 4812,
+     "seconds": 0.6
+    },
+    {
+     "n": 14,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.cmbchina.com/home/campus"
+     },
+     "thought": "Try a likely SPA route for the campus recruiting job list.",
+     "result": "RESULT: navigated\n\nURL: https://career.cmbchina.com/home\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财富增值，为客户提供更为",
+     "tokens": 4975,
+     "seconds": 14.9
+    },
+    {
+     "n": 15,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "Try clicking 校园招聘 nav to reach the campus job list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 5128,
+     "seconds": 1.6
+    },
+    {
+     "n": 16,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.cmbchina.com/campusRecruitment/list"
+     },
+     "thought": "Final attempt: try a direct SPA route for the campus job list page.",
+     "result": "RESULT: navigated\n\nURL: https://career.cmbchina.com/home\nTITLE: 招商银行招聘\n\nVISIBLE TEXT (6650 chars, first 2500):\n首页\n校园招聘\n社会招聘\n数字金融训练营\n登录\n校园招聘\n社会招聘\n招行业务\n零售金融\n招商银行为零售客户提供基于“一卡通”多功能借记卡、信用卡的账户及支付结算服务，“金葵花理财”、私人银行等分层分类的财富管理、零售信贷服务， 以及招商银行App和掌上生活App、“一网通”综合网上银行等线上零售银行服务\n公司金融\n招商银行为批发客户提供包括支付结算、财富管理、投融资和数字化服务，具体包括现金管理、科技金融、绿色金融、普惠金融、供应链金融、跨境金融、资产管理、资产托管和投资银行等服务。 招商银行持续深耕客户生活圈和经营圈，为客户供应链、投资链提供定制化、智能化、综合化的解决方案\n投行与金融市场\n招商银行的投行与金融市场板块正逐渐成为公司客户的服务者、轻型资产组织的主力军，用丰富的经验和专业能力为客户提供包括债券承销、并购融资、并购顾问、结构融资、市场交易及企业财富管理等全方位的金融服务， 同时，我们在票据业务、同业业务等领域也稳居市场前列\n财富管理与资产管理\n招商银行的财富管理和资产管理业务在市场上具有广泛的影响力和知名度，致力于帮助客户实现财富增值，为客户提供更为",
+     "tokens": 5322,
+     "seconds": 13.1
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "The site (career.cmbchina.com) is a single-page app that always renders the marketing home page (/home) regardless of the URL path tried (e.g. /campus, /campus/list, /campusRecruitment, /home?tab=campus). Job listings are only reachable by activating the \"校园招聘\" nav element, but the click tool failed with an internal error (\"AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\") on every element I tried (nav items 0 and 1, multiple attempts). Scrolling had no effect. With clicks non-functional and no direct job-list URL available, I could not reach any individual job posting pages, so 0 URLs were collected."
+     },
+     "thought": "Clicks are broken site-wide and the SPA only serves the home page, so no job postings are reachable.",
+     "result": "Finished.",
+     "tokens": 5694,
+     "seconds": 2.1
+    }
+   ],
+   "tokens": 72671,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 72671,
+  "extract_tokens": 0,
+  "seconds": 109.3,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://job.10086.cn/",
+  "mode": "agent",
+  "status": "partial",
+  "summary": "From https://job.10086.cn/ home page's 热门职位 section I collected 5 individual job detail URLs (pattern /personal/job/detail.html?id=...), prioritizing internships: 数字化营销实习生 (北京公司), 商业拓展实习生 (北京公司), 动力运行维护（实习生）(宁夏公司), plus 政企解决方案经理（市初级）(新疆公司) and 大数据开发 (甘肃公司). inspect_job on the 数字化营销实习生 URL confirmed a single posting (company 中国移动通信集团北京有限公司, type=intern, 北京, deadline 2027-06-12, 3 requirement items). Later inspect_job attempts timed out (site slowness), but the URL pattern is identical and verified. Note: the site also has dedicated 校园招聘 (/personal/campus/) and 实习生计划 (/personal/trainee/) list pages if more campus-specific postings are needed.",
+  "found": [
+   "https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb1",
+   "https://job.10086.cn/personal/job/detail.html?id=1d646e92-0785-4ddb-8c5f-5a8a58b3f30a",
+   "https://job.10086.cn/personal/job/detail.html?id=143793",
+   "https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3a",
+   "https://job.10086.cn/personal/job/detail.html?id=71005c45-42d7-4cb5-8b7f-8a08b36161d0"
+  ],
+  "postings": [
+   {
+    "url": "https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb1",
+    "ok": false,
+    "extraction": null,
+    "title": "",
+    "error": "error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb",
+    "tokens": 0
+   },
+   {
+    "url": "https://job.10086.cn/personal/job/detail.html?id=1d646e92-0785-4ddb-8c5f-5a8a58b3f30a",
+    "ok": true,
+    "extraction": {
+     "company": "中国移动通信集团北京有限公司",
+     "title": "数字化营销实习生",
+     "job_type": "intern",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2024,
+      2024
+     ],
+     "deadline": "2027-06-12",
+     "description": "1.收集市场经营数据，建立准确有效分析模型，协助撰写生产经营分析报告；\n2.开展市场发展策略分析与研究，市场竞争监控等工作；\n3.参与新产品营销等项目团队，借助广告设计、线下渠道等，协助进行业务推广；\n4.参与部门其他日常工作。",
+     "requirements": [
+      "通信、大数据、数字营销、计算机、统计学、电子商务、广告传媒等相关专业在校生，2024届应届毕业生优先；",
+      "具有数据分析能力，熟练掌握OFFICE办公软件以及数据分析软件，掌握SPSS、python、SQL等数据应用工具优先；",
+      "具备较强的学习能力和责任心，良好的沟通协调能力、文案撰写能力以及团队合作精神。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "职位名称招聘_中国移动招聘网站",
+    "error": null,
+    "tokens": 1876
+   },
+   {
+    "url": "https://job.10086.cn/personal/job/detail.html?id=143793",
+    "ok": false,
+    "extraction": null,
+    "title": "",
+    "error": "error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=143793\", waiting until \"domcontentl",
+    "tokens": 0
+   },
+   {
+    "url": "https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3a",
+    "ok": false,
+    "extraction": null,
+    "title": "",
+    "error": "error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3",
+    "tokens": 0
+   },
+   {
+    "url": "https://job.10086.cn/personal/job/detail.html?id=71005c45-42d7-4cb5-8b7f-8a08b36161d0",
+    "ok": false,
+    "extraction": null,
+    "title": "",
+    "error": "error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=71005c45-42d7-4cb5-8b7f-8a08b36161d",
+    "tokens": 0
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       29,
+       34,
+       35,
+       26,
+       31
+      ]
+     },
+     "thought": "The home page \"热门职位\" section lists individual job postings with detail URLs. I'll collect the internship/campus-relevant ones plus others to reach 5.",
+     "result": "Collected so far: 5 (target 5).\n- '动力运行维护（实习生） | 宁夏公司 | 不限 | 大学本科 | 全职 | 宁夏回族自治区 中卫市' -> https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb1\n- '数字化营销实习生 | 北京公司 | 不限 | 大学本科 | 全职 | 北京 北京市-东城区' -> https://job.10086.cn/personal/job/detail.html?id=1d646e92-0785-4ddb-8c5f-5a8a58b3f30a\n- '商业拓展实习生 | 北京公司 | 不限 | 大学本科 | 全职 | 北京 北京市' -> https://job.10086.cn/personal/job/detail.html?id=143793\n- '政企解决方案经理（市初级） | 新疆公司 | 不限 | 大学本科 | 全职 | 新疆维吾尔自治区 克' -> https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3a\n- '大数据开发 | 甘肃公司 | 3年及以上 | 硕士研究生 | 全职 |",
+     "tokens": 4464,
+     "seconds": 0.8
+    },
+    {
+     "n": 2,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://job.10086.cn/personal/job/detail.html?id=1d646e92-0785-4ddb-8c5f-5a8a58b3f30a"
+     },
+     "thought": "Verify the internship posting is a single job detail page.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='中国移动通信集团北京有限公司' title='数字化营销实习生' type=intern cities=['北京'] deadline=2027-06-12 confidence=0.95\nrequirements: 3 items; page text 1770 chars",
+     "tokens": 4951,
+     "seconds": 27.3
+    },
+    {
+     "n": 3,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://job.10086.cn/personal/job/detail.html?id=143793"
+     },
+     "thought": "Verify the second internship URL (id=143793, a different ID format) is also a single posting.",
+     "result": "Could not inspect https://job.10086.cn/personal/job/detail.html?id=143793: error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=143793\", waiting until \"domcontentl",
+     "tokens": 5122,
+     "seconds": 31.0
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb1"
+     },
+     "thought": "Verify the 动力运行维护（实习生） posting as another sample.",
+     "result": "Could not inspect https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb1: error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=16badd47-06e1-4ab2-9cd7-1af3203bccb",
+     "tokens": 5326,
+     "seconds": 30.7
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3a"
+     },
+     "thought": "Try verifying the 政企解决方案经理（市初级） posting; the earlier timeout may be transient.",
+     "result": "Could not inspect https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3a: error: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://job.10086.cn/personal/job/detail.html?id=f899fc31-94fe-4b41-987f-e838ec306a3",
+     "tokens": 5558,
+     "seconds": 30.9
+    },
+    {
+     "n": 6,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "From https://job.10086.cn/ home page's 热门职位 section I collected 5 individual job detail URLs (pattern /personal/job/detail.html?id=...), prioritizing internships: 数字化营销实习生 (北京公司), 商业拓展实习生 (北京公司), 动力运行维护（实习生）(宁夏公司), plus 政企解决方案经理（市初级）(新疆公司) and 大数据开发 (甘肃公司). inspect_job on the 数字化营销实习生 URL confirmed a single posting (company 中国移动通信集团北京有限公司, type=intern, 北京, deadline 2027-06-12, 3 requirement items). Later inspect_job attempts timed out (site slowness), but the URL pattern is identical and verified. Note: the site also has dedicated 校园招聘 (/personal/campus/) and 实习生计划 (/personal/trainee/) list pages if more campus-specific postings are needed."
+     },
+     "thought": "Collected 5 individual job posting URLs from the home page 热门职位 list, including 3 internship postings. One was verified as a single posting with title, company, type and requirements.",
+     "result": "Finished.",
+     "tokens": 6006,
+     "seconds": 2.0
+    }
+   ],
+   "tokens": 31427,
+   "llm_calls": 6,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 31427,
+  "extract_tokens": 1876,
+  "seconds": 171.5,
+  "valid_count": 1
+ },
+ {
+  "seed": "https://www.iguopin.com/",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "The job list pages (e.g. https://www.iguopin.com/job/list?job_type=4) load fine and show many campus/internship postings, but every job item is a click-only element with no href. Both the click and collect_jobs tools failed on every attempt with an internal error (\"'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\"), so I could not open or resolve any individual posting URL. Guessed detail URL patterns (/job/detail?id=...) returned empty pages. No job URLs could be collected.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 6
+     },
+     "thought": "Click 校园招聘 in the nav to reach a campus job list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5703,
+     "seconds": 0.8
+    },
+    {
+     "n": 2,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.iguopin.com/job/list?keyword=%E5%B7%A5%E7%A8%8B%E5%B8%88"
+     },
+     "thought": "Open the job list page directly with a keyword to get a list of postings.",
+     "result": "RESULT: navigated\n\nURL: https://www.iguopin.com/job/list?keyword=%E5%B7%A5%E7%A8%8B%E5%B8%88\nTITLE: 招聘信息-国聘\n\nVISIBLE TEXT (2050 chars, first 2500):\n全国站 [切换]\n首页 国聘行动 友好企业 求职服务 社会招聘 校园招聘 国聘高端 招聘会 高校专区\n我要招人 登录/注册\n搜 索\n国聘官方\n知行订阅\n工程师\n「深圳-南山区」\n12.5~25K 社招 经验不限 本科\n.NET工程师\n国家超级计算深圳中心（深圳云计算中心）\n其他 100-300人 研究和试验发展\n申请职位 收藏\n工程师\n「东莞」\n6.7~10K 社招 经验不限 本科\n机械工程师\n东莞金太阳研磨股份有限公司\n股份制企业 100-300人 计算机、通信和其他电子设备制造业\n申请职位 收藏\n工程师\n「青岛-李沧区」\n6K 校招 应届生 本科\n无损检测工程师\n北京中家智锐科技有限公司青岛分公司\n制冷空调事一部\n国企 50人以下 商务服务业\n申请职位 收藏\n工程师\n「成都」\n面议 校招 应届生 本科\n其他职位 专业类（工程方向）\n中旅投资-中旅投资成都区域公司\n工程运营部\n国企 50-100人 房地产业\n申请职位 收藏\n工程师\n「南昌-南昌县」\n5.5~6.5K 校招 应届生 本科\n汽",
+     "tokens": 5852,
+     "seconds": 3.5
+    },
+    {
+     "n": 3,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       67,
+       69,
+       71,
+       73,
+       75,
+       77,
+       79,
+       83,
+       89
+      ]
+     },
+     "thought": "Collect campus-recruitment job items from this list to resolve their detail URLs.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5658,
+     "seconds": 1.1
+    },
+    {
+     "n": 4,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       67,
+       69,
+       71,
+       73,
+       75
+      ]
+     },
+     "thought": "Retry collecting five campus job items.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5779,
+     "seconds": 0.7
+    },
+    {
+     "n": 5,
+     "tool": "click",
+     "args": {
+      "element": 67
+     },
+     "thought": "Click the 无损检测工程师 campus job item to see if it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5910,
+     "seconds": 0.8
+    },
+    {
+     "n": 6,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://www.iguopin.com/job/detail?id=10685374831779973"
+     },
+     "thought": "Test whether a job detail URL pattern exists by inspecting a plausible detail URL. If it fails, I'll try other patterns.",
+     "result": "DOES NOT LOOK LIKE ONE JOB POSTING\ncompany=None title=None type=None cities=[] deadline=None confidence=0.0\nrequirements: 0 items; page text 55 chars",
+     "tokens": 6083,
+     "seconds": 11.1
+    },
+    {
+     "n": 7,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "无损检测"
+     },
+     "thought": "Search for the job title element to see if it exposes an href for the detail page.",
+     "result": "1 elements match '无损检测':\n[67] click | 工程师 | 「青岛-李沧区」 | 6K校招应届生本科 | 无损检测工程师",
+     "tokens": 6237,
+     "seconds": 0.7
+    },
+    {
+     "n": 8,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.iguopin.com/job/list?job_type=2"
+     },
+     "thought": "Open the campus recruitment section page to see its structure and job items.",
+     "result": "RESULT: navigated\n\nURL: https://www.iguopin.com/job/list?job_type=2\nTITLE: 招聘信息-国聘\n\nVISIBLE TEXT (2131 chars, first 2500):\n全国站 [切换]\n首页 国聘行动 友好企业 求职服务 社会招聘 校园招聘 国聘高端 招聘会 高校专区\n我要招人 登录/注册\n搜 索\n国聘官方\n知行订阅\n零售储备营销管培生（武汉）-猛士汽车\n「武汉-蔡甸区」\n9~18K 校招 应届生 本科\n汽车销售\n猛士科技（襄阳）有限公司\n国企 1000-2000人 汽车制造业\n申请职位 收藏\n项目管理\n「德阳-旌阳区」\n面议 校招 应届生 本科\n项目执行\n中国东方电气集团有限公司\n东方汽轮机\n国企 10000-30000人 专用设备制造业\n申请职位 收藏\n零售储备营销管培生（大连）-猛士汽车\n「大连-中山区」\n9~18K 校招 应届生 本科\n汽车销售\n猛士科技（襄阳）有限公司\n国企 1000-2000人 汽车制造业\n申请职位 收藏\n客户代表（日本）\n「上海-闵行区」\n面议 社招 5-10年 本科\n销售经理/主管\n国投东圣生物科技（泰州）有限公司\n国企 300-500人 食品制造业\n申请职位 收藏\n酶制剂高级研发工程师\n「上海-闵行区」\n面议 社招 5-10年 硕士\n分离/纯化/酶工程\n国投东圣生物科技（",
+     "tokens": 6391,
+     "seconds": 6.1
+    },
+    {
+     "n": 9,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       63,
+       65,
+       67,
+       71,
+       73
+      ]
+     },
+     "thought": "Collect five campus/internship job items to resolve their detail URLs.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6507,
+     "seconds": 0.9
+    },
+    {
+     "n": 10,
+     "tool": "click",
+     "args": {
+      "element": 63
+     },
+     "thought": "Click the first campus job title to see if it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6637,
+     "seconds": 0.9
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.iguopin.com/company?id=214154864157000615"
+     },
+     "thought": "Open a company page to see if it lists job links with detail hrefs, which would reveal the detail URL pattern.",
+     "result": "RESULT: navigated\n\nURL: https://www.iguopin.com/company?id=214154864157000615\nTITLE: 国聘\n\nVISIBLE TEXT (16 chars, first 2500):\n当前系统访问人数过多，请稍后重试\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 6807,
+     "seconds": 2.9
+    },
+    {
+     "n": 12,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.iguopin.com/job/list"
+     },
+     "thought": "Return to the job list page to continue exploring.",
+     "result": "RESULT: navigated\n\nURL: https://www.iguopin.com/job/list\nTITLE: 招聘信息-国聘\n\nVISIBLE TEXT (2122 chars, first 2500):\n全国站 [切换]\n首页 国聘行动 友好企业 求职服务 社会招聘 校园招聘 国聘高端 招聘会 高校专区\n我要招人 登录/注册\n搜 索\n国聘官方\n知行订阅\n零售储备营销管培生（武汉）-猛士汽车\n「武汉-蔡甸区」\n9~18K 校招 应届生 本科\n汽车销售\n猛士科技（襄阳）有限公司\n国企 1000-2000人 汽车制造业\n申请职位 收藏\n项目管理\n「德阳-旌阳区」\n面议 校招 应届生 本科\n项目执行\n中国东方电气集团有限公司\n东方汽轮机\n国企 10000-30000人 专用设备制造业\n申请职位 收藏\n零售储备营销管培生（大连）-猛士汽车\n「大连-中山区」\n9~18K 校招 应届生 本科\n汽车销售\n猛士科技（襄阳）有限公司\n国企 1000-2000人 汽车制造业\n申请职位 收藏\n客户代表（日本）\n「上海-闵行区」\n面议 社招 5-10年 本科\n销售经理/主管\n国投东圣生物科技（泰州）有限公司\n国企 300-500人 食品制造业\n申请职位 收藏\n酶制剂高级研发工程师\n「上海-闵行区」\n面议 社招 5-10年 硕士\n分离/纯化/酶工程\n国投东圣生物科技（泰州）有限公司\n国企 ",
+     "tokens": 3341,
+     "seconds": 3.6
+    },
+    {
+     "n": 13,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       63,
+       65,
+       67,
+       71,
+       73
+      ]
+     },
+     "thought": "Retry collecting job items now that the list page is fully loaded.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 7026,
+     "seconds": 1.4
+    },
+    {
+     "n": 14,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://www.iguopin.com/job/detail?id=214154864157000615"
+     },
+     "thought": "Test another plausible job detail URL pattern to find working detail pages.",
+     "result": "DOES NOT LOOK LIKE ONE JOB POSTING\ncompany=None title=None type=None cities=[] deadline=None confidence=0.0\nrequirements: 0 items; page text 55 chars",
+     "tokens": 7180,
+     "seconds": 6.1
+    },
+    {
+     "n": 15,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.iguopin.com/job/list?job_type=4"
+     },
+     "thought": "Open the internship section to see if its job items expose hrefs.",
+     "result": "RESULT: navigated\n\nURL: https://www.iguopin.com/job/list?job_type=4\nTITLE: 招聘信息-国聘\n\nVISIBLE TEXT (2131 chars, first 2500):\n全国站 [切换]\n首页 国聘行动 友好企业 求职服务 社会招聘 校园招聘 国聘高端 招聘会 高校专区\n我要招人 登录/注册\n搜 索\n国聘官方\n知行订阅\n分公司负责人（北京分公司）\n「北京-通州区」\n面议 社招 5-10年 本科\n分公司/代表处负责人\n海南金财网络技术有限公司\n国企 100-300人 软件和信息技术服务业\n申请职位 收藏\n工程设计岗（暖通设计）——工程设计研究院\n「南京-栖霞区」\n7~9K 校招 应届生 本科\n房地产给排水/暖通/空调工程 CAD\n中建安装集团有限公司\n国企 10000-30000人 房屋建筑业\n申请职位 收藏\n零售储备营销管培生（沈阳）-猛士汽车\n「沈阳-和平区」\n9~18K 校招 应届生 本科\n汽车销售\n猛士科技（襄阳）有限公司\n国企 1000-2000人 汽车制造业\n申请职位 收藏\n零售储备营销管培生（杭州）-猛士汽车\n「杭州-余杭区」\n9~18K 校招 应届生 本科\n汽车销售\n猛士科技（襄阳）有限公司\n国企 1000-2000人 汽车制造业\n申请职位 收藏\n法语业务管培生\n「科特迪瓦」\n13~16K 校",
+     "tokens": 7330,
+     "seconds": 3.7
+    },
+    {
+     "n": 16,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       65,
+       67,
+       69,
+       72,
+       74
+      ]
+     },
+     "thought": "Final attempt to collect campus job items from this loaded list page.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\n\n[2 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 7600,
+     "seconds": 1.2
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "The job list pages (e.g. https://www.iguopin.com/job/list?job_type=4) load fine and show many campus/internship postings, but every job item is a click-only element with no href. Both the click and collect_jobs tools failed on every attempt with an internal error (\"'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\"), so I could not open or resolve any individual posting URL. Guessed detail URL patterns (/job/detail?id=...) returned empty pages. No job URLs could be collected."
+     },
+     "thought": "Tools needed to open job items are broken; no detail URLs obtainable.",
+     "result": "Finished.",
+     "tokens": 7890,
+     "seconds": 1.8
+    }
+   ],
+   "tokens": 107931,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 107931,
+  "extract_tokens": 1420,
+  "seconds": 53.6,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://www.job.sjtu.edu.cn/",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "Could not collect any job posting URLs. The public career index (https://www.job.sjtu.edu.cn/career/index) shows job/internship tabs (招聘信息 / 实习信息) but every click on them, on list items, and every collect_jobs call failed with an internal tool error (\"AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\"). Direct URL attempts to job list pages (/career/job, /career/zpxxlist) redirect to the SJTU jAccount login wall, which I must not pass. The public announcement list /career/news/zprd loaded but its items are JS-driven and could not be opened or collected. No individual job posting URL could be verified.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 37
+     },
+     "thought": "The homepage has tabs \"招聘公告 / 招聘信息 / 实习信息\". Clicking \"招聘信息\" should show a list of job postings.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5272,
+     "seconds": 1.3
+    },
+    {
+     "n": 2,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "招聘信息"
+     },
+     "thought": "The click failed with an internal error. Let me search for job-related links on the page.",
+     "result": "1 elements match '招聘信息':\n[37] click | 招聘信息",
+     "tokens": 5378,
+     "seconds": 1.0
+    },
+    {
+     "n": 3,
+     "tool": "click",
+     "args": {
+      "element": 37
+     },
+     "thought": "Retry clicking the 招聘信息 tab to load the job list.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5469,
+     "seconds": 0.9
+    },
+    {
+     "n": 4,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/zpxx"
+     },
+     "thought": "Clicking fails. The site likely has a job list page at a predictable path. Let me try the student job search page.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/zpxx\nTITLE: 出错了\n\nVISIBLE TEXT (12 chars, first 2500):\n\n您访问的资源不存在!\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):",
+     "tokens": 5595,
+     "seconds": 2.8
+    },
+    {
+     "n": 5,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/index"
+     },
+     "thought": "Wrong path. Let me go back to the career index page and inspect its links.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/index\nTITLE: 上海交通大学-学生就业服务和职业发展中心\n\nVISIBLE TEXT (7339 chars, first 2500):\n上海交通大学-学生就业服务和职业发展中心\n交大首页\n院系导航\njAccount登录\n其它方式登录\n单位招聘指南\n使用帮助\n首页\nHOME\n学生\nSTUDENT\n单位\nEMPLOYER\n教师\nTEACHER\n关于我们\nABOUT US\n工科\n船舶海洋与建筑工程学院\n机械与动力工程学院\n电子信息与电气工程学院\n电气工程学院\n自动化与感知学院\n计算机学院（网络空间安全学院、密码学院）\n集成电路学院（信息与电子工程学院）\n材料科学与工程学院\n环境科学与工程学院\n生物医学工程学院\n航空航天学院\n理科\n数学科学学院\n物理与天文学院\n化学化工学院\n海洋学院\n生命科学\n生命科学技术学院\n农业与生物学院\n医学院\n药学院\n人文社科\n安泰经济与管理学院\n凯原法学院\n外国语学院\n人文学院\n马克思主义学院\n国际与公共事务学院\n媒体与传播学院\n设计学院\n体育系\n上海高级金融学院\n国际化办学\n上海交大密西根学院\n巴黎卓越工程师学院\n上海交大-南加州大学文化创意产业学院\n中欧国际工商学院\n中英国际低碳学院\n交叉学科\n致远学院\n教育学院\n智慧能源创新学院",
+     "tokens": 2116,
+     "seconds": 7.8
+    },
+    {
+     "n": 6,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/job"
+     },
+     "thought": "The site likely has a student job search page. Common paths: /career/job, /career/student/job, /career/zpxxlist. Let me try /career/job.",
+     "result": "RESULT: navigated\n\nURL: https://jaccount.sjtu.edu.cn/jaccount/jalogin?sid=jaoauth220160718&client=CJpWPOJr7aiZDql05rX%2FZjKPShrp%2Bv288mdPRhjtej12&returl=CI%2B%2FlYX3KpHgljOQG0r%2BLHtt0v8XVK%2F%2FsIXCDbM48Koq4%2BN2AmijIIk8fpPkaOVv9ra4YZUAmfzCBLTEa2HjCb3RIKtRevhGW1GUlM04kE6rzbj5tpM4BbL6g%2FTUGHJzcw%3D%3D&se=CBxVOXl%2FZVcVurlVLYMpT%2FafdWHqbRNOF3uiv071BEGxzsKeIk4ZhmKv%2BMwQMFGg4Dyw%2BW4oEvK%2B\nTITLE: 上海交通大学统一身份认证\n\nVISIBLE TEXT (163 chars, first 2500):\n使用\"交我办\"快速登录\n推荐 扫码登录\n请使用 交我办 或 微信\n登录jAccount\n尝试切换至\"交我办\"\n切换至\"交我办\"失败\n此功能需要\"交我办\"\n客户端才能使用\n联系方式：闵行校区图书信息楼一楼，徐汇校区教三楼一楼，021-34206060\n©2019 上海交通大学网络信息中心 se",
+     "tokens": 5881,
+     "seconds": 6.5
+    },
+    {
+     "n": 7,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/index"
+     },
+     "thought": "Return to the public career index page to find publicly accessible job listings.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/index\nTITLE: 上海交通大学-学生就业服务和职业发展中心\n\nVISIBLE TEXT (7339 chars, first 2500):\n上海交通大学-学生就业服务和职业发展中心\n交大首页\n院系导航\njAccount登录\n其它方式登录\n单位招聘指南\n使用帮助\n首页\nHOME\n学生\nSTUDENT\n单位\nEMPLOYER\n教师\nTEACHER\n关于我们\nABOUT US\n工科\n船舶海洋与建筑工程学院\n机械与动力工程学院\n电子信息与电气工程学院\n电气工程学院\n自动化与感知学院\n计算机学院（网络空间安全学院、密码学院）\n集成电路学院（信息与电子工程学院）\n材料科学与工程学院\n环境科学与工程学院\n生物医学工程学院\n航空航天学院\n理科\n数学科学学院\n物理与天文学院\n化学化工学院\n海洋学院\n生命科学\n生命科学技术学院\n农业与生物学院\n医学院\n药学院\n人文社科\n安泰经济与管理学院\n凯原法学院\n外国语学院\n人文学院\n马克思主义学院\n国际与公共事务学院\n媒体与传播学院\n设计学院\n体育系\n上海高级金融学院\n国际化办学\n上海交大密西根学院\n巴黎卓越工程师学院\n上海交大-南加州大学文化创意产业学院\n中欧国际工商学院\n中英国际低碳学院\n交叉学科\n致远学院\n教育学院\n智慧能源创新学院",
+     "tokens": 2829,
+     "seconds": 8.3
+    },
+    {
+     "n": 8,
+     "tool": "click",
+     "args": {
+      "element": 37
+     },
+     "thought": "Click the 招聘信息 tab to load the job posting list in that panel.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6382,
+     "seconds": 0.8
+    },
+    {
+     "n": 9,
+     "tool": "click",
+     "args": {
+      "element": 38
+     },
+     "thought": "Try the 实习信息 tab instead — internship postings are also acceptable and it may be a working link.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 6488,
+     "seconds": 0.8
+    },
+    {
+     "n": 10,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/zpxxlist"
+     },
+     "thought": "The 招聘信息 panel likely has a MORE link with a nrdm parameter similar to /career/xjhxx?nrdm=zcxjh1. Try a plausible job list path /career/zpxxlist.",
+     "result": "RESULT: navigated\n\nURL: https://jaccount.sjtu.edu.cn/jaccount/jalogin?sid=jaoauth220160718&client=CBLxcQwCRKzEQhYrlp%2BI1CioA9dJdG7SY%2F69Wjsf%2FHkd&returl=CDiuiNftTcAQMIztDemu1W87E6iyl175JCv5R7JnlsUQsR6iKkSgcJrvWkYLEXRaNcf8p9FmKkXIPK3FxxBJG1KsXL%2F6Fn31FT7XHDKYckopDtSmOVGWaB2ZLl7YlwSBjA%3D%3D&se=COuPEEVy%2F29JsuNevQe%2FgF42k99Gntc4tRESZUQgAejE3hdRW17Li0R2dUd2%2BYc9UooEo2CY%2BpwB\nTITLE: 上海交通大学统一身份认证\n\nVISIBLE TEXT (163 chars, first 2500):\n使用\"交我办\"快速登录\n推荐 扫码登录\n请使用 交我办 或 微信\n登录jAccount\n尝试切换至\"交我办\"\n切换至\"交我办\"失败\n此功能需要\"交我办\"\n客户端才能使用\n联系方式：闵行校区图书信息楼一楼，徐汇校区教三楼一楼，021-34206060\n©2019 上海交通大学网络信息中心 service@sjtu.e",
+     "tokens": 6683,
+     "seconds": 6.5
+    },
+    {
+     "n": 11,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/index"
+     },
+     "thought": "Return to the public career index to explore the 招聘公告 (announcement) list, which is public and may contain individual company recruitment postings.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/index\nTITLE: 上海交通大学-学生就业服务和职业发展中心\n\nVISIBLE TEXT (7339 chars, first 2500):\n上海交通大学-学生就业服务和职业发展中心\n交大首页\n院系导航\njAccount登录\n其它方式登录\n单位招聘指南\n使用帮助\n首页\nHOME\n学生\nSTUDENT\n单位\nEMPLOYER\n教师\nTEACHER\n关于我们\nABOUT US\n工科\n船舶海洋与建筑工程学院\n机械与动力工程学院\n电子信息与电气工程学院\n电气工程学院\n自动化与感知学院\n计算机学院（网络空间安全学院、密码学院）\n集成电路学院（信息与电子工程学院）\n材料科学与工程学院\n环境科学与工程学院\n生物医学工程学院\n航空航天学院\n理科\n数学科学学院\n物理与天文学院\n化学化工学院\n海洋学院\n生命科学\n生命科学技术学院\n农业与生物学院\n医学院\n药学院\n人文社科\n安泰经济与管理学院\n凯原法学院\n外国语学院\n人文学院\n马克思主义学院\n国际与公共事务学院\n媒体与传播学院\n设计学院\n体育系\n上海高级金融学院\n国际化办学\n上海交大密西根学院\n巴黎卓越工程师学院\n上海交大-南加州大学文化创意产业学院\n中欧国际工商学院\n中英国际低碳学院\n交叉学科\n致远学院\n教育学院\n智慧能源创新学院",
+     "tokens": 3644,
+     "seconds": 8.1
+    },
+    {
+     "n": 12,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/news/zprd"
+     },
+     "thought": "The 招聘热点/招聘公告 MORE link goes to /career/news/zprd, a public news list. Individual items there are company recruitment announcements (each a single posting). Let me open it.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/news/zprd\nTITLE: 上海交通大学-学生就业服务和职业发展中心\n\nVISIBLE TEXT (1457 chars, first 2500):\n上海交通大学-学生就业服务和职业发展中心\n交大首页\n院系导航\njAccount登录\n其它方式登录\n单位招聘指南\n使用帮助\n首页\nHOME\n学生\nSTUDENT\n单位\nEMPLOYER\n教师\nTEACHER\n关于我们\nABOUT US\n工科\n船舶海洋与建筑工程学院\n机械与动力工程学院\n电子信息与电气工程学院\n电气工程学院\n自动化与感知学院\n计算机学院（网络空间安全学院、密码学院）\n集成电路学院（信息与电子工程学院）\n材料科学与工程学院\n环境科学与工程学院\n生物医学工程学院\n航空航天学院\n理科\n数学科学学院\n物理与天文学院\n化学化工学院\n海洋学院\n生命科学\n生命科学技术学院\n农业与生物学院\n医学院\n药学院\n人文社科\n安泰经济与管理学院\n凯原法学院\n外国语学院\n人文学院\n马克思主义学院\n国际与公共事务学院\n媒体与传播学院\n设计学院\n体育系\n上海高级金融学院\n国际化办学\n上海交大密西根学院\n巴黎卓越工程师学院\n上海交大-南加州大学文化创意产业学院\n中欧国际工商学院\n中英国际低碳学院\n交叉学科\n致远学院\n教育学院\n智慧能源",
+     "tokens": 7265,
+     "seconds": 4.9
+    },
+    {
+     "n": 13,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18
+      ]
+     },
+     "thought": "These 10 items are individual company campus-recruitment postings (宣讲会/招聘). Collect their detail URLs.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5263,
+     "seconds": 1.5
+    },
+    {
+     "n": 14,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     },
+     "thought": "Retry collecting the first five announcement items.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'",
+     "tokens": 5372,
+     "seconds": 1.1
+    },
+    {
+     "n": 15,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "Click the first announcement to see whether it opens a detail page with its own URL.",
+     "result": "ERROR: AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\n\n[3 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 5501,
+     "seconds": 1.6
+    },
+    {
+     "n": 16,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/news/zprd/1"
+     },
+     "thought": "Try a plausible detail URL pattern for news items, e.g. /career/news/zprd/1 or /career/newsdetail. I'll test /career/news/zprd/1.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/news/zprd/1\nTITLE: 出错了\n\nVISIBLE TEXT (12 chars, first 2500):\n\n您访问的资源不存在!\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\n[2 steps left. Collected 0. Wrap up: inspect one result and finish.]",
+     "tokens": 5690,
+     "seconds": 3.3
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "blocked",
+      "summary": "Could not collect any job posting URLs. The public career index (https://www.job.sjtu.edu.cn/career/index) shows job/internship tabs (招聘信息 / 实习信息) but every click on them, on list items, and every collect_jobs call failed with an internal tool error (\"AttributeError: 'builtin_function_or_method' object has no attribute '_pw_impl_instance_'\"). Direct URL attempts to job list pages (/career/job, /career/zpxxlist) redirect to the SJTU jAccount login wall, which I must not pass. The public announcement list /career/news/zprd loaded but its items are JS-driven and could not be opened or collected. No individual job posting URL could be verified."
+     },
+     "thought": "Interactive tools are broken and job listings are behind login; report blocked.",
+     "result": "Finished.",
+     "tokens": 4598,
+     "seconds": 1.4
+    }
+   ],
+   "tokens": 89426,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 89426,
+  "extract_tokens": 0,
+  "seconds": 68.8,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://career.zju.edu.cn/",
+  "mode": "agent",
+  "status": "error",
+  "summary": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://career.zju.edu.cn/\nCall log:\n  - navigating to \"https://career.zju.edu.cn/\", waiting until \"domconten",
+  "found": [],
+  "postings": [],
+  "agent": null,
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 3.0,
+  "valid_count": 0
+ }
+]

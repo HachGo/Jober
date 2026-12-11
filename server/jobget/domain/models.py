@@ -131,6 +131,9 @@ class Source(Base):
     last_hash: Mapped[str | None] = mapped_column(Text)
     status: Mapped[str] = mapped_column(Text, default="active", server_default="active")
     fail_count: Mapped[int] = mapped_column(Integer, default=0, server_default="0")
+    recipe: Mapped[Any | None] = mapped_column(JSONB)  # what the crawl agent learned
+    last_error: Mapped[str | None] = mapped_column(Text)
+    last_count: Mapped[int | None] = mapped_column(Integer)  # jobs listed last crawl
 
 
 class Job(Base):
@@ -172,9 +175,27 @@ class JobSource(Base):
     source_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("sources.id", ondelete="CASCADE"))
     raw_url: Mapped[str | None] = mapped_column(Text)
     text_hash: Mapped[str | None] = mapped_column(Text)
+    page_text: Mapped[str | None] = mapped_column(Text)  # what the reader saw: change check
     extracted: Mapped[Any | None] = mapped_column(JSONB)
     prompt_version: Mapped[str | None] = mapped_column(Text)
     fetched_at: Mapped[datetime | None] = _ts()
+    last_seen: Mapped[datetime | None] = _ts()
+    missed: Mapped[int] = mapped_column(Integer, default=0, server_default="0")  # crawls absent
+
+
+class RejectedPage(Base):
+    """A page a source lists that is not a job posting (a notice, an exam result). Kept so
+    the change check skips it next time instead of asking the model again."""
+
+    __tablename__ = "rejected_pages"
+    __table_args__ = (UniqueConstraint("source_id", "raw_url"),)
+    id: Mapped[uuid.UUID] = _uuid_pk()
+    source_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("sources.id", ondelete="CASCADE"))
+    raw_url: Mapped[str] = mapped_column(Text)
+    text_hash: Mapped[str] = mapped_column(Text, index=True)
+    page_text: Mapped[str | None] = mapped_column(Text)
+    reason: Mapped[str | None] = mapped_column(Text)
+    seen_at: Mapped[datetime | None] = _ts()
 
 
 class UserJob(Base):

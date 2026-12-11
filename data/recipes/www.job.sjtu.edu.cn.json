@@ -1,0 +1,16 @@
+{
+ "seed": "https://www.job.sjtu.edu.cn/",
+ "list_url": "https://www.job.sjtu.edu.cn/career/zpxx/zpxx",
+ "detail_pattern": "^https://www\\.job\\.sjtu\\.edu\\.cn/career/zpxx/view/zpxx/\\d+$",
+ "item_sig": "div>div.zpxxList",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "div.pagesCon>div.pageLeft.nextPage",
+  "total": 111947
+ },
+ "template": null
+}

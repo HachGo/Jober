@@ -1,0 +1,287 @@
+[
+ {
+  "seed": "https://www.job.sjtu.edu.cn/",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "The homepage tab click did nothing, but the \"MORE>\" link led to the 招聘信息 list at /career/zpxx/zpxx, which lists campus-recruitment postings as clickable rows (no hrefs). collect_jobs with click_on='title' resolved each row to a detail URL of the form /career/zpxx/view/zpxx/{id}. Collected 10 postings (e.g. 永芯科技 2027届校园招聘, 武汉智能设计与数控技术创新中心 2027届校园招聘, 聚宽投资 2027暑期实习提前批, 科锐国际27届IT校招). inspect_job on the first confirmed a single posting with title, cities, deadline and requirements.",
+  "found": [
+   "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271279530528870400",
+   "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271272255479222272",
+   "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/268766511232061440",
+   "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271213086801793024",
+   "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271226060576788480"
+  ],
+  "postings": [
+   {
+    "url": "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271279530528870400",
+    "ok": true,
+    "extraction": {
+     "company": "永芯科技（北京）有限公司",
+     "title": "2027届校园招聘",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": "2027-04-30",
+     "description": "技术研发类：工艺研发、工艺整合研发、器件研发、模型研发、技术研发类-博士；电路设计类：模拟电路设计、数字电路设计、版图设计、CAD开发、PDK开发、电路设计类-博士；工艺工程类：工艺工程、工艺整合工程、产品工程、工艺良率提升、量测、工艺工程类-博士、工艺整合工程-博士、产品工程-博士、工艺良率提升-博士；设备管理类：设备工程、设备性能开发、设备性能开发类-博士；智能制造类：运营技术、智能化生产运筹管理；软件算法类：IT系统开发、算法、智能制造算法、智能算法类-博士；质量管理类：质量与可靠性管理、失效分析、质量与可靠性管理-博士、失效分析-博士；工程支持类：厂务、环保安全、工业工程、智能计划。校招流程：网申/双选会简历投递—线上测评—面试—offer及三方签订—入职。福利待遇：基本工资、年终奖金、项目奖金；六险一金、餐补、员工餐厅、住宿补贴、员工宿舍、年度体检、带薪年假、北京落户、工会福利等。",
+     "requirements": [
+      "面向2027年毕业的海内外应届生",
+      "国内应届毕业生毕业时间：2027年1月1日—2027年12月31日",
+      "海外留学生毕业时间：2026年10月1日—2027年9月30日",
+      "需求专业：集成电路类、微电子、光学、物理、电子信息、材料、化学类、光电、电气自动化、机械类、仪器类、通信工程、数学、计算机信息技术类、环境与安全工程类、管理科学与工程类、物流管理等相关专业"
+     ],
+     "apply_url": "https://yongxinbj.zhiye.com/",
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "永芯科技（北京）有限公司2027届校园招聘简章",
+    "error": null,
+    "tokens": 2412
+   },
+   {
+    "url": "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271272255479222272",
+    "ok": false,
+    "extraction": {
+     "company": "高博人才科技（湖北）有限公司",
+     "title": "高博人才2026年秋季“新质引擎·智领未来”全国巡回博士、博士后高层次人才专场签约洽谈会——上海站",
+     "job_type": "fulltime",
+     "cities": [
+      "上海"
+     ],
+     "degree": "master",
+     "grad_years": null,
+     "deadline": "2027-03-10",
+     "description": "高博人才2026年秋季“新质引擎·智领未来”全国巡回博士、博士后高层次人才专场签约洽谈会——上海站。招聘会时间：2026年12月16日（星期三）14:00-17:00；招聘会地点：沪华国际大酒店（吴泾店）3楼龙凤厅（上海闵行区剑川路368号）。参会对象：用人单位为各类企事业单位、科研院所、高校等，有硕士、博士、博士后人才招聘需求的均可报名参会；求职人才为硕士研究生、博士研究生（不限毕业届次、专业背景及校区归属）均可参加。",
+     "requirements": [
+      "求职人才：硕士研究生、博士研究生（不限毕业届次、专业背景及校区归属）均可参加",
+      "用人单位：各类企事业单位、科研院所、高校等，有硕士、博士、博士后人才招聘需求的均可报名参会"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.4
+    },
+    "title": "高博人才2026年秋季“新质引擎·智领未来”全国巡回博士、博士后高层次人才专场签约洽谈会——上海站",
+    "error": null,
+    "tokens": 2468
+   },
+   {
+    "url": "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/268766511232061440",
+    "ok": true,
+    "extraction": {
+     "company": "中国科学院上海营养与健康研究所",
+     "title": "实验动物兽医",
+     "job_type": "fulltime",
+     "cities": [
+      "上海"
+     ],
+     "degree": "master",
+     "grad_years": null,
+     "deadline": "2027-01-31",
+     "description": "1. 统筹所内所有实验动物健康监测，制定动物质量监测计划并执行；2. 监督动物实验的福利伦理情况，确保实验动物使用符合规范；3. 负责实验人员的技术培训，以及中心工作人员的专业知识和实操培训；4. 参与实验动物机构CNAS论证等相关工作；5. 制定并审核实验动物饲养管理、兽医护理等相关标准操作规程(SOP)；6. 负责管制性药品的管理，参与制定和完善设施管理制度；7. 完成领导交办的其他工作，服从跨园区工作调配。",
+     "requirements": [
+      "具有较强的责任感和大局意识，作风正派，勤勉踏实，敢于担当，乐于奉献",
+      "动物医学或相关专业硕士及以上学历学位",
+      "从事实验动物兽医护理工作至少1年，持有执业兽医师资格证，具有CNAS认可或AAALAC认证经验者优先",
+      "身心健康，具有较强的服务意识和团队协作精神"
+     ],
+     "apply_url": null,
+     "salary": "12(万元/年)",
+     "confidence": 0.9
+    },
+    "title": "中国科学院上海营养与健康研究所实验动物技术平台招聘启事",
+    "error": null,
+    "tokens": 2352
+   },
+   {
+    "url": "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271213086801793024",
+    "ok": true,
+    "extraction": {
+     "company": "国家智能设计与数控技术创新中心",
+     "title": "2027届校园招聘",
+     "job_type": "fulltime",
+     "cities": [
+      "武汉"
+     ],
+     "degree": "any",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": "2027-06-30",
+     "description": "国智中心聚焦于智能设计工业软件、智能工艺设计工业软件、智能数控系统、智能制造系统工业软件四大方向，致力于实现关键核心技术攻关、产品化产业化、推广应用三大任务。招聘岗位包括：软开类（通用软件开发工程师、嵌入式开发工程师、OS及驱动开发工程师、工业互联网软件开发工程师、数控系统工程师、伺服系统工程师、机器人系统工程师）、测试类（软件测试工程师、硬件测试工程师）、应用类（数控系统调试工程师、数控系统应用工程师、电气应用工程师）、硬件类（单板硬件工程师、逻辑硬件工程师）、机械设计类（结构工程师）、客户关系类（市场销售工程师）。",
+     "requirements": [
+      "数学、物理、机械电子工程、控制科学与工程、自动化、机电控制、计算机与人工智能、软件工程、电子工程、数学与统计、系统科学与工程、通信工程、工业互联网、物联网等相关专业，有跨学科背景者优先。",
+      "具有较好的学习能力、独立解决问题的能力和对新技术的追求精神。",
+      "具备良好的沟通和协调能力，能与项目组成员协同开发，共同进步。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "国家智能设计与数控技术创新中心2027届校园招聘",
+    "error": null,
+    "tokens": 3286
+   },
+   {
+    "url": "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271226060576788480",
+    "ok": true,
+    "extraction": {
+     "company": "西安高新第一中学",
+     "title": "竞赛教练",
+     "job_type": "fulltime",
+     "cities": [
+      "西安"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": "2027-01-31",
+     "description": "中学竞赛教练（数学、物理、化学、生物、信息学）。热爱中学基础教育教学工作；身体健康，能适应学校教育教学要求，服从学校工作安排，无不良嗜好；富有进取心，具备良好的沟通表达能力与团队合作意识。",
+     "requirements": [
+      "对口专业或相关专业，相应学段教师资格证书；",
+      "校招面向2027届毕业生，研究生及以上学历（本科学历必须为公费师范生）；",
+      "对中学教育教学有浓厚兴趣，注重启发学生的思维能力；",
+      "应聘竞赛教练者，在高中阶段曾获得学科竞赛省级一等奖及以上奖项，进入省队者优先；"
+     ],
+     "apply_url": null,
+     "salary": "20万元/年",
+     "confidence": 0.85
+    },
+    "title": "西安高新第一中学招聘简章",
+    "error": null,
+    "tokens": 2235
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "招聘信息"
+     },
+     "thought": "Looking for a jobs entry link (职位/岗位/招聘信息). The homepage tabs 招聘信息/实习信息 are click elements; let me search for links containing 招聘 or 职位.",
+     "result": "1 elements match '招聘信息':\n[37] click | 招聘信息\n\nYOUR RECENT ACTIONS (oldest first):\n- find_elements(\"keyword\": \"招聘信息\") -> 1 elements match '招聘信息':",
+     "tokens": 5802,
+     "seconds": 0.9
+    },
+    {
+     "n": 1,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "职位"
+     },
+     "thought": "Also search for 职位 to find a job list entry.",
+     "result": "No elements match '职位' (122 elements on the page).\n\nYOUR RECENT ACTIONS (oldest first):\n- find_elements(\"keyword\": \"招聘信息\") -> 1 elements match '招聘信息':\n- find_elements(\"keyword\": \"职位\") -> No elements match '职位' (122 elements on the page).",
+     "tokens": 0,
+     "seconds": 0.9
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 37
+     },
+     "thought": "Clicking the 招聘信息 tab; expect the panel below to switch to a list of job postings with links.",
+     "result": "RESULT: no_effect (nothing visible changed)\n\nURL: https://www.job.sjtu.edu.cn/career/index\nTITLE: 上海交通大学-学生就业服务和职业发展中心\n\nVISIBLE TEXT (7339 chars, first 2500):\n上海交通大学-学生就业服务和职业发展中心\n交大首页\n院系导航\njAccount登录\n其它方式登录\n单位招聘指南\n使用帮助\n首页\nHOME\n学生\nSTUDENT\n单位\nEMPLOYER\n教师\nTEACHER\n关于我们\nABOUT US\n工科\n船舶海洋与建筑工程学院\n机械与动力工程学院\n电子信息与电气工程学院\n电气工程学院\n自动化与感知学院\n计算机学院（网络空间安全学院、密码学院）\n集成电路学院（信息与电子工程学院）\n材料科学与工程学院\n环境科学与工程学院\n生物医学工程学院\n航空航天学院\n理科\n数学科学学院\n物理与天文学院\n化学化工学院\n海洋学院\n生命科学\n生命科学技术学院\n农业与生物学院\n医学院\n药学院\n人文社科\n安泰经济与管理学院\n凯原法学院\n外国语学院\n人文学院\n马克思主义学院\n国际与公共事务学院\n媒体与传播学院\n设计学院\n体育系\n上海高级金融学院\n国际化办学\n上海交大密西根学院\n巴黎卓越工程师学院\n上海交大-南加州大学文化创意产业学院\n中欧国际工商学院\n中英国际低碳",
+     "tokens": 6027,
+     "seconds": 6.2
+    },
+    {
+     "n": 3,
+     "tool": "open_url",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/zpxx/zpxx"
+     },
+     "thought": "The MORE> link next to 招聘信息 points to /career/zpxx/zpxx — likely the recruitment info list page with individual postings. Expect a list of job items.",
+     "result": "RESULT: navigated\n\nURL: https://www.job.sjtu.edu.cn/career/zpxx/zpxx\nTITLE: 上海交通大学-学生就业服务和职业发展中心\n\nVISIBLE TEXT (1752 chars, first 2500):\n上海交通大学-学生就业服务和职业发展中心\n交大首页\n院系导航\njAccount登录\n其它方式登录\n单位招聘指南\n使用帮助\n首页\nHOME\n学生\nSTUDENT\n单位\nEMPLOYER\n教师\nTEACHER\n关于我们\nABOUT US\n工科\n船舶海洋与建筑工程学院\n机械与动力工程学院\n电子信息与电气工程学院\n电气工程学院\n自动化与感知学院\n计算机学院（网络空间安全学院、密码学院）\n集成电路学院（信息与电子工程学院）\n材料科学与工程学院\n环境科学与工程学院\n生物医学工程学院\n航空航天学院\n理科\n数学科学学院\n物理与天文学院\n化学化工学院\n海洋学院\n生命科学\n生命科学技术学院\n农业与生物学院\n医学院\n药学院\n人文社科\n安泰经济与管理学院\n凯原法学院\n外国语学院\n人文学院\n马克思主义学院\n国际与公共事务学院\n媒体与传播学院\n设计学院\n体育系\n上海高级金融学院\n国际化办学\n上海交大密西根学院\n巴黎卓越工程师学院\n上海交大-南加州大学文化创意产业学院\n中欧国际工商学院\n中英国际低碳学院\n交叉学科\n致远学院\n教育学院\n智慧能源",
+     "tokens": 6271,
+     "seconds": 6.9
+    },
+    {
+     "n": 4,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "click_on": "title"
+     },
+     "thought": "Items 12-21 are job postings (campus recruitment announcements) without hrefs. Clicking the title should open each detail page; collect_jobs will resolve the detail URLs.",
+     "result": "Collected so far: 10 (target 5).\n- '永芯科技（北京）有限公司 | 永芯科技（北京）有限公司2027届校园招聘简章 | 制造业 | 北京市' -> https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271279530528870400\n- '高博人才科技（湖北）有限公司 | 高博人才2026年秋季“新质引擎·智领未来”全国巡回博士、博士后高' -> https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271272255479222272\n- '中国科学院上海营养与健康研究所 | 中国科学院上海营养与健康研究所实验动物技术平台招聘启事 | 科学' -> https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/268766511232061440\n- '武汉智能设计与数控技术创新中心 | 国家智能设计与数控技术创新中心2027届校园招聘 | 制造业 |' -> https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271213086801793024\n- '西安高新第一中学 | 西安高新第一中学招聘简章 | 教育 | 陕西省西安市雁塔区 | 2026-12' -> h",
+     "tokens": 4692,
+     "seconds": 29.9
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://www.job.sjtu.edu.cn/career/zpxx/view/zpxx/271279530528870400"
+     },
+     "thought": "Verify the first collected URL opens a single job posting with title and duties/requirements.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='永芯科技（北京）有限公司' title='2027届校园招聘' type=fulltime cities=['北京'] deadline=2027-04-30 confidence=0.9\nrequirements: 4 items; page text 2307 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- find_elements(\"keyword\": \"招聘信息\") -> 1 elements match '招聘信息':\n- find_elements(\"keyword\": \"职位\") -> No elements match '职位' (122 elements on the page).\n- click(\"element\": 37) -> RESULT: no_effect (nothing visible changed)\n- open_url(\"url\": \"https://www.job.sjtu.edu.cn/career/zpxx/zpxx\") -> RESULT: navigated\n- collect_jobs(\"elements\": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21], \"click_on\": ",
+     "tokens": 5603,
+     "seconds": 14.1
+    },
+    {
+     "n": 6,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "The homepage tab click did nothing, but the \"MORE>\" link led to the 招聘信息 list at /career/zpxx/zpxx, which lists campus-recruitment postings as clickable rows (no hrefs). collect_jobs with click_on='title' resolved each row to a detail URL of the form /career/zpxx/view/zpxx/{id}. Collected 10 postings (e.g. 永芯科技 2027届校园招聘, 武汉智能设计与数控技术创新中心 2027届校园招聘, 聚宽投资 2027暑期实习提前批, 科锐国际27届IT校招). inspect_job on the first confirmed a single posting with title, cities, deadline and requirements."
+     },
+     "thought": "Collected 10 individual job posting URLs from the 招聘信息 list page and verified one with inspect_job (single posting, title + requirements). Target of 5 exceeded.",
+     "result": "Finished.",
+     "tokens": 6184,
+     "seconds": 1.8
+    }
+   ],
+   "tokens": 34579,
+   "llm_calls": 6,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://www.job.sjtu.edu.cn/",
+   "list_url": "https://www.job.sjtu.edu.cn/career/zpxx/zpxx",
+   "detail_pattern": "^https://www\\.job\\.sjtu\\.edu\\.cn/career/zpxx/view/zpxx/\\d+$",
+   "item_sig": "div>div.zpxxList",
+   "item_kind": "click",
+   "learned_from": 4,
+   "click_on": "title"
+  },
+  "nav_tokens": 34579,
+  "extract_tokens": 12753,
+  "seconds": 98.4,
+  "valid_count": 4
+ },
+ {
+  "seed": "https://career.zju.edu.cn/",
+  "mode": "agent",
+  "status": "unreachable",
+  "summary": "Page.goto: net::ERR_CONNECTION_CLOSED at https://career.zju.edu.cn/",
+  "found": [],
+  "postings": [],
+  "agent": null,
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 3.1,
+  "valid_count": 0
+ }
+]

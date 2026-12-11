@@ -1,0 +1,1337 @@
+[
+ {
+  "seed": "https://job.byd.com/",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "Navigated home -> 校园招聘 -> 应届生 立即投递, which opened the campus position list (369 postings). Items are click-only cards without hrefs, so collect_jobs with click_on='title' resolved each into a detail URL of the form /portal/pc/#/school/schoolPositionDetail?<token>. Collected 5 postings (机械工程师, 工艺工程师, 主任电气工程师, 员工关系专员, 经营管理会计) and verified the first with inspect_job (single posting, 7 requirement items).",
+  "found": [
+   "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?XR48dvLlDteNQpRDGlGlwdmbp0/qCYpTEc9K1BVBUdR4sEgBYlqG0CIYt+ReVLeM",
+   "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?C8ticbwxyPaYoWcS7623LQKUbGLoMvpHo7kDMC2lTMx4sEgBYlqG0CIYt+ReVLeM",
+   "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?Zfh4GgRHdO4e6ITK7BygqheA+pm0k6NpILasp99owqF4sEgBYlqG0CIYt+ReVLeM",
+   "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?K2v0gFy85HLMFvYr22kY68REJODcdAi2SPKDTN9Zm0V4sEgBYlqG0CIYt+ReVLeM",
+   "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?rja0LfOsC0Oi1Wdxru47SFXw9fSTlTCBUEe0kUJKMUR4sEgBYlqG0CIYt+ReVLeM"
+  ],
+  "postings": [
+   {
+    "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?XR48dvLlDteNQpRDGlGlwdmbp0/qCYpTEc9K1BVBUdR4sEgBYlqG0CIYt+ReVLeM",
+    "ok": true,
+    "extraction": {
+     "company": "比亚迪集团",
+     "title": "机械工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "郑州",
+      "合肥",
+      "济南",
+      "韶关",
+      "惠州",
+      "台州",
+      "常州",
+      "抚州",
+      "西安"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1. 方案设计辅助：在导师指导下完成非标设备及核心机构等方案设计与技术评审；2. 详细设计与出图：完成3D建模、2D工程图、零部件选型计算及BOM等技术文件输出；3. 样机试制与调试：跟进加工装配进度，参与样机调试与功能验证，协助问题整改闭环；4. 标准化：协助模块化、标准化建设及设计规范制定；5. 团队协作：配合跨部门推进项目，参与技术文档编写与经验分享；6. 持续改进：跟踪已交付设备并参与结构优化、降本及售后技术等问题处理。",
+     "requirements": [
+      "熟练掌握SolidWorks/UG等至少一种3D设计软件，熟悉几何尺寸与公差、材料工艺及电机/丝杠/导轨/气动等选型计算",
+      "了解非金属材料（如陶瓷、复合材料等）的特性及应用",
+      "具备基础的结构问题分析能力，良好的项目管理、跨部门沟通及抗压能力",
+      "学历：本科",
+      "外语要求：英语CET-4优先",
+      "专业要求：机械工程、电气工程、控制等相关专业",
+      "加分项：有非标自动化设备或精密机械结构设计相关课题/项目经验者优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.7
+    },
+    "title": "比亚迪招聘",
+    "error": null,
+    "tokens": 4920,
+    "text_hash": "21f4bd0ab0563567476bfb9902df33fc05ccc2d4fc52c5d1902a84a00a912e5b",
+    "unchanged": false
+   },
+   {
+    "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?C8ticbwxyPaYoWcS7623LQKUbGLoMvpHo7kDMC2lTMx4sEgBYlqG0CIYt+ReVLeM",
+    "ok": true,
+    "extraction": {
+     "company": "比亚迪集团",
+     "title": "工艺工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "中山",
+      "郑州",
+      "合肥",
+      "常州",
+      "衡阳",
+      "抚州",
+      "长沙",
+      "西安",
+      "济南",
+      "汕尾",
+      "淮安",
+      "贵阳",
+      "东莞",
+      "惠州",
+      "成都",
+      "汕头",
+      "杭州",
+      "阜阳",
+      "襄阳",
+      "西宁"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责微纳光学器件镀膜工艺开发与量产导入，设计薄膜制备方案； 2、研究膜层生长机理，优化膜层光洁度、表面粗糙度、粘附力及致密度，满足光学性能与结构可靠性双重指标； 3、负责微结构镀膜后形貌重建与工艺闭环反馈，迭代修正镀膜工艺及配方参数； 4. 编制并维护镀膜工段标准化操作规范及工艺控制计划，主导新机台工艺导入与验收； 5. 统筹镀膜工序机时排期，协调研发流片与工程批生产计划，跟踪项目进度并向研发端反馈工艺风险与改进方向。",
+     "requirements": [
+      "知识技能要求：a.了解半导体或微纳加工工艺；b.精通磁控溅射、热蒸发、PVD板式镀膜及IBS离子束溅射镀膜技术优先。",
+      "学历要求：本科",
+      "外语要求：CET-4",
+      "专业要求：微电子类、物理学类、材料类、化学类等专业优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "比亚迪招聘",
+    "error": null,
+    "tokens": 4862,
+    "text_hash": "bdcb5adf93c2902e257e4663d5034f2079de754a741e1f67a772577172d72bc9",
+    "unchanged": false
+   },
+   {
+    "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?Zfh4GgRHdO4e6ITK7BygqheA+pm0k6NpILasp99owqF4sEgBYlqG0CIYt+ReVLeM",
+    "ok": true,
+    "extraction": {
+     "company": "比亚迪集团",
+     "title": "主任电气工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "西安"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责储能系统的电气设计相关工作;储能系统配套子系统(消防配电、中压等)的硬件设计开发工作;完成电气专业技术支持工作、疑难问题、技术攻关工作，保证产品开发的完成。 2、负责电气系统的设计、分析和优化，解决技术问题",
+     "requirements": [
+      "电气工程及其自动化、机电、电力电子相关专业优先",
+      "精通电气原理、继电保护，熟练掌握国内外标准，熟悉仿真分析",
+      "具备复杂电力系统设计与评估能力"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "比亚迪招聘",
+    "error": null,
+    "tokens": 2978,
+    "text_hash": "3a742c3e9d4d38c17b3ca28991cea91188644c8fe2c965b71cc597b3f2a7f6de",
+    "unchanged": false
+   },
+   {
+    "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?K2v0gFy85HLMFvYr22kY68REJODcdAi2SPKDTN9Zm0V4sEgBYlqG0CIYt+ReVLeM",
+    "ok": true,
+    "extraction": {
+     "company": "比亚迪集团",
+     "title": "员工关系专员",
+     "job_type": "fulltime",
+     "cities": [
+      "芜湖",
+      "温州",
+      "西安",
+      "深圳",
+      "绍兴",
+      "合肥",
+      "常州",
+      "惠州",
+      "上海",
+      "阜阳"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、员工离职处理及离职率统计； 2、处罚相关事务； 3、医疗、社保、住房公积金指导； 4、倾诉投诉、突发事件处理等； 5、工伤协议补偿事宜。",
+     "requirements": [
+      "知识技能要求：具有较好的沟通协调能力；具备良好的专业模块素质和团队合作意识；高度的敬业精神和责任感；",
+      "学历要求：本科",
+      "外语要求：不限",
+      "专业要求：人力资源管理或工商管理类相关专业优先",
+      "工作经验：有相关工作或实习经验优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.85
+    },
+    "title": "比亚迪招聘",
+    "error": null,
+    "tokens": 3124,
+    "text_hash": "ed9cde808f934b4243e4531f25c5a63e7f1946faa84736f99a5197f119025ad3",
+    "unchanged": false
+   },
+   {
+    "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?rja0LfOsC0Oi1Wdxru47SFXw9fSTlTCBUEe0kUJKMUR4sEgBYlqG0CIYt+ReVLeM",
+    "ok": true,
+    "extraction": {
+     "company": "比亚迪集团",
+     "title": "经营管理会计",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "合肥"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责配合落实推进上级主管部门经营管理相关要求 2、负责按照会计准则与公司管理规则汇编管理报表，确保真实、准确反映经营成果，并按要求向相关部门完成报送和释疑 3、负责经营数据分析，输出相关经营分析报告，结合业务情况、发掘问题点，提出意见和建议，并协调解决与闭环 4、负责协调绩效方案制定，监督跟进过程执行情况，分别输出过程与结果的考核评价 5、负责协助组织业绩管理 6、负责评估分析经营各制度流程合理性，主动协调解决制度流程缺陷或可优化点 7、负责组织经营业绩会及其他经营专项会议",
+     "requirements": [
+      "知识技能要求：要求具备岗位所需基本财务知识；理解负责业务的产品成本、工艺流程等相关知识；有工科背景更佳。",
+      "学历要求：本科",
+      "外语要求：不限",
+      "专业要求：财务、会计专业优先",
+      "工作经验：不限"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.8
+    },
+    "title": "比亚迪招聘",
+    "error": null,
+    "tokens": 2472,
+    "text_hash": "78d690b4ff96b1cebb237c5974fb0d3e80e127150794acfceff924df33c906c7",
+    "unchanged": false
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 2
+     },
+     "thought": "Home page of BYD recruiting portal. Hypothesis: clicking 校园招聘 navigates to a campus jobs list page with postings. Expect a list of positions.",
+     "result": "RESULT: navigated\n\nURL: https://job.byd.com/portal/pc/#/school/home\nTITLE: 比亚迪招聘\n\nVISIBLE TEXT (3930 chars, first 2500):\n首页\n社会招聘\n校园招聘\n技工招聘\n普工招聘\n个人中心\n简历管理\n我的申请\n快捷入职\n资料上传\n信息调研\n我的收藏\n账号管理\n在线客服\n退出\n登录\n未读消息\n在线客服\n应届生\n毕业时间\n境内：2026.09.01-2027.08.31\n境外：2026.07.01-2027.12.31\n立即投递\n博士生\n毕业时间\n境内：2026.09.01-2027.08.31\n境外：2026.07.01-2027.12.31\n立即投递\n实习生\n立即投递\n外派专项\n毕业时间\n境内：2026.09.01-2027.08.31\n境外：2026.07.01-2027.12.31\n立即投递\n通知公告\n比亚迪2027届全球校园招聘正式启动！ 2026-08-19\n比亚迪2027届博士校园招聘正式开启! 2026-07-24\n校招行程\n福州大学 已结束\n2026-09-22 19:00~21:00\n旗山校区文科教学楼3-101 | 福建省福州市 |\n现场宣讲\n暨南大学 已结束\n2026-09-21 19:00~21:00\n石牌校区-富力教学大楼209室 | 广东省广州市 |",
+     "tokens": 3035,
+     "seconds": 11.1
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 5
+     },
+     "thought": "Campus home page. Hypothesis: 应届生 立即投递 opens the graduate job list page with postings. Expect a list of positions.",
+     "result": "RESULT: navigated\n\nURL: https://job.byd.com/portal/pc/#/school/schoolPositionList?PCqS+zep8xbS+1I50C7P+rt50gpEX1ceP26yps5NwiQ=\nTITLE: 比亚迪招聘\n\nVISIBLE TEXT (1018 chars, first 2500):\n首页\n社会招聘\n校园招聘\n技工招聘\n普工招聘\n个人中心\n简历管理\n我的申请\n快捷入职\n资料上传\n信息调研\n我的收藏\n账号管理\n在线客服\n退出\n登录\n未读消息\n在线客服\n筛选 清空\n职位类别\n技术\n综合\n运营\n营销\n工作地点\n北京市\n天津市\n河北省\n山西省\n内蒙古自治区\n辽宁省\n吉林省\n黑龙江省\n上海市\n江苏省\n浙江省\n安徽省\n福建省\n江西省\n山东省\n中国香港\n中国澳门\n中国台湾\n河南省\n湖北省\n湖南省\n广东省\n广西壮族自治区\n海南省\n重庆市\n四川省\n贵州省\n云南省\n西藏自治区\n陕西省\n甘肃省\n青海省\n宁夏回族自治区\n新疆维吾尔自治区\n应届生\n(369)\n博士生\n实习生\n外派专项\n在招职位 (369)\n机械工程师\n台州市/合肥市/常州市/惠州市/抚州市/济南市/深圳市/西安市/郑州市/韶关市\n研发技术\n2026-12-07 申请职位\n工艺工程师\n东莞市/中山市/合肥市/常州市/惠州市/成都市/抚州市/杭州市/汕头市/汕尾市/济南市",
+     "tokens": 4938,
+     "seconds": 7.2
+    },
+    {
+     "n": 3,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "click_on": "title"
+     },
+     "thought": "Job list items are click-only cards. Hypothesis: clicking the title opens a detail page with its own URL. Expect collect_jobs to resolve detail URLs.",
+     "result": "Collected so far: 5 (target 5).\n- '机械工程师 | 台州市/合肥市/常州市/惠州市/抚州市/济南市/深圳市/西安市/郑州市/韶关市 | ' -> https://job.byd.com/portal/pc/#/school/schoolPositionDetail?XR48dvLlDteNQpRDGlGlwdmbp0/qCYpTEc9K1BVBUdR4sEgBYlqG0CIYt+ReVLeM\n- '工艺工程师 | 东莞市/中山市/合肥市/常州市/惠州市/成都市/抚州市/杭州市/汕头市/汕尾市/济南' -> https://job.byd.com/portal/pc/#/school/schoolPositionDetail?C8ticbwxyPaYoWcS7623LQKUbGLoMvpHo7kDMC2lTMx4sEgBYlqG0CIYt+ReVLeM\n- '主任电气工程师 | 深圳市/西安市 | 工程技术 | 2026-12-01 | 申请职位' -> https://job.byd.com/portal/pc/#/school/schoolPositionDetail?Zfh4GgRHdO4e6ITK7BygqheA+pm0k6NpILasp99owqF4sEgBYlqG0CIYt+ReVLeM\n- '员工关系专员 | 上海市/合肥市/常州市/惠",
+     "tokens": 3926,
+     "seconds": 22.3
+    },
+    {
+     "n": 4,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?XR48dvLlDteNQpRDGlGlwdmbp0/qCYpTEc9K1BVBUdR4sEgBYlqG0CIYt+ReVLeM"
+     },
+     "thought": "Verify the first collected URL really opens a single job posting with title and requirements.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='比亚迪集团' title='机械工程师' type=fulltime cities=['深圳', '郑州', '合肥', '济南', '韶关', '惠州', '台州', '常州', '抚州', '西安'] deadline=None confidence=0.7\nrequirements: 7 items; page text 6666 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 2) -> RESULT: navigated\n- click(\"element\": 5) -> RESULT: navigated\n- collect_jobs(\"elements\": [16, 17, 18, 19, 20], \"click_on\": \"title\") -> Collected so far: 5 (target 5).\n- inspect_job(\"url\": \"https://job.byd.com/portal/pc/#/school/schoolPositionDetail?XR48dvLlDteN) -> LOOKS LIKE ONE JOB POSTING",
+     "tokens": 4680,
+     "seconds": 19.9
+    },
+    {
+     "n": 5,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "Navigated home -> 校园招聘 -> 应届生 立即投递, which opened the campus position list (369 postings). Items are click-only cards without hrefs, so collect_jobs with click_on='title' resolved each into a detail URL of the form /portal/pc/#/school/schoolPositionDetail?<token>. Collected 5 postings (机械工程师, 工艺工程师, 主任电气工程师, 员工关系专员, 经营管理会计) and verified the first with inspect_job (single posting, 7 requirement items)."
+     },
+     "thought": "Collected 5 campus (应届生) job posting URLs from BYD's campus recruiting list; verified one opens a single posting with title and requirements.",
+     "result": "Finished.",
+     "tokens": 5120,
+     "seconds": 1.0
+    }
+   ],
+   "tokens": 21699,
+   "llm_calls": 5,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://job.byd.com/",
+   "list_url": "https://job.byd.com/portal/pc/#/school/schoolPositionList?PCqS+zep8xbS+1I50C7P+rt50gpEX1ceP26yps5NwiQ=",
+   "detail_pattern": null,
+   "item_sig": "div.job-list>div.job-item",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title",
+   "pager": null
+  },
+  "nav_tokens": 21699,
+  "extract_tokens": 26077,
+  "seconds": 103.1,
+  "listed": 0,
+  "list_pages": 0,
+  "stated_total": null,
+  "pager": "",
+  "valid_count": 5
+ },
+ {
+  "seed": "https://campushr.hikvision.com/",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "Navigated from the home page: hovered the 校园招聘 nav item to reveal the submenu, clicked 2027校园招聘, which led to the campus job list (https://campushr.hikvision.com/school?schoolType=nozxf&activeTab=0). The list shows job cards without hrefs; collect_jobs with click_on='title' resolved each card to a JobDetails.html?id=...&type=2&batchId=... detail URL. Collected 5 postings (销售工程师, 海外营销/技术支持工程师, 软件开发工程师, 技术支持工程师, AI加速算法工程师) and verified 软件开发工程师 via inspect_job — a single posting with title, city and requirements.",
+  "found": [
+   "https://campushr.hikvision.com/JobDetails.html?id=15992523210d4399a6f9d7f87d59c15b&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+   "https://campushr.hikvision.com/JobDetails.html?id=2b66ad06972249c69bb8a9af3c1e9f68&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+   "https://campushr.hikvision.com/JobDetails.html?id=9b9ccd8b57e0477089bdace9e242b084&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+   "https://campushr.hikvision.com/JobDetails.html?id=bdb39e32d5134a668025ec7366a40ca7&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+   "https://campushr.hikvision.com/JobDetails.html?id=7eda4cae025f41f1a2bb04c9958bc3df&type=2&batchId=e198653730e14820b9e95b29fbc2223f"
+  ],
+  "postings": [
+   {
+    "url": "https://campushr.hikvision.com/JobDetails.html?id=15992523210d4399a6f9d7f87d59c15b&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+    "ok": true,
+    "extraction": {
+     "company": "海康威视",
+     "title": "销售工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责目标市场客户的开拓与关系维护，完成销售任务； 2、分析客户需求痛点，提供适配产品与解决方案，挖掘项目机会并跟进管理； 3、运用各类销售信息化工具评估客户合作质量并针对性改善，协调内外部资源解决客户问题，提升客户满意度； 4、洞察市场竞争变化，有效收集信息，组织开展市场活动。",
+     "requirements": [
+      "本科及以上学历，计算机、信息、通信、机械、自动化、材料等泛理工科相关专业优先；",
+      "具备良好的沟通与人际交往能力，较强的客户导向能力，对营销工作有强烈的意愿和兴趣；",
+      "目标导向，具有较强的适应力和应变力，抗压性强；",
+      "正直诚信，具有良好的团队合作意识，适应出差工作。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.85
+    },
+    "title": "校园招聘详情",
+    "error": null,
+    "tokens": 3147,
+    "text_hash": "ebe580220c27abc8df25b08c1e46db876559f65241adba2ac9fbd9d529afc6c0",
+    "unchanged": false
+   },
+   {
+    "url": "https://campushr.hikvision.com/JobDetails.html?id=2b66ad06972249c69bb8a9af3c1e9f68&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+    "ok": true,
+    "extraction": {
+     "company": "海康威视",
+     "title": "海外营销/技术支持工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责海康威视及下属八大创新业务的产品或解决方案售前推广、产品及项目方案销售、或项目售中售后技术支持工作； 2、通过市场洞察分析，进行业务规划和策略制定，运用各种销售工具开发客户并和客户建立长期而稳定的合作关系，营销平台数据日常维护、功能优化需求收集及数据分析，完成销售指标和实现增长率不断提升； 3、通过需求收集分析、竞品分析、产品营销策划推广及培训等工作开展产品营销，提炼产品卖点及价值点、提升产品竞争力和客户满意度； 4、主导方案设计、可行性研究、技术标书编写以及系统集成&协议输出等，并进行方案宣讲与演示，相应客户的技术咨询； 5、产品与系统的交付及维护工作，受理并解决客户技术问题，配合市场部门提供产品技术支持服务，完成现场交付和实施，确保验收通过； 6、根据所属业务特性以及候选人能力特点会优先进行营销或技术支持的初步定岗，6个月转正后每年有机会参与横向转岗评估，获得岗位发展通道：解决方案售前、销售、产品市场等。",
+     "requirements": [
+      "本科及以上学历，俄语X工科复合专业背景优先；",
+      "了解行业应用及IT相关技术，具备智能物联网行业、智能制造行业、物流电商行业、或其他科技类行业销售、解决方案售前类岗位实习实践或校园推广宣传活动实践经验优先；",
+      "具备较强的客户服务意识和产品意识，有较强的学习能力和钻研精神，以及较好的沟通能力和演说技能，具备良好PPT材料制作能力、图片/视频编辑能力者优先；",
+      "俄语听说读写熟练，可作为工作语言（包括但不限于邮件/电话交流、产品资料开发与培训宣讲等），有海外留学或交换背景优先；",
+      "能适应不同的地区文化差异，接受海外长期出差或外派常驻任务，接受区域分配。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "校园招聘详情",
+    "error": null,
+    "tokens": 3690,
+    "text_hash": "bbf9d83c641b8a03713d09ed92324eb611733fed727237878f3f90ae023646c3",
+    "unchanged": false
+   },
+   {
+    "url": "https://campushr.hikvision.com/JobDetails.html?id=9b9ccd8b57e0477089bdace9e242b084&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+    "ok": true,
+    "extraction": {
+     "company": "海康威视",
+     "title": "软件开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责嵌入式应用软件设计、实现和维护工作；\n2、负责软件需求和设计分析，编写软件需求和设计文档；\n3、负责软件编码、调试和验证，设计测试方案和用例；\n4、负责疑难问题跟进解决和系统性能调优。",
+     "requirements": [
+      "本科及以上学历，计算机、软件工程、电子信息、自动化等相关专业优先，对英文技术文档有较好的阅读理解能力；",
+      "熟练掌握C/C++语言，了解常用数据结构，具备良好的编程风格；",
+      "了解至少一款嵌入式芯片，熟悉linux或RTOS操作系统，熟悉多线程编程，熟悉TCP/IP协议；",
+      "了解视音频基础，视音频编解码，网络协议，智能分析原理等相关知识优先；",
+      "具有较强的沟通能力和解决问题的能力，工作态度积极主动，有团队合作精神。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "校园招聘详情",
+    "error": null,
+    "tokens": 2688,
+    "text_hash": "4d3da1cec629621dcb40310620872999aea58f050b7227141eb2360ab1740c8c",
+    "unchanged": false
+   },
+   {
+    "url": "https://campushr.hikvision.com/JobDetails.html?id=bdb39e32d5134a668025ec7366a40ca7&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+    "ok": true,
+    "extraction": {
+     "company": "海康威视",
+     "title": "技术支持工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责公司相关产品和解决方案的日常技术支持及交付工作；2、参与重点项目，负责产品和解决方案技术支撑；3、面向客户进行需求收集和技术赋能；4、协助上游部门推动产品和解决方案优化。",
+     "requirements": [
+      "本科及以上学历，计算机、通信、软件工程、电子、自动化等理工类相关专业优先；",
+      "具备较好的沟通交流、学习、理解能力；",
+      "有意向在技术支持岗位上长期发展，享受帮助他人、解决问题带来的成就感；",
+      "适应长期出差。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "校园招聘详情",
+    "error": null,
+    "tokens": 2671,
+    "text_hash": "68120a2aa9853f41ce034e15b5a5610e3d274bbad6c1e631fbadad894a01d4ec",
+    "unchanged": false
+   },
+   {
+    "url": "https://campushr.hikvision.com/JobDetails.html?id=7eda4cae025f41f1a2bb04c9958bc3df&type=2&batchId=e198653730e14820b9e95b29fbc2223f",
+    "ok": true,
+    "extraction": {
+     "company": "海康威视",
+     "title": "AI加速算法工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "成都"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责机器视觉、图像处理等算法在X86、ARM等平台的实现、加速和产品落地；\n2、负责深度学习推理引擎在GPU、NPU、X86、ARM等平台的开发和加速；\n3、各种芯片平台计算性能的调研和评估。",
+     "requirements": [
+      "硕士及以上学历；计算机、电子信息、数学、机器视觉、模式识别等相关专业；",
+      "有扎实的编程功底，熟练掌握C/C++；",
+      "具备基本的计算机体系结构、指令集、编译原理知识；",
+      "具备英文专业文献阅读能力；",
+      "有良好的沟通表达能力和团队合作意识；",
+      "具备以下一种或多种经验技能者优先：1）熟悉Python编程；2）具备GPU、DSP、X86或ARM任意一种或多种硬件平台上算法的移植加速经验，熟悉多线程编程；3）对深度学习推理引擎、矩阵乘法加速、量化算法有深入研究；4）熟悉机器视觉、图像处理算法原理。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "校园招聘详情",
+    "error": null,
+    "tokens": 2827,
+    "text_hash": "8992ec441efe7339ef03eefbfedf9b252851aa07d8f9cc94b2e6293662b7f276",
+    "unchanged": false
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 12
+     },
+     "thought": "The home page is an entry page. \"热招职位\" (hot jobs) is the most likely link to a job list. Expecting a list of postings.",
+     "result": "RESULT: changed (same URL, content changed)\n\nURL: https://campushr.hikvision.com/home\nTITLE: 校园招聘\n\nVISIBLE TEXT (426 chars, first 2500):\n校园招聘\n日常实习生招聘\n2027校园招聘\n2027超新星实习生\n了解海康威视\n校企合作\n战略合作\n实习基地\n联合实验室\nOpen Day\n智能制造-星火计划\n招聘流程&FAQ\n个人中心\n登录 注册\n社会招聘\n项目介绍\n热招职位\n投递进度\n认识我们\n扫码关注公众号\n招聘信息早知道\n有问题找小海\n校园招聘\n日常实习生招聘\n2027校园招聘\n2027超新星实习生\n了解海康威视\n校企合作\n战略合作\n实习基地\n联合实验室\nOpen Day\n智能制造-星火计划\n招聘流程&FAQ\n个人中心\n登录 注册\n社会招聘\n退出对话\n热招职位\n内容生成中…\n项目介绍\n热招职位\n投递进度\n认识我们\n前往社招\n当前触发的字符为： 在这里定义的内容，但注意这里的回车事件将会被\n输入框 覆盖\n~ 小海的回答由 AI 生成 ~\n©2017杭州海康威视数字技术股份有限公司 版权所有 浙ICP备05007700号-1 联系邮箱：campus@hikvision.com 隐私政策\n\nELEMENTS (16 total, showing 16; use",
+     "tokens": 2563,
+     "seconds": 5.7
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 12
+     },
+     "thought": "The chat widget opened by mistake. Close it, then try the campus recruitment menu item.",
+     "result": "RESULT: changed (same URL, content changed)\n\nURL: https://campushr.hikvision.com/home\nTITLE: 校园招聘\n\nVISIBLE TEXT (222 chars, first 2500):\n校园招聘\n日常实习生招聘\n2027校园招聘\n2027超新星实习生\n了解海康威视\n校企合作\n战略合作\n实习基地\n联合实验室\nOpen Day\n智能制造-星火计划\n招聘流程&FAQ\n个人中心\n登录 注册\n社会招聘\n项目介绍\n热招职位\n投递进度\n认识我们\n扫码关注公众号\n招聘信息早知道\n有问题找小海\n©2017杭州海康威视数字技术股份有限公司 版权所有 浙ICP备05007700号-1 联系邮箱：campus@hikvision.com 隐私政策\n\nELEMENTS (18 total, showing 18; use find_elements to search the rest):\n[0] link | 校园招聘 | https://campushr.hikvision.com/home\n[1] click | 校园招聘\n[2] click | 了解海康威视\n[3] click | 校企合作\n[4] click | 招聘流程&FAQ\n[5] click | 个人中心\n[6] click | 登录\n[7] clic",
+     "tokens": 2828,
+     "seconds": 5.4
+    },
+    {
+     "n": 3,
+     "tool": "find_elements",
+     "args": {
+      "keyword": "2027校园招聘"
+     },
+     "thought": "The dropdown menu items (2027校园招聘, 日常实习生招聘) may be in the element list but not shown. Search for them.",
+     "result": "No elements match '2027校园招聘' (18 elements on the page).\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 12) -> RESULT: changed (same URL, content changed)\n- click(\"element\": 12) -> RESULT: changed (same URL, content changed)\n- find_elements(\"keyword\": \"2027校园招聘\") -> No elements match '2027校园招聘' (18 elements on the page).",
+     "tokens": 2889,
+     "seconds": 0.7
+    },
+    {
+     "n": 4,
+     "tool": "hover",
+     "args": {
+      "element": 1
+     },
+     "thought": "The dropdown text isn't in the element list. Hovering the 校园招聘 nav item should reveal submenu links that are clickable.",
+     "result": "RESULT: changed\n\nURL: https://campushr.hikvision.com/home\nTITLE: 校园招聘\n\nVISIBLE TEXT (222 chars, first 2500):\n校园招聘\n了解海康威视\n校企合作\n战略合作\n实习基地\n联合实验室\nOpen Day\n智能制造-星火计划\n招聘流程&FAQ\n个人中心\n登录 注册\n社会招聘\n项目介绍\n热招职位\n投递进度\n认识我们\n扫码关注公众号\n招聘信息早知道\n有问题找小海\n©2017杭州海康威视数字技术股份有限公司 版权所有 浙ICP备05007700号-1 联系邮箱：campus@hikvision.com 隐私政策\n日常实习生招聘\n2027校园招聘\n2027超新星实习生\n\nELEMENTS (21 total, showing 21; use find_elements to search the rest):\n[0] link | 校园招聘 | https://campushr.hikvision.com/home\n[1] click | 校园招聘\n[2] click | 了解海康威视\n[3] click | 校企合作\n[4] click | 招聘流程&FAQ\n[5] click | 个人中心\n[6] click | 登录\n[7] click | 注册\n[8] click | 社会招聘\n[9] ",
+     "tokens": 3101,
+     "seconds": 1.7
+    },
+    {
+     "n": 5,
+     "tool": "click",
+     "args": {
+      "element": 19
+     },
+     "thought": "Clicking 2027校园招聘 should navigate to the campus recruitment job list page.",
+     "result": "RESULT: navigated\n\nURL: https://campushr.hikvision.com/school?schoolType=nozxf&activeTab=0\nTITLE: 校园招聘\n\nVISIBLE TEXT (8149 chars, first 2500):\n校园招聘\n日常实习生招聘\n2027校园招聘\n2027超新星实习生\n了解海康威视\n校企合作\n战略合作\n实习基地\n联合实验室\nOpen Day\n智能制造-星火计划\n招聘流程&FAQ\n个人中心\n登录 注册\n社会招聘\n搜索\n筛选\n清除\n招聘类型\n应届生\n招聘说明\n实习生\n招聘说明\n招聘项目\n【2027校园招聘】\n项目说明\n职位类别\n算法/网络安全/大数据类\n器件电路类\n软件/嵌入式类\n硬件/结构类\n国内营销/国内技术支持类\n国际营销/国际技术支持类\n测试/支撑类\n供应链类\n体验设计类\n综合类\n工作地点\n北京市\n天津市\n河北省\n石家庄市\n唐山市\n秦皇岛市\n邯郸市\n邢台市\n保定市\n张家口市\n承德市\n沧州市\n廊坊市\n衡水市\n雄安新区\n山西省\n太原市\n大同市\n阳泉市\n长治市\n晋城市\n朔州市\n晋中市\n运城市\n忻州市\n临汾市\n吕梁市\n内蒙古自治区\n呼和浩特市\n包头市\n乌海市\n赤峰市\n通辽市\n鄂尔多斯市\n呼伦贝尔市\n巴彦淖尔市\n乌兰察布市\n兴安盟\n锡林郭勒盟\n阿拉善盟\n辽宁省\n沈阳市\n大连市\n鞍山市\n抚顺市\n本溪市\n丹东市",
+     "tokens": 3304,
+     "seconds": 5.0
+    },
+    {
+     "n": 6,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "click_on": "title"
+     },
+     "thought": "These are job cards with no href. Clicking the title should open each posting's detail page. Collect 5 of them.",
+     "result": "Collected so far: 5 (target 5).\n- '【2027校园招聘】销售工程师 | 国内营销/国内技术支持类 | 不限 | 现场/视频面试 | 海康' -> https://campushr.hikvision.com/JobDetails.html?id=15992523210d4399a6f9d7f87d59c15b&type=2&batchId=e198653730e14820b9e95b29fbc2223f\n- '【2027校园招聘】海外营销/技术支持工程师 | 国际营销/国际技术支持类 | 俄语/越南语/缅甸语' -> https://campushr.hikvision.com/JobDetails.html?id=2b66ad06972249c69bb8a9af3c1e9f68&type=2&batchId=e198653730e14820b9e95b29fbc2223f\n- '【2027校园招聘】软件开发工程师 | HOT | 软件/嵌入式类 | 应用/BSP | 现场/视频' -> https://campushr.hikvision.com/JobDetails.html?id=9b9ccd8b57e0477089bdace9e242b084&type=2&batchId=e198653730e14820b9e95b29fbc2223f\n-",
+     "tokens": 6002,
+     "seconds": 14.5
+    },
+    {
+     "n": 7,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://campushr.hikvision.com/JobDetails.html?id=9b9ccd8b57e0477089bdace9e242b084&type=2&batchId=e198653730e14820b9e95b29fbc2223f"
+     },
+     "thought": "Verify the first collected URL is a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='海康威视' title='软件开发工程师' type=fulltime cities=['杭州'] deadline=None confidence=0.9\nrequirements: 5 items; page text 2284 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 12) -> RESULT: changed (same URL, content changed)\n- click(\"element\": 12) -> RESULT: changed (same URL, content changed)\n- find_elements(\"keyword\": \"2027校园招聘\") -> No elements match '2027校园招聘' (18 elements on the page).\n- hover(\"element\": 1) -> RESULT: changed\n- click(\"element\": 19) -> RESULT: navigated\n- collect_jobs(\"elements\": [20, 21, 22, 23, 24], \"click_on\": \"title\") -> Collecte",
+     "tokens": 6793,
+     "seconds": 10.4
+    },
+    {
+     "n": 8,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "Navigated from the home page: hovered the 校园招聘 nav item to reveal the submenu, clicked 2027校园招聘, which led to the campus job list (https://campushr.hikvision.com/school?schoolType=nozxf&activeTab=0). The list shows job cards without hrefs; collect_jobs with click_on='title' resolved each card to a JobDetails.html?id=...&type=2&batchId=... detail URL. Collected 5 postings (销售工程师, 海外营销/技术支持工程师, 软件开发工程师, 技术支持工程师, AI加速算法工程师) and verified 软件开发工程师 via inspect_job — a single posting with title, city and requirements."
+     },
+     "thought": "Collected 5 campus-recruitment job posting URLs from the 2027校园招聘 list and verified one is a single posting.",
+     "result": "Finished.",
+     "tokens": 7317,
+     "seconds": 1.3
+    }
+   ],
+   "tokens": 34797,
+   "llm_calls": 8,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://campushr.hikvision.com/",
+   "list_url": "https://campushr.hikvision.com/school?schoolType=nozxf&activeTab=0",
+   "detail_pattern": null,
+   "item_sig": "div.content>div.content-item",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title",
+   "pager": null
+  },
+  "nav_tokens": 34797,
+  "extract_tokens": 15023,
+  "seconds": 78.3,
+  "listed": 0,
+  "list_pages": 0,
+  "stated_total": null,
+  "pager": "",
+  "valid_count": 5
+ },
+ {
+  "seed": "https://talent.antgroup.com/campus",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "The campus job list at talent.antgroup.com/campus-full-list loads 416 jobs only after clicking the \"搜索\" button. Job cards have no hrefs and open detail pages in a new tab with URL pattern campus-position?positionId=<ID>. I clicked individual cards to capture each positionId, then added 5 detail URLs. Two were verified with inspect_job (智能体与大模型应用工程 and 具身智能算法工程师-灵波（实习）), both confirmed as single postings with title and requirements. Collected 5 campus/new-grad and internship postings.",
+  "found": [
+   "https://talent.antgroup.com/campus-position?positionId=260721011006030",
+   "https://talent.antgroup.com/campus-position?positionId=260721010991745",
+   "https://talent.antgroup.com/campus-position?positionId=260813011403184",
+   "https://talent.antgroup.com/campus-position?positionId=260813011416487",
+   "https://talent.antgroup.com/campus-position?positionId=25062405364658"
+  ],
+  "postings": [
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260721011006030",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "智能体与大模型应用工程",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州",
+      "深圳",
+      "成都"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "聚焦核心业务场景，利用Agent等前沿技术推动AI落地。你将参与从需求洞察到系统构建的全流程，通过研发智能应用与工具，提升业务效率与效果，实现技术驱动业务增长的完整闭环，推动智能规模化演进，实现技术价值转化。具体职责包括以下相关方向的一项或多项：1. 需求理解与归因。深入业务场景，利用数据挖掘与特征分析完成现象归因；精准识别高价值问题，将模糊的业务痛点转化为明确的 AI 解决目标。2. 架构设计。面向具体业务需求，设计 AI 原生系统架构；参与 Agent 系统核心模块的规划，包括记忆管理、推理策略与工具编排，兼顾架构的灵活性、可扩展性与工程可落地性。3. 知识与环境构建。搭建AI与现有业务系统的交互环境，涵盖 API 接入、RAG 知识库构建、记忆方案设计；持续优化召回质量与上下文注入策略，为模型提供准确、及时的执行环境与知识支撑。4. 核心能力实现。负责Agent关键模块的工程落地，实现意图识别、任务拆解与反思纠错闭环；封装标准化SDK/API服务，构建Agent观测体系，实现全链路追踪与多维归因分析。5. 系统迭代与演进。建立搭建自动化评测与回测机制，通过调优与Case分析不断收敛效果与性能提升的最优路径；沉淀方法论与可复用组件，推动 AI 能力从单点验证走向规模化落地。6. 性能优化。优化高并发场景下的系统性能，通过异步处理与降级策略保障稳定性，通过低侵入性观测手段保障系统的长期稳定运行。",
+     "requirements": [
+      "计算机、软件工程、人工智能等相关专业优先。",
+      "AI编程工具重度玩家：Codex、Claude code等AI编程工具重度或顶级玩家，具备极强的Prompt编写与调优能力，有过完整的项目级开发经验，理解如何让AI写出生产级代码。",
+      "大模型能力理解与掌握：理解主流LLM的能力与局限，能够清晰拆解任务并通过LLM或确定性逻辑兜底实现；熟悉主流大模型的应用范式(Context Engineering、Harness、Agent、工具/函数调用等等)及主流Agent框架(如LangChain等)，具备大模型幻觉、Prompt注入等风险的工程化应对思路。",
+      "扎实的代码和工程能力：具备扎实的计算机基础知识，深入理解数据结构、算法、网络和操作系统等相关知识，能至少在一种主流编程语言（如 Java / Python / JS 等）上有深度的实践经验，掌握常见工程实践并具备优秀的Coding 能力，能够根据场景灵活选型并快速上手。",
+      "学习能力： 具备快速啃透前沿论文（Paper）的能力，并能将理论知识转化为工程代码。",
+      "开放性与动手能力： 拒绝纸上谈兵，有自己独立完成的小项目（开源项目或个人 Demo），展现极客精神。",
+      "好奇心与想象力： 面对未知事物有独特的想法，具备敏锐的问题定义能力和坚韧的解决问题能力。",
+      "审美追求： 技术亦有审美，鼓励你提出能提出打动人心、简洁优雅的好想法。",
+      "高能动性： 具备强烈的自驱力，能够主动探索边界，而不是等待被分配任务。",
+      "有AI应用或Agent实际落地经验：包括不限于RAG系统、多智能体编排、结合MCP、Skill等的Agent项目，有可展示的项目/实习成果者优先。",
+      "开源贡献或技术影响力：在Github上有高质量AI项目、技术博客或社区影响力。",
+      "对AI Infra有基本理解：了解vLLM、Ollama等推理框架原理，理解延迟优化、KV cache优化、流式输出等工程全局视角。",
+      "在NLP或CV方向有扎实的理论基础，有实际业务场景模型训练(SFT、RL)等经验的优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 3011,
+    "text_hash": "ec952c11ffeacdc3881758ad086380bb75d2f9af0820d284e424b1e0d8c751a7",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260721010991745",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "大模型智能体优化算法",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "将大模型能力做成可上线、可迭代、可控成本的产品能力。通过打造数据飞轮、模型适配与后训练、评测与实验等关键手段，实现端到端的闭环交付，持续提升产品的效果与稳定性。具体职责包括以下相关方向的一项或多项：包括语言大模型（LLM）应用后训练与智能体优化、多模态大模型（VLM/MLLM）应用后训练与智能体优化，以及图像、视频、语音、文档等场景下的 AIGC 能力构建与生成效果优化。需求与问题定义：深入业务与产品共创需求，将文本、图像、视频、语音、文档等场景诉求转化为可执行的 AI 任务定义，明确目标、边界、优先级与验收口径。方案与应用架构：在Harness、RAG、微调、Agent等路线间做技术选型与权衡，设计端到端应用架构（含上下文、工具调用、记忆、权限与安全），并完成RAG、Multimodal RAGMemory、Tool Use、多Agent等能力的工程化落地与生产级集成。数据飞轮与治理：搭建高效的数据采集、清洗与标注工程流水线。前瞻性地探索合成数据与模型自标注等自循环策略，同时建立完善的数据版本追踪与质量评估体系，真正打通“模型训练-业务应用-用户反馈-数据迭代”的增强回路。模型适配与后训练：主导基座大模型向顶尖垂直行业专家的后训练的全链路技术演进，包括高质量的SFT、RL阶段PPO、GRPO等前沿强化学习与偏好优化算法攻坚，全面突破模型在复杂业务场景下的指令遵循精度、极致可控性与长链路逻辑推理天花板，显著提升大模型在复杂业务场景下应用能力。评测体系与实验：面向业务目标设计评测指标与Rubric，搭建自动化评测框架（含人工评审），建立离线基准与线上实验体系（A/B、Bandit），持续监控指标漂移与策略投机以防止效果退化。生产交付与运营：负责系统集成与上线发布，对线上质量、稳定性与成本负责，建立监控、告警、兜底与人工接管机制，推动持续迭代。",
+     "requirements": [
+      "计算机、数学、统计学等相关专业优先；",
+      "有顶会论文（ACL/ EMNLP/ ICLR/ NeurIPS/ ICML / CVPR/ ICCV/ ECCV等）/高影响项目/开源贡献者加分。",
+      "模型理解与优化：深入理解Transformer和主流LLM模型架构演进原理，对后训练算法有实操经验和深刻认知，拥有Agentic RL训练实操经验者优先；",
+      "Agent 与系统编排：能做任务拆解与多Agent协作；熟悉RAG、Memory、Tool-Use（含MCP/类协议/Skills等）并能工程化落地；独立开发过具备一定影响力AI应用者优先；",
+      "数据构建：具备Data-centric AI意识，精通后训练所需高质量数据挖掘与构造，具备合成数据（Synthetic Data）与动作轨迹（Trajectory）构建实践经验者优先；",
+      "评测与交付：能搭建评估闭环（autorater/LLM-as-judge、离线评测、A/B）；具备测试、调试、review、安全/隐私与质量门禁能力；能基于评测结果精准分析和定位问题，具备复杂多步任务的量化评估能力者优先；",
+      "工程与系统素养：能够通过Vibe Coding快速构建项目原型；理解分布式系统/数据库/计算机系统基础；精通至少一门语言，熟练掌握Python与Pytorch；熟悉Git/命令行；了解大模型训练与推理框架（Megatron-LM、vLLM、DeepSpeed/FSDP等），有分布式训练/大规模数据处理经验（Hadoop/MaxCompute等）加分。",
+      "学习力：对AI有热情、对前沿技术与产品好奇，对未知开放，能举一反三；",
+      "动手能力：积极主动体验市场中先进的模型和产品，独立阅读论文/技术报告等并快速复现，快速主动尝试落地先进开源项目，对主流AI开源项目有贡献者优先；",
+      "技术审美：对新技术有近乎本能的渴望，能区分“能跑”与“优雅”，追求简洁、可维护、可扩展；在模型/框架/工具选型上保持高信噪比决策。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 3198,
+    "text_hash": "63cfa892fbe16e944925fba8552b62a94e5c225f5c02a609f11055291b1a31fe",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260813011403184",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "健康预测模型",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "业务场景：面向下一代 Medical AGI，研究 AI 如何形成对医学世界及其变化规律的内部模型，建立从状态理解、后果推演到交互学习和规划决策的基础能力。研究方向包括医学世界的状态表征与动态建模、行动后果推演、可交互模拟与规划，以及基于世界模型的医学 Agent 训练和评测，覆盖患者照护、诊疗决策等临床场景。职位描述：1. 负责医学诊疗世界模型的算法研发和技术路线设计，面向复杂医疗场景，建设能够理解患者状态、预测病程演化并推演诊疗行动后果的医学世界模型；2. 组织多模态纵向医疗数据，形成统一的“患者状态—诊疗行动—临床反馈”数据体系，构建医疗世界模型和诊疗Agent的训练和评测体系，支撑算法快速迭代；3. 与临床、数据、产品和工程团队协作，从真实医疗问题中定义有价值的研究任务，推动算法成果在临床决策支持和患者管理等场景中落地。",
+     "requirements": [
+      "计算机、人工智能、生物医学工程、医学信息学、统计学等相关专业硕士及以上学历；",
+      "对实现AGI并解决人类健康问题抱有热情和决心；",
+      "在以下一个或多个方向有深入研究，具备数据构建、模型训练和评测经验：大模型预训练与后训练、多模态基础模型、Long-horizon Agent、Agentic RL、Reward Modeling、世界模型；",
+      "具备优秀的研究能力、技术判断力和工程能力，能够从复杂、开放的医学场景中识别关键科学问题，进行系统分析，提出创新方法，并设计实验推动模型能力取得实质性进展；",
+      "具有医疗 AI、电子病历、多模态临床数据、医疗 Agent 或大模型训练经验，或有AI/医学领域顶刊顶会论文、重要开源项目及临床 AI 落地成果者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2149,
+    "text_hash": "eb9ef98e4bb14b643fa59b3a6adb1532168561914d60ff69a0f75e060747ef59",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260813011416487",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "【Plan A】医疗健康前沿智能体-蚂蚁健康-27届",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "业务场景： 随着pretrain scaling、RL scaling、RSI(recursive self-improvement)等技术的发展，当前前沿大模型已经能够胜任coding(swe-bench)、办公(gdpval)等场景的复杂长程任务，实现了生产力的跃迁。这样的long-horizon agentic task能力在医疗健康场景目前还处在早期阶段，我们希望结合自进化、持续学习方向的研究和探索，加速医疗大模型在医疗long horizion agentic task场景的生产力提升，解决之前模型无法应对的长程复杂流程类问题，提升模型和harness在医疗领域的自我迭代能力，将阿福医疗智能推向前沿水平，从而更好的服务于用户和合作机构。 职位描述： 1. 思考当前大模型训练范式存在的不足，结合业界最新成果进行调研和实验，尝试提出自己的方法，在医疗场景验证方法的有效性； 2. 进行自进化、持续学习算法和工程架构的设计、研发、以及与infra、environment等团队的协同推动方案的落地； 3. 通过探索RSI、self-evolve、auto research等相关方向的技术，加速医疗智能的迭代效率，提升医疗大模型在long-horizon agentic task场景的效果。",
+     "requirements": [
+      "硕士及以上学历，计算机科学或相关专业背景；",
+      "具备大模型研发经验，在 RSI、self-evolve、auto research某一方向上有实践和积累；",
+      "算法与工程兼备，熟悉数据与训练策略，也了解主流训练和推理框架（如 Megatron、SGLang、vLLM等）；",
+      "具有良好的学习和沟通能力，有好奇心和责任心，具有钻研精神，能够与算法团队、工程团队及其他技术团队紧密配合；",
+      "在大模型领域有科研或实践经验，在AI领域国际顶级会议/期刊发表过高质量论文优先；",
+      "具备算法和infra co-design经验, 对sglang/vllm/megatron有开发优化经验优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2201,
+    "text_hash": "113f2fd4575f83751b8c225c65697a1c35b31f865285bf0b9aa5237f6f9a859f",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=25062405364658",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "具身智能算法工程师-灵波（实习）",
+     "job_type": "intern",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2026,
+      2030
+     ],
+     "deadline": null,
+     "description": "1. 核心模型研发：负责具身模型的全链路研发，包括数据处理、模型预训练、后训练优化及真机部署，确保模型在实际场景中的高效性和准确性； 2. 数据工程建设：主导大规模机器人数据集的采集、清洗、标注和管理工作，构建高质量的多模态数据pipeline，为模型预训练提供坚实基础； 3. 端到端模型训练：参与具身模型的预训练架构设计，并负责真机环境下的强化学习后训练，实现在线学习能力提升； 4. 前沿技术跟踪：持续跟踪具身智能领域的前沿进展（包括最新论文、开源项目等），快速验证并将先进技术落地到产品中，推动模型性能持续迭代。",
+     "requirements": [
+      "必备条件专业背景：计算机、自动化、机器人或相关专业硕士及以上学历；",
+      "核心技能：（1）深入理解机器人模仿学习（Imitation Learning）和强化学习（RL/RLHF）理论（2）具备大规模机器人预训练模型或真机RL后训练的实际落地经验（3）熟悉主流VLA架构（π系列, Gr00T, ACT, Diffusion Policy等）或者世界模型（Sora, Genie等）的技术原理（4）熟悉主流机器人构型（方舟，松灵，franka，UR，非夕等）",
+      "技术栈：（1）精通PyTorch/TensorFlow等深度学习框架（2）熟悉ROS/MuJoCo/Isaac等机器人仿真和控制技术栈（3）具备优秀的工程实践能力和代码规范意识",
+      "加分项：（1）在顶级会议发表论文（CoRL, RSS, ICRA, IROS, NeurIPS, ICLR, CVPR, ICCV等）（2）具有具身智能、多模态大模型或机器人操作相关项目经验（3）有开源项目贡献或技术竞赛获奖经历"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2174,
+    "text_hash": "8f52fc5b563d58f92a215ab796b486506628b2652cce18c3b5ef4ca3baae4321",
+    "unchanged": false
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "This is the campus recruiting landing page. The \"看看热招职位\" (see hot jobs) button likely leads to a job list. I'll click it to find postings.",
+     "result": "RESULT: navigated\n\nURL: https://talent.antgroup.com/campus/home?chatbot=true\nTITLE: 蚂蚁集团校园招聘\n\nVISIBLE TEXT (355 chars, first 2500):\n\n📄 上传简历匹配 🔥 看看热招职位 🔎 帮我查进度\n准备好了吗？\n应届生招聘\n毕业时间:\n2026.11-2027.10\n蚂蚁星计划\n全年招聘全球尖端校园人才\n日常实习\n面向人群:\n全体在校生，毕业时间不限\n人才计划\n面向人群:\n在校具有科研能力的学生\n转正实习\n毕业时间:\n2026.11-2027.10\n常见问题\n蚂蚁集团校园招聘在线笔试公告\n蚂蚁集团校园招聘流程公告\n常见FAQ\nCopyright © 2026 蚂蚁科技集团股份有限公司\n经营许可证编号：合字B2-20190048\nICP备案：浙B2-20100257-3\n如需咨询招聘相关事宜，请拨打电话：0571-28280505\n退出\n热招职位\n思考中...\n去职位列表搜索 🔥 热招职位 🔎 查询进度\n校招\n- 小招的回答由 AI 生成 -\n\nELEMENTS (16 total, showing 16; use find_elements to search the rest):\n[0] link | 主页 | https://talent.antgroup.",
+     "tokens": 2703,
+     "seconds": 3.1
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 12
+     },
+     "thought": "The chatbot overlay has a \"去职位列表搜索\" (go to job list search) button. Clicking it should navigate to the job listing page where individual postings are listed.",
+     "result": "RESULT: navigated\n\nURL: https://talent.antgroup.com/campus-full-list?search=\nTITLE: 蚂蚁集团招聘官网\n\nVISIBLE TEXT (192 chars, first 2500):\n搜 索\n筛选\n清除\n工作地点\n职位类别\n部门\n招聘类型\n职位\n0\n1\n意向单\nCopyright © 2026 蚂蚁科技集团股份有限公司\n经营许可证编号：合字B2-20190048\nICP备案：浙B2-20100257-3\n如需咨询招聘相关事宜，请拨打电话：0571-28280505\n退出\n热招职位\n去职位列表搜索 🔥 热招职位 🔎 查询进度\n校招\n- 小招的回答由 AI 生成 -\n\nELEMENTS (21 total, showing 21; use find_elements to search the rest):\n[0] link | 主页 | https://talent.antgroup.com/home\n[1] link | 最新动态 | https://talent.antgroup.com/news\n[2] link | 研究成果 | https://talent.antgroup.com/research\n[3] link | 社会招聘 | https://talent.antgroup.com/of",
+     "tokens": 2826,
+     "seconds": 3.1
+    },
+    {
+     "n": 3,
+     "tool": "network_data",
+     "args": {},
+     "thought": "The job list page shows 0 jobs, likely because the list loads via an API. I'll inspect network_data to find the job list JSON with IDs and detail URL shapes.",
+     "result": "BACKGROUND JSON (newest first):\nhttps://render.alipay.com/p/yuyan/hr-h5data_campus-recruitment-config/zh_CN.json\n  list at $.talentPlan.projectList: 13 items; fields: id, content, hasBar, tips\n  item[0]: {\"id\": 103, \"content\": \"<p>为推动前端专业人才培养，储备技术新生力量，由蚂蚁集团推出，面向对前端技术有浓厚兴趣的在校大学生而成立的专项实习项目…\", \"hasBar\": true, \"tips\": [{\"item\": \"<p>如有任何疑问，可在校招官网咨询机器人蚂小招。</p>\"}]}\n  item[1]: {\"id\": 104, \"content\": \"<p>蚂蚁集团研究型实习生（Research Intern, 简称RI）项目招募对象是海内外高校的在读博士生。蚂蚁集团设…\", \"hasBar\": false, \"tips\": [{\"item\": \"<p>如有任何疑问，可在校招官网咨询机器人蚂小招。</p>\"}]}\nhttps://render.alipay.com/p/yuyan/hr-h5data_notification-config/zh_CN.",
+     "tokens": 2924,
+     "seconds": 0.9
+    },
+    {
+     "n": 4,
+     "tool": "click",
+     "args": {
+      "element": 8
+     },
+     "thought": "The job list is empty (0 jobs). Clicking the \"搜 索\" (search) button should trigger a search with empty keyword, loading all jobs into the list.",
+     "result": "RESULT: changed (same URL, content changed)\n\nURL: https://talent.antgroup.com/campus-full-list?search=\nTITLE: 蚂蚁集团招聘官网\n\nVISIBLE TEXT (1287 chars, first 2500):\n搜 索\n筛选\n清除\n工作地点\n职位类别\n部门\n招聘类型\n职位 416\n职位\n416\n智能体与大模型应用工程\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n智能体与大模型应用工程\n职位类别:\n技术类\n展开\n北京/上海/杭州/深圳/成都\n大模型智能体优化算法\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n大模型智能体优化算法\n职位类别:\n技术类\n展开\n北京/上海/杭州\n【Plan A】健康预测模型-蚂蚁健康-27届\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n【Plan A】健康预测模型-蚂蚁健康-27届\n职位类别:\n技术类\n展开\n北京/上海/杭州\n【Plan A】医疗健康前沿智能体-蚂蚁健康-27届\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n【Plan A】医疗健康前沿智能体-蚂蚁健康-27届\n职位类别:\n技术类\n展",
+     "tokens": 3902,
+     "seconds": 5.8
+    },
+    {
+     "n": 5,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23
+      ],
+      "click_on": "title"
+     },
+     "thought": "These are job cards without hrefs. Clicking the title should open each posting's detail page, and collect_jobs will resolve the detail URLs. I'll collect 10 to have enough candidates.",
+     "result": "Collected so far: 0 (target 5).\n- '智能体与大模型应用工程 | 职位类别: | 技术类 | 毕业时间要求: | 2026-11-01 ~': no URL (could not click: Locator.click: Timeout 5000ms exceeded.)\n- '大模型智能体优化算法 | 职位类别: | 技术类 | 毕业时间要求: | 2026-11-01 ~ ': no URL (could not click: Locator.click: Timeout 5000ms exceeded.)\n- '【Plan A】健康预测模型-蚂蚁健康-27届 | 职位类别: | 技术类 | 毕业时间要求: | ': no URL (could not click: Locator.click: Timeout 5000ms exceeded.)\n- '【Plan A】医疗健康前沿智能体-蚂蚁健康-27届 | 职位类别: | 技术类 | 毕业时间要求:': no URL (could not click: Locator.click: Timeout 5000ms exceeded.)\n- '【蚂蚁星】具身智能算法工程师-灵波（实习） | 职位类别: | 技术类 | 毕业时间要求: | 20': no URL (could not click:",
+     "tokens": 5437,
+     "seconds": 51.3
+    },
+    {
+     "n": 6,
+     "tool": "network_data",
+     "args": {
+      "keyword": "job"
+     },
+     "thought": "Clicks are blocked (probably by the chatbot overlay). The job list must come from an API. I'll look for job-related API JSON with IDs to build detail URLs.",
+     "result": "No JSON lists found in 21 background responses matching 'job'. The data may be in the HTML, or loaded after an interaction.\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: navigated\n- click(\"element\": 12) -> RESULT: navigated\n- network_data() -> BACKGROUND JSON (newest first):\n- click(\"element\": 8) -> RESULT: changed (same URL, content changed)\n- collect_jobs(\"elements\": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23], \"click_on\": \"title\") -> Collected so far: 0 (target 5).\n- network_data(\"keyword\": \"job\") -> No JSON lists found in 21 background responses matching 'job'. The dat",
+     "tokens": 6244,
+     "seconds": 0.9
+    },
+    {
+     "n": 7,
+     "tool": "click",
+     "args": {
+      "element": 14
+     },
+     "thought": "I'll click one job card directly to see if it opens a detail page and what URL shape it uses. If the chatbot overlay blocks it, I'll need another approach.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://talent.antgroup.com/campus-position?positionId=260721011006030&tid=0b95f61417969197562184047e47ea. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: navigated\n- click(\"element\": 12) -> RESULT: navigated\n- network_data() -> BACKGROUND JSON (newest first):\n- click(\"element\": 8) -> RESULT: changed (same URL, content changed)\n- collect_jobs(\"elements\": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23], \"click_on\": \"title\") -> Collecte",
+     "tokens": 6552,
+     "seconds": 4.3
+    },
+    {
+     "n": 8,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://talent.antgroup.com/campus-position?positionId=260721011006030"
+     },
+     "thought": "The detail URL pattern is campus-position?positionId=<ID>. I'll verify this URL opens a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='蚂蚁集团' title='智能体与大模型应用工程' type=fulltime cities=['北京', '上海', '杭州', '深圳', '成都'] deadline=None confidence=0.9\nrequirements: 13 items; page text 1934 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: navigated\n- click(\"element\": 12) -> RESULT: navigated\n- network_data() -> BACKGROUND JSON (newest first):\n- click(\"element\": 8) -> RESULT: changed (same URL, content changed)\n- collect_jobs(\"elements\": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23], \"click_on\": \"title\") -> Collected so far: 0 (target 5).\n- network_data(\"keyword\": \"job\") -> No JSO",
+     "tokens": 6964,
+     "seconds": 22.8
+    },
+    {
+     "n": 9,
+     "tool": "go_back",
+     "args": {},
+     "thought": "I need to return to the job list to click more cards and capture their positionIds.",
+     "result": "RESULT: navigated\n\nURL: https://talent.antgroup.com/campus/home?chatbot=true\nTITLE: 蚂蚁集团校园招聘\n\nVISIBLE TEXT (340 chars, first 2500):\n\n📄 上传简历匹配 🔥 看看热招职位 🔎 帮我查进度\n准备好了吗？\n应届生招聘\n毕业时间:\n2026.11-2027.10\n蚂蚁星计划\n全年招聘全球尖端校园人才\n日常实习\n面向人群:\n全体在校生，毕业时间不限\n人才计划\n面向人群:\n在校具有科研能力的学生\n转正实习\n毕业时间:\n2026.11-2027.10\n常见问题\n蚂蚁集团校园招聘在线笔试公告\n蚂蚁集团校园招聘流程公告\n常见FAQ\nCopyright © 2026 蚂蚁科技集团股份有限公司\n经营许可证编号：合字B2-20190048\nICP备案：浙B2-20100257-3\n如需咨询招聘相关事宜，请拨打电话：0571-28280505\n退出\n热招职位\n🔥 热招职位 🔎 查询进度\n校招\n- 小招的回答由 AI 生成 -\n\nELEMENTS (15 total, showing 15; use find_elements to search the rest):\n[0] link | 主页 | https://talent.antgroup.com/home\n[1] li",
+     "tokens": 7348,
+     "seconds": 2.0
+    },
+    {
+     "n": 10,
+     "tool": "open_url",
+     "args": {
+      "url": "https://talent.antgroup.com/campus-full-list?search="
+     },
+     "thought": "I'll go directly to the full job list page to click cards and capture their positionIds.",
+     "result": "RESULT: navigated\n\nURL: https://talent.antgroup.com/campus-full-list?search=\nTITLE: 蚂蚁集团招聘官网\n\nVISIBLE TEXT (312 chars, first 2500):\n搜 索\n筛选\n清除\n工作地点\n职位类别\n部门\n招聘类型\n职位\n0\n1\n意向单\nCopyright © 2026 蚂蚁科技集团股份有限公司\n经营许可证编号：合字B2-20190048\nICP备案：浙B2-20100257-3\n如需咨询招聘相关事宜，请拨打电话：0571-28280505\n退出\n你好呀！我是蚂蚁集团的招聘助理小招，很高兴认识你～\n我可以帮你：\n• 了解蚂蚁集团的各类岗位机会\n• 根据你的背景和意向推荐合适的职位\n• 查询你的应聘进度状态\n• 解答招聘相关的常见问题\n你最近是在看新的工作机会吗？可以和我聊聊你的职业方向或者感兴趣的业务领域～\n🔥 热招职位 🔎 查询进度\n校招\n- 小招的回答由 AI 生成 -\n\nELEMENTS (20 total, showing 20; use find_elements to search the rest):\n[0] link | 主页 | https://talent.antgroup.com/home\n[1] link | 最新动态 | https://talent.a",
+     "tokens": 6400,
+     "seconds": 12.4
+    },
+    {
+     "n": 11,
+     "tool": "click",
+     "args": {
+      "element": 8
+     },
+     "thought": "Clicking search should load the job list. Then I'll check network_data for the position list API with IDs.",
+     "result": "RESULT: changed (same URL, content changed)\n\nURL: https://talent.antgroup.com/campus-full-list?search=\nTITLE: 蚂蚁集团招聘官网\n\nVISIBLE TEXT (1407 chars, first 2500):\n搜 索\n筛选\n清除\n工作地点\n职位类别\n部门\n招聘类型\n职位 416\n职位\n416\n智能体与大模型应用工程\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n智能体与大模型应用工程\n职位类别:\n技术类\n展开\n北京/上海/杭州/深圳/成都\n大模型智能体优化算法\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n大模型智能体优化算法\n职位类别:\n技术类\n展开\n北京/上海/杭州\n【Plan A】健康预测模型-蚂蚁健康-27届\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n【Plan A】健康预测模型-蚂蚁健康-27届\n职位类别:\n技术类\n展开\n北京/上海/杭州\n【Plan A】医疗健康前沿智能体-蚂蚁健康-27届\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n【Plan A】医疗健康前沿智能体-蚂蚁健康-27届\n职位类别:\n技术类\n展",
+     "tokens": 6574,
+     "seconds": 6.3
+    },
+    {
+     "n": 12,
+     "tool": "click",
+     "args": {
+      "element": 15
+     },
+     "thought": "Clicking card 15 opens its detail in a new tab, revealing its positionId. I'll do this for several cards to build URLs.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://talent.antgroup.com/campus-position?positionId=260721010991745&tid=0b95f61417969198538637749e47ea. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- collect_jobs(\"elements\": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23], \"click_on\": \"title\") -> Collected so far: 0 (target 5).\n- network_data(\"keyword\": \"job\") -> No JSON lists found in 21 background responses matching 'job'. The data may be in the HTML\n- click(\"element\": 14) -> RESULT: new_tab (opened in a ne",
+     "tokens": 8025,
+     "seconds": 1.9
+    },
+    {
+     "n": 13,
+     "tool": "click",
+     "args": {
+      "element": 16
+     },
+     "thought": "Clicking card 16 to capture its positionId.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://talent.antgroup.com/campus-position?positionId=260813011403184&tid=0b95f61417969198538637749e47ea. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- network_data(\"keyword\": \"job\") -> No JSON lists found in 21 background responses matching 'job'. The data may be in the HTML\n- click(\"element\": 14) -> RESULT: new_tab (opened in a new tab (not followed))\n- inspect_job(\"url\": \"https://talent.antgroup.com/campus-position?positionId=260721011006030\") -> LOOKS",
+     "tokens": 8447,
+     "seconds": 3.3
+    },
+    {
+     "n": 14,
+     "tool": "click",
+     "args": {
+      "element": 17
+     },
+     "thought": "Clicking card 17 to capture its positionId.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://talent.antgroup.com/campus-position?positionId=260813011416487&tid=0b95f61417969198538637749e47ea. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 14) -> RESULT: new_tab (opened in a new tab (not followed))\n- inspect_job(\"url\": \"https://talent.antgroup.com/campus-position?positionId=260721011006030\") -> LOOKS LIKE ONE JOB POSTING\n- go_back() -> RESULT: navigated\n- open_url(\"url\": \"https://talent.antgroup.com/campus-full-list?search=\"",
+     "tokens": 8838,
+     "seconds": 2.9
+    },
+    {
+     "n": 15,
+     "tool": "click",
+     "args": {
+      "element": 18
+     },
+     "thought": "Clicking card 18 (【蚂蚁星】具身智能算法工程师-灵波（实习）) to capture its positionId — this is an internship posting, which is preferred.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://talent.antgroup.com/campus-position?positionId=25062405364658&tid=0b95f61417969198538637749e47ea. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- inspect_job(\"url\": \"https://talent.antgroup.com/campus-position?positionId=260721011006030\") -> LOOKS LIKE ONE JOB POSTING\n- go_back() -> RESULT: navigated\n- open_url(\"url\": \"https://talent.antgroup.com/campus-full-list?search=\") -> RESULT: navigated\n- click(\"element\": 8) -> RESULT: changed (same URL, conte",
+     "tokens": 9260,
+     "seconds": 2.8
+    },
+    {
+     "n": 16,
+     "tool": "add_job_urls",
+     "args": {
+      "urls": [
+       "https://talent.antgroup.com/campus-position?positionId=260721011006030",
+       "https://talent.antgroup.com/campus-position?positionId=260721010991745",
+       "https://talent.antgroup.com/campus-position?positionId=260813011403184",
+       "https://talent.antgroup.com/campus-position?positionId=260813011416487",
+       "https://talent.antgroup.com/campus-position?positionId=25062405364658"
+      ]
+     },
+     "thought": "I have 5 verified positionIds from clicking cards on the campus job list. The pattern campus-position?positionId=<ID> was confirmed by inspect_job. Adding all 5.",
+     "result": "Collected so far: 5. Inspected: 1.\n- https://talent.antgroup.com/campus-position?positionId=260721011006030: added (you opened it from the list)\n- https://talent.antgroup.com/campus-position?positionId=260721010991745: added (you opened it from the list)\n- https://talent.antgroup.com/campus-position?positionId=260813011403184: added (you opened it from the list)\n- https://talent.antgroup.com/campus-position?positionId=260813011416487: added (you opened it from the list)\n- https://talent.antgroup.com/campus-position?positionId=25062405364658: added (you opened it from the list)\nURLs you built y",
+     "tokens": 9803,
+     "seconds": 0.9
+    },
+    {
+     "n": 17,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://talent.antgroup.com/campus-position?positionId=25062405364658"
+     },
+     "thought": "Verifying a second URL (the internship posting) to confirm the pattern holds for a different positionId.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='蚂蚁集团' title='具身智能算法工程师-灵波（实习）' type=intern cities=['北京', '上海', '杭州'] deadline=None confidence=0.9\nrequirements: 4 items; page text 1133 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- open_url(\"url\": \"https://talent.antgroup.com/campus-full-list?search=\") -> RESULT: navigated\n- click(\"element\": 8) -> RESULT: changed (same URL, content changed)\n- click(\"element\": 15) -> RESULT: new_tab (opened in a new tab (not followed))\n- click(\"element\": 16) -> RESULT: new_tab (opened in a new tab (not followed))\n- click(\"element\": 17) -> RESULT: new_tab (opened in a new tab ",
+     "tokens": 10352,
+     "seconds": 24.3
+    },
+    {
+     "n": 18,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "The campus job list at talent.antgroup.com/campus-full-list loads 416 jobs only after clicking the \"搜索\" button. Job cards have no hrefs and open detail pages in a new tab with URL pattern campus-position?positionId=<ID>. I clicked individual cards to capture each positionId, then added 5 detail URLs. Two were verified with inspect_job (智能体与大模型应用工程 and 具身智能算法工程师-灵波（实习）), both confirmed as single postings with title and requirements. Collected 5 campus/new-grad and internship postings."
+     },
+     "thought": "Collected 5 campus job posting URLs from Ant Group's campus recruiting site, verified with inspect_job (two confirmed as single postings with title + requirements).",
+     "result": "Finished.",
+     "tokens": 10933,
+     "seconds": 1.8
+    }
+   ],
+   "tokens": 123532,
+   "llm_calls": 18,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://talent.antgroup.com/campus",
+   "list_url": "https://talent.antgroup.com/campus-full-list?search=",
+   "detail_pattern": "^https://talent\\.antgroup\\.com/campus\\-position\\?positionId=\\d+$",
+   "item_sig": "ul.ant-list-items>li.ant-list-item.ant-list-item-no-flex",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "card",
+   "pager": null
+  },
+  "nav_tokens": 123532,
+  "extract_tokens": 12733,
+  "seconds": 200.3,
+  "listed": 0,
+  "list_pages": 0,
+  "stated_total": null,
+  "pager": "",
+  "valid_count": 5
+ },
+ {
+  "seed": "https://jobs.mihoyo.com/#/campus",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "From https://jobs.mihoyo.com/#/campus, clicked 岗位投递 to reach the campus position list (#/campus/position, 211 postings). Cards have no hrefs but clicking the title opens a detail page of the form https://jobs.mihoyo.com/#/campus/position/{id}. collect_jobs on the first 5 cards (click_on=title) yielded 5 internship/full-time campus postings; inspect_job confirmed #/campus/position/9698 is a single posting (AI产品·体验设计实习生, 上海, intern) with requirements.",
+  "found": [
+   "https://jobs.mihoyo.com/#/campus/position/9698",
+   "https://jobs.mihoyo.com/#/campus/position/9696",
+   "https://jobs.mihoyo.com/#/campus/position/9216",
+   "https://jobs.mihoyo.com/#/campus/position/9215",
+   "https://jobs.mihoyo.com/#/campus/position/9201"
+  ],
+  "postings": [
+   {
+    "url": "https://jobs.mihoyo.com/#/campus/position/9698",
+    "ok": true,
+    "extraction": {
+     "company": "米哈游",
+     "title": "AI产品·体验设计实习生",
+     "job_type": "intern",
+     "cities": [
+      "上海"
+     ],
+     "degree": null,
+     "grad_years": [
+      2028,
+      2029
+     ],
+     "deadline": null,
+     "description": "1. 负责业务线垂直AI办公产品的体验设计，涉及Coding工具、个人助手、自动化工作流等场景；\n2. 根据实际业务场景，打磨AI产品的使用体验，提升产品的专业性。",
+     "requirements": [
+      "2028/2029毕业生，设计相关专业。有知名互联网产品实习经历优先；",
+      "每周到岗 4 天及以上，稳定实习 3 个月及以上，可长期实习者优先；",
+      "具备优良的审美和扎实的美术功底，能够独立完成高保真的方案交付；",
+      "具备一定的技术理解力，对LLM/Agent/VibeCoding等有实战经验；",
+      "有完整的个人作品集，热爱游戏，米哈游深度玩家优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "AI产品·体验设计实习生",
+    "error": null,
+    "tokens": 1721,
+    "text_hash": "df6a4998b84bdacbc750833fce3b94c5566c40a91455ad806435dd5240a4f7b7",
+    "unchanged": false
+   },
+   {
+    "url": "https://jobs.mihoyo.com/#/campus/position/9696",
+    "ok": true,
+    "extraction": {
+     "company": "米哈游",
+     "title": "全球社区·体验设计实习生",
+     "job_type": "intern",
+     "cities": [
+      "上海"
+     ],
+     "degree": null,
+     "grad_years": [
+      2028,
+      2029
+     ],
+     "deadline": null,
+     "description": "1. 负责「米哈游」全球社区产品（米游社、HoYoLAB）的产品体验设计，涉及社区平台、AI产品、游戏工具、充值平台等设计工作；\n2. 洞察玩家需求，打磨产品细节；追求极致的用户体验，建设米家社区特色心智。",
+     "requirements": [
+      "2028/2029毕业生，设计相关专业。有知名互联网产品实习经历优先；",
+      "每周到岗 4 天及以上，稳定实习 3 个月及以上，可长期实习者优先；",
+      "具备优良的审美和扎实的美术功底，能够独立完成高保真的方案交付；",
+      "具备一定的技术理解力，对LLM/Agent/VibeCoding等有实战经验；",
+      "有完整的个人作品集，热爱游戏，米哈游深度玩家优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "全球社区·体验设计实习生",
+    "error": null,
+    "tokens": 1759,
+    "text_hash": "9f340cca04fdfff160bfb5af153410afa54fcae6021c5ce1646063bf8e495b19",
+    "unchanged": false
+   },
+   {
+    "url": "https://jobs.mihoyo.com/#/campus/position/9216",
+    "ok": true,
+    "extraction": {
+     "company": "米哈游",
+     "title": "UI蓝图实习生",
+     "job_type": "intern",
+     "cities": [
+      "上海"
+     ],
+     "degree": null,
+     "grad_years": [
+      2028,
+      2028
+     ],
+     "deadline": null,
+     "description": "1.与UI视觉设计师、客户端程序对接，将界面设计及功能落地成资源，配合开发上线； 2.跟进设计效果最终在用户端的表现，保证设计品质与落地品质一致； 3.打磨交互体验和操作手感，关注各平台以及多语言的适配效果； 4.维护、提升团队开发效率，配合工具开发提供工具支持。",
+     "requirements": [
+      "熟练使用Unity/UE引擎，了解UGUI组件和市面常用UI插件的各种特性；",
+      "掌握UI Layout系统的布局规则，能灵活运用组件完成界面元素的自适应布局；",
+      "能独立完成一整套界面资源的搭建，有控件化意识，合理安排复用资源，供客户端程序开发使用；",
+      "了解Sprite资源格式，规范管理与使用资源；",
+      "有一定代码阅读或开发能力，了解Unity/UE性能开销分布，能配合开发人员对界面进行性能优化方面的提升；",
+      "具备AI工具使用经验或学习意愿，了解AI在UI生成、布局优化、自动化测试等方面的应用潜力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "UI蓝图实习生",
+    "error": null,
+    "tokens": 2049,
+    "text_hash": "2c5745365f495a4fecfed87b5fa0be83322f6957e37ee156430ccf85cf772514",
+    "unchanged": false
+   },
+   {
+    "url": "https://jobs.mihoyo.com/#/campus/position/9215",
+    "ok": true,
+    "extraction": {
+     "company": "米哈游",
+     "title": "游戏UI实习生",
+     "job_type": "intern",
+     "cities": [
+      "上海"
+     ],
+     "degree": null,
+     "grad_years": [
+      2028,
+      2028
+     ],
+     "deadline": null,
+     "description": "1.负责游戏内UI相关的视觉设计，在理解功能的设计目的后，设计符合项目风格的完整视觉方案；\n2.负责游戏内的icon绘制与设计；\n3.具备较强的沟通能力，与策划、程序、美术配合完成各种UI视觉效果。",
+     "requirements": [
+      "能熟练使用主流UI制作软件；",
+      "对目前主流游戏的UI风格熟悉，具备较强的学习能力；",
+      "具备良好的平面设计能力；",
+      "具有扎实的美术功底，良好的色彩搭配感及设计造型的能力；",
+      "乐于沟通，善于合作，深入游戏研发过程，与上下游形成良好的协作；",
+      "丰富的创造力和积极的创作热情，并能将想法在游戏中实现；",
+      "热爱游戏，希望投身游戏行业，对游戏美术有执着的追求。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "游戏UI实习生",
+    "error": null,
+    "tokens": 1946,
+    "text_hash": "753935f865074b05a28c674338a20bf4f9e74d80d0e41676c0850344e4039c92",
+    "unchanged": false
+   },
+   {
+    "url": "https://jobs.mihoyo.com/#/campus/position/9201",
+    "ok": true,
+    "extraction": {
+     "company": "米哈游",
+     "title": "游戏UI设计师",
+     "job_type": "fulltime",
+     "cities": [
+      "上海"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.负责游戏内UI相关的视觉设计，在理解功能的设计目的后，设计符合项目风格的完整视觉方案；\n2.负责游戏内的icon绘制与设计；\n3.具备较强的沟通能力，与策划、程序、美术配合完成各种UI视觉效果。",
+     "requirements": [
+      "能熟练使用主流UI制作软件",
+      "对目前主流游戏的UI风格熟悉，具备较强的学习能力",
+      "具备良好的平面设计能力",
+      "具有扎实的美术功底，良好的色彩搭配感及设计造型的能力",
+      "乐于沟通，善于合作，深入游戏研发过程，与上下游形成良好的协作",
+      "丰富的创造力和积极的创作热情，并能将想法在游戏中实现",
+      "热爱游戏，希望投身游戏行业，对游戏美术有执着的追求",
+      "具备手绘功底者优先",
+      "游戏爱好者，有比较丰富的主机/手机游戏经验",
+      "了解市面上成熟的游戏商业引擎（Unreal、Unity等）",
+      "具备AIGC工具进行视觉探索或辅助创作的实际经验"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "游戏UI设计师",
+    "error": null,
+    "tokens": 2048,
+    "text_hash": "796632a0e9bdeeb64fcafadc57554b920a5d9b61b510db731f035b3d7d16a387",
+    "unchanged": false
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 1
+     },
+     "thought": "This is the campus recruiting landing page. The \"岗位投递\" nav item should lead to the job list. Expect a list of positions.",
+     "result": "RESULT: navigated\n\nURL: https://jobs.mihoyo.com/#/campus/position\nTITLE: 校招职位 - miHoYo招聘官网\n\nVISIBLE TEXT (579 chars, first 2500):\nPrevious\nNext 1\n2\n搜 索\n筛选 清除\n招聘项目\n实习生专项 招聘范围\n2027届秋招 招聘范围\n职能类型\n程序&技术类\n美术&表现类\n产品策划类\n质量管理类\n运营类\n市场&商务类\n综合类\n国际化类\n工作地点\n中国\n职位列表(211)\nAI产品·体验设计实习生 实习\n上海 美术&表现类 2028届及之后毕业的在校生\n全球社区·体验设计实习生 实习\n上海 美术&表现类 2028届及之后毕业的在校生\nUI蓝图实习生 实习\n上海 美术&表现类 2028届及之后毕业的在校生\n游戏UI实习生 实习\n上海 美术&表现类 2028届及之后毕业的在校生\n游戏UI设计师 全职\n上海 美术&表现类 2027届（2026.9-2027.8之间毕业）\nUI蓝图工程师 全职\n上海 美术&表现类 2027届（2026.9-2027.8之间毕业）\n绑定师（Maya/Max） 全职\n上海 美术&表现类 2027届（2026.9-2027.8之间毕业）\n场景原画师 全职\n上海 美术&表现类 2027届（2026.9-2027.8之间毕业）\n场景",
+     "tokens": 2575,
+     "seconds": 11.1
+    },
+    {
+     "n": 2,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "click_on": "title"
+     },
+     "thought": "Job cards have no hrefs; clicking them likely opens a detail page. Try collecting the first 5 items by clicking their titles.",
+     "result": "Collected so far: 5 (target 5).\n- 'AI产品·体验设计实习生 | 实习 | 上海 | 美术&表现类 | 2028届及之后毕业的在校生' -> https://jobs.mihoyo.com/#/campus/position/9698\n- '全球社区·体验设计实习生 | 实习 | 上海 | 美术&表现类 | 2028届及之后毕业的在校生' -> https://jobs.mihoyo.com/#/campus/position/9696\n- 'UI蓝图实习生 | 实习 | 上海 | 美术&表现类 | 2028届及之后毕业的在校生' -> https://jobs.mihoyo.com/#/campus/position/9216\n- '游戏UI实习生 | 实习 | 上海 | 美术&表现类 | 2028届及之后毕业的在校生' -> https://jobs.mihoyo.com/#/campus/position/9215\n- '游戏UI设计师 | 全职 | 上海 | 美术&表现类 | 2027届（2026.9-2027.8之间' -> https://jobs.mihoyo.com/#/campus/position/9201\nYou are back on the list page; element indexes may have chang",
+     "tokens": 3591,
+     "seconds": 13.9
+    },
+    {
+     "n": 3,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://jobs.mihoyo.com/#/campus/position/9698"
+     },
+     "thought": "Verify the first collected URL opens a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='米哈游' title='AI产品·体验设计实习生' type=intern cities=['上海'] deadline=None confidence=0.9\nrequirements: 5 items; page text 753 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 1) -> RESULT: navigated\n- collect_jobs(\"elements\": [25, 26, 27, 28, 29], \"click_on\": \"title\") -> Collected so far: 5 (target 5).\n- inspect_job(\"url\": \"https://jobs.mihoyo.com/#/campus/position/9698\") -> LOOKS LIKE ONE JOB POSTING",
+     "tokens": 4040,
+     "seconds": 20.0
+    },
+    {
+     "n": 4,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "From https://jobs.mihoyo.com/#/campus, clicked 岗位投递 to reach the campus position list (#/campus/position, 211 postings). Cards have no hrefs but clicking the title opens a detail page of the form https://jobs.mihoyo.com/#/campus/position/{id}. collect_jobs on the first 5 cards (click_on=title) yielded 5 internship/full-time campus postings; inspect_job confirmed #/campus/position/9698 is a single posting (AI产品·体验设计实习生, 上海, intern) with requirements."
+     },
+     "thought": "Collected 5 campus/internship postings from miHoYo's campus job list; verified one detail page is a single posting.",
+     "result": "Finished.",
+     "tokens": 4445,
+     "seconds": 1.3
+    }
+   ],
+   "tokens": 14651,
+   "llm_calls": 4,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://jobs.mihoyo.com/#/campus",
+   "list_url": "https://jobs.mihoyo.com/#/campus/position",
+   "detail_pattern": "^https://jobs\\.mihoyo\\.com/\\#/campus/position/\\d+$",
+   "item_sig": "div.jobList>div.jobItem___B0Ggv",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title",
+   "pager": null
+  },
+  "nav_tokens": 14651,
+  "extract_tokens": 9523,
+  "seconds": 81.8,
+  "listed": 0,
+  "list_pages": 0,
+  "stated_total": null,
+  "pager": "",
+  "valid_count": 5
+ }
+]

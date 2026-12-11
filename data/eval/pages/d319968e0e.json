@@ -1,0 +1,11 @@
+{
+ "id": "d319968e0e",
+ "source": "hr.xiaomi.com",
+ "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7676005513680030006/detail",
+ "final_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7676005513680030006/detail",
+ "rendered": true,
+ "fetched_at": "2026-12-10T21:39:57+00:00",
+ "title": "大模型网关服务端开发工程师 - 小米校园招聘",
+ "text_hash": "1ecb7445c5c8c9a6da6c5e241fcebcff4244206ca9a05b3575fef9bcb947eaca",
+ "text": "职位 小米招聘 投递须知\n登录\n大模型网关服务端开发工程师\n北京\n校招\n正式\n软件研发类\n2027届校园招聘计划\n职位描述\n1. 负责大模型网关的架构设计与核心代码编写，支撑高并发、低延迟的AI请求调度。\n2. 对接国内外主流大模型，实现多模型协议转换、动态权重路由及故障自动熔断降级。\n3. 负责新模型接入与效果验证，支撑算法研究员团队高效选型与使用。\n4. 负责网关可观测性与质量体系建设，量化成功率、延迟、流式完整性等核心指标，保障服务稳定性。\n职位要求\n1.有服务端研发相关经验\n2. 精通OpenAI/Anthropic接口细节，有协议转换经验\n3. 具备扎实的计算机基础(数据结构、计算机网络、操作系统)\n4. 熟悉MySQL数据库，深入理解 Redis缓存设计\n5. 有自驱力，能钻研\n投递"
+}

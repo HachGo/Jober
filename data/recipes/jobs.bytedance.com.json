@@ -1,0 +1,16 @@
+{
+ "seed": "https://jobs.bytedance.com/campus",
+ "list_url": "https://jobs.bytedance.com/campus/position",
+ "detail_pattern": "^https://jobs\\.bytedance\\.com/campus/position/\\d+/detail$",
+ "item_sig": "div.listItems__1q9i5>a",
+ "item_kind": "link",
+ "learned_from": 5,
+ "click_on": "card",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.atsx-pagination>li.atsx-pagination-next",
+  "total": null
+ },
+ "template": null
+}

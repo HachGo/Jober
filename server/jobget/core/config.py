@@ -1,6 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 SERVER_DIR = Path(__file__).resolve().parents[2]
@@ -23,6 +24,20 @@ class Settings(BaseSettings):
     sms_max_verify_attempts: int = 5
     # "console" prints codes to the log (dev only). A real provider is added before launch.
     sms_provider: str = "console"
+
+    # LLM (develop.md §2): a CAC-filed model behind the LLMClient interface.
+    llm_provider: str = "qwen"  # qwen | deepseek
+    llm_model: str | None = None  # None = provider default
+    dashscope_api_key: str | None = Field(
+        default=None, validation_alias=AliasChoices("JOBGET_DASHSCOPE_API_KEY", "DASHSCOPE_API_KEY")
+    )
+    deepseek_api_key: str | None = Field(
+        default=None, validation_alias=AliasChoices("JOBGET_DEEPSEEK_API_KEY", "DEEPSEEK_API_KEY")
+    )
+
+    # Crawler (develop.md §6)
+    browser_path: str | None = None  # a system Chrome; None = Playwright's bundled Chromium
+    crawl_cap: int = 300  # most job pages read per source per crawl
 
     limits_file: Path = SERVER_DIR / "limits.yaml"
     terms_version: str = "2026-12-10"

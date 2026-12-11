@@ -1,0 +1,16 @@
+{
+ "seed": "https://campus.didiglobal.com/",
+ "list_url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs",
+ "detail_pattern": null,
+ "item_sig": "div.container-aOp138AX_X>a.link-txmgVOCVz9",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "none",
+  "text": null,
+  "sig": null,
+  "total": null
+ },
+ "template": null
+}

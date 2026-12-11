@@ -1,0 +1,203 @@
+[
+ {
+  "seed": "https://campus.163.com/",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://campus.163.com/app/detail/index?id=4920&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4921&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4858&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4857&projectId=103",
+   "https://campus.163.com/app/detail/index?id=4856&projectId=103"
+  ],
+  "postings": [
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4920&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "服务端开发工程师（统招统分）",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1. 负责网易云音乐平台/社区/会员/曲库/长音频/广告/风控/社交创新等核心业务的后端研发，或参与 DevOps/微服务/可观测性/Agent工具等中间件平台的技术建设（统招统分）；\n2. 针对高并发场景进行系统调优，包括 JVM 调优、数据库索引优化、缓存设计、接口限流降级策略设计等；\n3. 参与服务稳定性与可观测体系建设，实现服务状态实时监控、故障预警与快速定位；\n4. 关注前沿技术发展，探索 AI 研发方式在开发提效、 业务创新等场景的落地实践，推动团队技术研究和演进。",
+     "requirements": [
+      "本科及以上学历，计算机相关专业，具备扎实的 Java 编程基础，熟练使用 Spring 等常用开发框架，熟悉常用设计模式，有高质量代码追求，具备良好的编程习惯；",
+      "有强烈的技术好奇心与自主学习能力，能快速掌握新技术栈，及时关注和学习业界最新技术；",
+      "良好的沟通能力与团队协作意识，适应敏捷开发模式，能高效完成开发任务；",
+      "熟练使用 AI Coding 工具，具备AI工程意识，理解并熟练掌握SDD（规约驱动开发）研发范式优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1826
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4921&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易",
+     "title": "iOS开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、参与网易云音乐主App iOS开发工作，包含底层架构、平台基础/社区/商业化等业务； 2、负责域内技术事项落地，与业务深度结合，促进业务增长和技术能力沉淀； 3、联动各端完成技术方案设计、功能开发，并持续提升业务场景用户体验； 4、关注大前端领域前沿技术，并进行预研和业务侧应用。",
+     "requirements": [
+      "本科及以上学历，熟悉iOS相关技术，熟悉客户端研发流程；",
+      "能够进行高质量AI Coding，有Harness/Loop Engineering/SDD 等AI实践案例优先；",
+      "具备良好的团队精神和沟通意识，有严谨的工作作风、良好的抗压能力、较强分析和解决问题的能力；",
+      "关注体验，具备性能分析与调优经验，致力于提供给用户最舒适丝滑的体验，乐于创新，对业务和新技术保持热情；",
+      "有强烈的责任心，具备良好的沟通能力和优秀的团队协作能力，具备攻坚克难的钻研精神。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1677
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4858&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "AI Agent 应用开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责 Agent 产品的大前端交互与应用开发，参与产品从方案设计到开发上线的完整流程。 2、在团队支持下学习并应用任务编排、工具调用、RAG/知识库等 Agent 技术，推动现有业务场景 Agent 化，并持续优化产品效果与体验。",
+     "requirements": [
+      "本科及以上学历，计算机、软件工程等相关专业优先。",
+      "编程和软件工程基础扎实，至少熟悉一门主流语言，如 Java、Python、JavaScript/TypeScript、Swift、Kotlin 等。",
+      "熟悉 Web、iOS、Android、Windows/macOS 中至少一种技术栈及其运行原理，有完整应用开发或从 0 到 1 的项目实践。",
+      "对 LLM 和 Agent 产品开发有兴趣，了解 Prompt、RAG、Tool/Function Calling 等基本概念。",
+      "具有好奇心、自驱力，以及良好的学习、沟通和问题解决能力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1797
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4857&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "AI infra工程师（C++）",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州",
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、结合HPC和AI前沿技术，设计和优化大模型训练和推理框架，负责模型优化、算子优化、图优化、分布式优化等，提升计算效率；\n2、负责云侧或端侧大模型和小模型推理服务开发、性能优化、上线等工作。",
+     "requirements": [
+      "本科及以上学历，计算机及相关专业优先；",
+      "精通C/C++、python编程，熟悉常用数据结构；",
+      "了解transformer的结构，了解模型训练、微调和推理的过程和原理；",
+      "熟练使用AI Coding工具辅助开发，并能验证生成代码的正确性、性能和安全性；",
+      "热爱技术，可以快速学习新技术，快速掌握HPC和AI前沿技术；",
+      "有以下一项或多项技术能力者优先：（1）有GPU、NPU、ARM、或其他AI芯片等平台上AI落地实践经验；（2）熟悉并行计算和分布式计算技术，有 MPI、OpenMP、CUDA 等编程经验，或有PTX、汇编优化方法；（3）熟悉模型训练框架如Deepspeed、Megatron，pytorch等；（4）熟悉TensorRT-LLM、vLLM、sglang等任一推理框架，有实际操作经验；（5）熟悉多层次的软件优化经验，如模型剪枝/量化/压缩、分布式优化（PD分离）、存储优化、kv-cache优化、动态Batching、IO优化、算子/指令集优化等。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1893
+   },
+   {
+    "url": "https://campus.163.com/app/detail/index?id=4856&projectId=103",
+    "ok": true,
+    "extraction": {
+     "company": "网易有道",
+     "title": "大模型算法工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "杭州",
+      "北京"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责公司大语言模型的研发与优化，提高算法准确率和效率；\n2、深入研究大模型预训练，后训练等相关技术，推动公司在人工智能领域的创新发展；\n3、分析业务需求，设计并实现适用于不同场景的算法解决方案；\n4、探索大模型在AI Agent场景中的应用。",
+     "requirements": [
+      "计算机相关专业，硕士及以上学历；",
+      "熟悉深度学习、自然语言处理等领域的基本原理和常用算法；",
+      "善于使用AI coding工具，有好奇心，喜欢尝试AI相关产品；",
+      "掌握Python、C++等编程语言，熟悉模型训练推理框架；",
+      "有较强的学习能力、沟通能力和团队协作精神，能承受工作压力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "网易校园招聘",
+    "error": null,
+    "tokens": 1573
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://campus.163.com/",
+   "list_url": "https://campus.163.com/app/job/position?id=103",
+   "detail_pattern": "^https://campus\\.\\d+\\.com/app/detail/index\\?id=\\d+\\&projectId=\\d+$",
+   "item_sig": "div.p-name>a.f-cp",
+   "item_kind": "click",
+   "learned_from": 4,
+   "click_on": "title",
+   "pager": {
+    "kind": "click",
+    "text": "下一页",
+    "sig": "ul.ant-pagination>li.ant-pagination-next",
+    "total": null
+   }
+  },
+  "nav_tokens": 1202,
+  "extract_tokens": 8766,
+  "seconds": 144.0,
+  "listed": 10,
+  "list_pages": 1,
+  "stated_total": null,
+  "pager": "click",
+  "valid_count": 5
+ }
+]

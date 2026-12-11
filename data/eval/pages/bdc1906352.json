@@ -1,0 +1,11 @@
+{
+ "id": "bdc1906352",
+ "source": "hr.xiaomi.com",
+ "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7680536313443600659/detail",
+ "final_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7680536313443600659/detail",
+ "rendered": true,
+ "fetched_at": "2026-12-10T21:39:57+00:00",
+ "title": "AI软件工程师 - 小米校园招聘",
+ "text_hash": "7ba28474f2d8c7412a95004de45d45c051497bbb5df38f80d3e23e8e36c908c5",
+ "text": "职位 小米招聘 投递须知\n登录\nAI软件工程师\n成都\n校招\n正式\n软件研发类\n2027届校园招聘计划\n职位描述\n完成端到端AI解决方案的开发和交付，包括AI框架，底层驱动，高性能算子，图编译器等方向：\n1、参与芯片底层驱动的开发，方案设计和交付，完成AI多任务调度，Firmware开发，kernel驱动等；\n2、参与高性能算子的开发，基于自定义指令集开发高性能算子；\n3、参与AI推理框架的开发，方案设计，完成量化，图转换等工具链的开发以及图优化；\n4、参与AI 图编译器的开发，方案设计，基于自定义指令集完成图编译器的开发和交付，完成opfusion，图融合，片上内存分配，指令调度等；\n5、参与AI模型的性能优化，功耗优化；\n6、参与自研芯片的FPGA、EMU验证。\n职位要求\n1、图像处理，模式识别，机器学习等相关专业硕士及以上学历；\n2、精通C&C++/Python软件编程语言，具有扎实的代码功底和交付能力；\n3、熟悉Android NN/TensorFlow/Pytorch中的一种神经网络框架；\n4、熟悉Android/Linux框架，具备Linux/RTOS等平台开发经验；\n5、良好的团队沟通能力，技术攻关能力。\n投递"
+}

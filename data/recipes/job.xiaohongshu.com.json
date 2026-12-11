@@ -1,0 +1,16 @@
+{
+ "seed": "https://job.xiaohongshu.com/campus",
+ "list_url": "https://job.xiaohongshu.com/campus/position",
+ "detail_pattern": "^https://job\\.xiaohongshu\\.com/campus/position/\\d+$",
+ "item_sig": "div>a.block.p-3",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.ant-pagination>li.ant-pagination-next",
+  "total": null
+ },
+ "template": null
+}

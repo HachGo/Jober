@@ -1,0 +1,215 @@
+[
+ {
+  "seed": "https://join.qq.com/",
+  "mode": "agent",
+  "status": "failed",
+  "summary": "Tencent campus site (join.qq.com). Reached the job list at /post.html (987 postings, 10 per page, campus/new-grad). Postings are rendered as click-only cards with no hrefs; clicking card or title produced no navigation. The list is loaded from a POST API /api/v1/position/searchPosition whose items include `id` and `postId`. The detail page shape is /post_detail.html?postid=<value>, but using the `id` value (e.g. 22444) returns a \"岗位已下架\" (delisted) page, and the detail page is JS-rendered so inspect_job only sees 169 chars and cannot confirm a posting. The correct `postid` is the `postId` field, whose full values were truncated in the network_data summary and could not be retrieved (API is POST-only). Result: no verified individual posting URLs collected.",
+  "found": [],
+  "postings": [],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 3
+     },
+     "thought": "This is the Tencent campus recruiting homepage. The \"岗位投递\" nav item should lead to the job list page where individual postings are listed. I expect a list of jobs with links or clickable cards.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 2929,
+     "seconds": 5.5
+    },
+    {
+     "n": 2,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36
+      ],
+      "click_on": "title"
+     },
+     "thought": "These 10 cards are job items without hrefs; clicking the title likely opens a detail page. I'll collect them.",
+     "result": "Collected so far: 0 (target 5).\n- 'AI全栈工程师 | 技术 ｜ 应届毕业生 ｜CDG CSIG IEG PCG TEG WXG | 工': no URL (nothing visible changed)\n- 'Agent开发工程师 | 技术 ｜ 应届毕业生 ｜CDG CSIG IEG PCG TEG WXG ': no URL (nothing visible changed)\n- 'AI应用工程师 | 技术 ｜ 应届毕业生 ｜CSIG IEG PCG TEG WXG | 工作地点：': no URL (nothing visible changed)\n- 'AI算法工程 | 技术 ｜ 应届毕业生 ｜CSIG IEG PCG TEG WXG | 工作地点： ': no URL (nothing visible changed)\n- '技术研究-高性能计算方向 | 技术 ｜ 应届毕业生 ｜CDG CSIG PCG TEG WXG | ': no URL (nothing visible changed)\n- '技术研究-基础架构方向 | 技术 ｜ 应届毕业生 ｜CDG CSIG TEG WXG | 工作地点：': no URL (nothing visible changed)\n- 'AI产品经理 | 产品 ｜ 应届毕业生 ｜CDG CSIG I",
+     "tokens": 4038,
+     "seconds": 56.2
+    },
+    {
+     "n": 3,
+     "tool": "network_data",
+     "args": {},
+     "thought": "The cards open in a panel or navigate without URL change. The job list likely comes from a JSON API containing post IDs, which I can combine with a detail URL shape. Let me inspect the background data.",
+     "result": "BACKGROUND JSON (newest first):\nhttps://join.qq.com/api/v1/position/searchPosition?timestamp=1796912798003\n  list at $.data.positionList: 10 items; fields: id, position, positionTitle, positionFamily, projectId, bgs, workCities, positionUrl, positionSource, projectName, recruitLabelName, groupTag, postId\n  item[0]: {\"id\": 22444, \"position\": 783, \"positionTitle\": \"AI全栈工程师\", \"positionFamily\": 2, \"projectId\": 1, \"bgs\": \"CDG CSIG IEG PCG TEG WXG \", \"workCities\": \"深圳总部 北京 上海 广州 成都 杭州 \", \"positionUrl\": null, \"positionSource\": \"oa\", \"projectName\": \"应届毕业生\", \"recruitLabelName\": \"应届毕业生\", \"groupTag\": nul",
+     "tokens": 4632,
+     "seconds": 1.3
+    },
+    {
+     "n": 4,
+     "tool": "network_data",
+     "args": {
+      "keyword": "searchPosition"
+     },
+     "thought": "I need the postId values to build detail URLs. The summary truncated item fields; let me filter on the searchPosition API to see more detail.",
+     "result": "BACKGROUND JSON (newest first):\nhttps://join.qq.com/api/v1/position/searchPosition?timestamp=1796912798003\n  list at $.data.positionList: 10 items; fields: id, position, positionTitle, positionFamily, projectId, bgs, workCities, positionUrl, positionSource, projectName, recruitLabelName, groupTag, postId\n  item[0]: {\"id\": 22444, \"position\": 783, \"positionTitle\": \"AI全栈工程师\", \"positionFamily\": 2, \"projectId\": 1, \"bgs\": \"CDG CSIG IEG PCG TEG WXG \", \"workCities\": \"深圳总部 北京 上海 广州 成都 杭州 \", \"positionUrl\": null, \"positionSource\": \"oa\", \"projectName\": \"应届毕业生\", \"recruitLabelName\": \"应届毕业生\", \"groupTag\": nul",
+     "tokens": 5735,
+     "seconds": 0.9
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://join.qq.com/post_detail.html?postid=22444"
+     },
+     "thought": "Testing the guessed detail URL shape post_detail.html?postid=22444 for the AI全栈工程师 posting. If it shows a single job with duties/requirements, the pattern is right.",
+     "result": "DOES NOT LOOK LIKE ONE JOB POSTING\ncompany=None title=None type=None cities=[] deadline=None confidence=0.0\nrequirements: 0 items; page text 169 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 3) -> RESULT: navigated\n- collect_jobs(\"elements\": [27, 28, 29, 30, 31, 32, 33, 34, 35, 36], \"click_on\": \"title\") -> Collected so far: 0 (target 5).\n- network_data() -> BACKGROUND JSON (newest first):\n- network_data(\"keyword\": \"searchPosition\") -> BACKGROUND JSON (newest first):\n- inspect_job(\"url\": \"https://join.qq.com/post_detail.html?postid=22444\") -> DOES NOT LOOK LIKE ONE JOB POSTING",
+     "tokens": 6317,
+     "seconds": 9.9
+    },
+    {
+     "n": 6,
+     "tool": "click",
+     "args": {
+      "element": 27
+     },
+     "thought": "Clicking the whole card (not just title) to observe the actual navigation URL for a posting. This reveals the real detail URL shape.",
+     "result": "RESULT: no_effect (nothing visible changed)\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹",
+     "tokens": 6612,
+     "seconds": 6.0
+    },
+    {
+     "n": 7,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://join.qq.com/post_detail.html?postid=783"
+     },
+     "thought": "Maybe the detail page uses the `position` field (783) rather than `id` (22444). Testing post_detail.html?postid=783.",
+     "result": "DOES NOT LOOK LIKE ONE JOB POSTING\ncompany=None title=None type=None cities=[] deadline=None confidence=0.0\nrequirements: 0 items; page text 169 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 3) -> RESULT: navigated\n- collect_jobs(\"elements\": [27, 28, 29, 30, 31, 32, 33, 34, 35, 36], \"click_on\": \"title\") -> Collected so far: 0 (target 5).\n- network_data() -> BACKGROUND JSON (newest first):\n- network_data(\"keyword\": \"searchPosition\") -> BACKGROUND JSON (newest first):\n- inspect_job(\"url\": \"https://join.qq.com/post_detail.html?postid=22444\") -> DOES NOT LOOK LIKE ONE JOB POSTING\n-",
+     "tokens": 6958,
+     "seconds": 7.5
+    },
+    {
+     "n": 8,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/post_detail.html?postid=22444"
+     },
+     "thought": "Opening the detail URL in the live browser to see whether it renders a job posting (JS-rendered) and what the correct parameter is.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post_detail.html?postid=22444\nTITLE: 岗位详情 | 腾讯校招\n\nVISIBLE TEXT (169 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n岗位已下架\n关注腾讯招聘\n公司\n关于腾讯 腾讯公益 客服中心\n法律信息\n服务协议 隐私政策 知识产权\nCopyright © 1998 - 2026 Tencent. All Rights Reserved.\n提示\n岗位已下架\n确定\nx\n\nELEMENTS (16 total, showing 16; use find_elements to search the rest):\n[0] click | 腾讯校园招聘\n[1] click | 首页\n[2] click | 青云计划\n[3] click | 岗位投递\n[4] click | 招聘动态\n[5] click | 了解腾讯\n[6] click | 求职攻略\n[7] click | 登录\n[8] link | 关于腾讯 | https://www.tencent.com/zh-cn/index.html\n[9] link | 腾讯公益 | https://gongyi.",
+     "tokens": 7342,
+     "seconds": 3.7
+    },
+    {
+     "n": 9,
+     "tool": "go_back",
+     "args": {},
+     "thought": "Return to the job list to click a card and observe the real detail URL (with correct postid value).",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 6169,
+     "seconds": 4.7
+    },
+    {
+     "n": 10,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/position/searchPosition?timestamp=1796912798003"
+     },
+     "thought": "Fetching the searchPosition API directly to read full JSON including postId values, which I need to build correct detail URLs.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/position/searchPosition?timestamp=1796912798003\nTITLE: \n\nVISIBLE TEXT (48 chars, first 2500):\n{\"message\":\"Method不支持\",\"status\":405,\"data\":null}\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\nYOUR RECENT ACTIONS (oldest first):\n- network_data() -> BACKGROUND JSON (newest first):\n- network_data(\"keyword\": \"searchPosition\") -> BACKGROUND JSON (newest first):\n- inspect_job(\"url\": \"https://join.qq.com/post_detail.html?postid=22444\") -> DOES NOT LOOK LIKE ONE JOB POSTING\n- click(\"element\": 27) -> RESULT: no_effect (nothing vis",
+     "tokens": 7788,
+     "seconds": 2.8
+    },
+    {
+     "n": 11,
+     "tool": "go_back",
+     "args": {},
+     "thought": "Return to the job list page.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 6173,
+     "seconds": 5.0
+    },
+    {
+     "n": 12,
+     "tool": "click",
+     "args": {
+      "element": 27,
+      "text": "AI全栈工程师"
+     },
+     "thought": "Clicking the title text specifically (not the card) to trigger the handler and capture the actual detail URL with the correct postid.",
+     "result": "RESULT: no_effect (nothing visible changed)\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹",
+     "tokens": 8069,
+     "seconds": 6.4
+    },
+    {
+     "n": 13,
+     "tool": "network_data",
+     "args": {
+      "keyword": "position"
+     },
+     "thought": "Looking for any position detail API call that reveals the postId-to-detail mapping, or the full postId values in the list response.",
+     "result": "BACKGROUND JSON (newest first):\nhttps://join.qq.com/api/v1/position/searchPosition?timestamp=1796912895906\n  list at $.data.positionList: 10 items; fields: id, position, positionTitle, positionFamily, projectId, bgs, workCities, positionUrl, positionSource, projectName, recruitLabelName, groupTag, postId\n  item[0]: {\"id\": 22444, \"position\": 783, \"positionTitle\": \"AI全栈工程师\", \"positionFamily\": 2, \"projectId\": 1, \"bgs\": \"CDG CSIG IEG PCG TEG WXG \", \"workCities\": \"深圳总部 北京 上海 广州 成都 杭州 \", \"positionUrl\": null, \"positionSource\": \"oa\", \"projectName\": \"应届毕业生\", \"recruitLabelName\": \"应届毕业生\", \"groupTag\": nul",
+     "tokens": 8273,
+     "seconds": 2.4
+    },
+    {
+     "n": 14,
+     "tool": "open_url",
+     "args": {
+      "url": "https://join.qq.com/api/v1/position/getPositionDetail?postId=22444"
+     },
+     "thought": "Trying the position detail API endpoint to see if it accepts a postId and returns job details — this would confirm the parameter name and value.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/api/v1/position/getPositionDetail?postId=22444\nTITLE: \n\nVISIBLE TEXT (222 chars, first 2500):\nWhitelabel Error Page\nThis application has no explicit mapping for /error, so you are seeing this as a fallback.\nThu Dec 10 22:28:27 CST 2026\nThere was an unexpected error (type=Not Found, status=404).\nNo message available\n\nELEMENTS (0 total, showing 0; use find_elements to search the rest):\n\nYOUR RECENT ACTIONS (oldest first):\n- inspect_job(\"url\": \"https://join.qq.com/post_detail.html?postid=783\") -> DOES NOT LOOK LIKE ONE JOB POSTING\n- open_url(\"url\": \"htt",
+     "tokens": 9515,
+     "seconds": 2.7
+    },
+    {
+     "n": 15,
+     "tool": "go_back",
+     "args": {},
+     "thought": "Return to the job list page to try interacting with a card again.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 7980,
+     "seconds": 4.9
+    },
+    {
+     "n": 16,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://join.qq.com/post_detail.html?postId=22444"
+     },
+     "thought": "Testing whether the detail page accepts postId (camelCase) as the parameter name with the id value 22444. If the page renders a job, this is the right shape.",
+     "result": "DOES NOT LOOK LIKE ONE JOB POSTING\ncompany=None title=None type=None cities=[] deadline=None confidence=0.0\nrequirements: 0 items; page text 169 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- go_back() -> RESULT: navigated\n- open_url(\"url\": \"https://join.qq.com/api/v1/position/searchPosition?timestamp=17969127980) -> RESULT: navigated\n- go_back() -> RESULT: navigated\n- click(\"element\": 27, \"text\": \"AI全栈工程师\") -> RESULT: no_effect (nothing visible changed)\n- network_data(\"keyword\": \"position\") -> BACKGROUND JSON (newest first):\n- open_url(\"url\": \"https://join.qq.com/api/v1/position/getPositionDeta",
+     "tokens": 9908,
+     "seconds": 15.1
+    },
+    {
+     "n": 17,
+     "tool": "finish",
+     "args": {
+      "outcome": "partial",
+      "summary": "Tencent campus site (join.qq.com). Reached the job list at /post.html (987 postings, 10 per page, campus/new-grad). Postings are rendered as click-only cards with no hrefs; clicking card or title produced no navigation. The list is loaded from a POST API /api/v1/position/searchPosition whose items include `id` and `postId`. The detail page shape is /post_detail.html?postid=<value>, but using the `id` value (e.g. 22444) returns a \"岗位已下架\" (delisted) page, and the detail page is JS-rendered so inspect_job only sees 169 chars and cannot confirm a posting. The correct `postid` is the `postId` field, whose full values were truncated in the network_data summary and could not be retrieved (API is POST-only). Result: no verified individual posting URLs collected."
+     },
+     "thought": "I could not obtain verifiable individual job posting URLs. The job list loads via a POST API (searchPosition) whose items carry `id` and `postId` fields, but the summary truncates postId. The detail page shape is post_detail.html?postid=..., but the `id` value (22444) returns a delisted page, and the page is JS-rendered so inspect_job cannot confirm content. Cards do not navigate on click. Without the full postId values I cannot build valid detail URLs.",
+     "result": "Finished.",
+     "tokens": 10615,
+     "seconds": 2.8
+    }
+   ],
+   "tokens": 119053,
+   "llm_calls": 17,
+   "stop_reason": "finished"
+  },
+  "recipe": null,
+  "nav_tokens": 119053,
+  "extract_tokens": 2282,
+  "seconds": 150.6,
+  "valid_count": 0
+ }
+]

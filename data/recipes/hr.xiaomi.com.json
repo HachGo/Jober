@@ -1,0 +1,38 @@
+{
+ "seed": "https://hr.xiaomi.com/campus",
+ "list_url": "https://hr.xiaomi.com/website/opportunities.html?project=%E6%A0%A1%E6%8B%9B",
+ "detail_pattern": "^https://xiaomi\\.jobs\\.f\\.mioffice\\.cn/campus/position/\\d+/detail$",
+ "item_sig": "div.job-title-row>a.job-title",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "div.jobs-pagination>button.jobs-page-btn",
+  "total": 1066
+ },
+ "template": {
+  "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/{}/detail",
+  "field": "jobPostId",
+  "keys": [
+   "cityZhNames",
+   "description",
+   "expectedJobLevel",
+   "id",
+   "jobId",
+   "jobLevelMax",
+   "jobLevelMin",
+   "jobLevelRange",
+   "jobPostId",
+   "larkJobCode",
+   "levelOneDeptName",
+   "publishTime",
+   "requirement",
+   "title",
+   "type",
+   "url"
+  ],
+  "params": {}
+ }
+}

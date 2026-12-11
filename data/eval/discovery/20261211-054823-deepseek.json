@@ -1,0 +1,1032 @@
+[
+ {
+  "seed": "https://talent.antgroup.com/campus",
+  "mode": "agent (recipe broken)",
+  "status": "ok",
+  "summary": "From https://talent.antgroup.com/campus/home I used the chatbot's \"去职位列表搜索\" link to reach the campus job list (campus-full-list), clicked 搜索 to load 416 postings, then collected 5 job cards by clicking their titles. Each card resolves to a detail page of the form https://talent.antgroup.com/campus-position?positionId=<id>&tid=<token>. inspect_job confirmed the first URL is a single posting (智能体与大模型应用工程, 蚂蚁集团, 5 cities, 13 requirement items). Collected postings include campus/new-grad (27届) and an internship (【蚂蚁星】具身智能算法工程师-灵波（实习）).",
+  "found": [
+   "https://talent.antgroup.com/campus-position?positionId=260721011006030",
+   "https://talent.antgroup.com/campus-position?positionId=260721010991745",
+   "https://talent.antgroup.com/campus-position?positionId=260813011403184",
+   "https://talent.antgroup.com/campus-position?positionId=260813011416487",
+   "https://talent.antgroup.com/campus-position?positionId=25062405364658",
+   "https://talent.antgroup.com/campus-position?positionId=260806011286814",
+   "https://talent.antgroup.com/campus-position?positionId=260903011881929",
+   "https://talent.antgroup.com/campus-position?positionId=260903011890140",
+   "https://talent.antgroup.com/campus-position?positionId=260903011892077",
+   "https://talent.antgroup.com/campus-position?positionId=260721011004510",
+   "https://talent.antgroup.com/campus-position?positionId=260721011018326",
+   "https://talent.antgroup.com/campus-position?positionId=261210013305555",
+   "https://talent.antgroup.com/campus-position?positionId=261204013205358",
+   "https://talent.antgroup.com/campus-position?positionId=261203013194777",
+   "https://talent.antgroup.com/campus-position?positionId=261203013179356",
+   "https://talent.antgroup.com/campus-position?positionId=261202013169489",
+   "https://talent.antgroup.com/campus-position?positionId=261202013152791",
+   "https://talent.antgroup.com/campus-position?positionId=260903011878124",
+   "https://talent.antgroup.com/campus-position?positionId=261201013139090",
+   "https://talent.antgroup.com/campus-position?positionId=260721011015452",
+   "https://talent.antgroup.com/campus-position?positionId=26051209970725",
+   "https://talent.antgroup.com/campus-position?positionId=261130013120587",
+   "https://talent.antgroup.com/campus-position?positionId=261130013114867",
+   "https://talent.antgroup.com/campus-position?positionId=261127013086977",
+   "https://talent.antgroup.com/campus-position?positionId=261126013069800",
+   "https://talent.antgroup.com/campus-position?positionId=261126013074749",
+   "https://talent.antgroup.com/campus-position?positionId=260721011015453",
+   "https://talent.antgroup.com/campus-position?positionId=261110012794244",
+   "https://talent.antgroup.com/campus-position?positionId=260910012015278",
+   "https://talent.antgroup.com/campus-position?positionId=261113012901459",
+   "https://talent.antgroup.com/campus-position?positionId=261113012880082",
+   "https://talent.antgroup.com/campus-position?positionId=261113012895337",
+   "https://talent.antgroup.com/campus-position?positionId=261113012903644",
+   "https://talent.antgroup.com/campus-position?positionId=261113012902512",
+   "https://talent.antgroup.com/campus-position?positionId=261113012880081",
+   "https://talent.antgroup.com/campus-position?positionId=261124013039632",
+   "https://talent.antgroup.com/campus-position?positionId=261124013041598",
+   "https://talent.antgroup.com/campus-position?positionId=261123013024522",
+   "https://talent.antgroup.com/campus-position?positionId=261123013020927",
+   "https://talent.antgroup.com/campus-position?positionId=261123013016949",
+   "https://talent.antgroup.com/campus-position?positionId=260824011652830",
+   "https://talent.antgroup.com/campus-position?positionId=260514010021153",
+   "https://talent.antgroup.com/campus-position?positionId=260828011751216",
+   "https://talent.antgroup.com/campus-position?positionId=260821011619629",
+   "https://talent.antgroup.com/campus-position?positionId=26042409758620",
+   "https://talent.antgroup.com/campus-position?positionId=261116012914082",
+   "https://talent.antgroup.com/campus-position?positionId=261113012898611",
+   "https://talent.antgroup.com/campus-position?positionId=261113012887852",
+   "https://talent.antgroup.com/campus-position?positionId=261020012478434",
+   "https://talent.antgroup.com/campus-position?positionId=261111012860014",
+   "https://talent.antgroup.com/campus-position?positionId=261111012856966",
+   "https://talent.antgroup.com/campus-position?positionId=261110012839589",
+   "https://talent.antgroup.com/campus-position?positionId=261110012807546",
+   "https://talent.antgroup.com/campus-position?positionId=26050709885951",
+   "https://talent.antgroup.com/campus-position?positionId=261110012809538",
+   "https://talent.antgroup.com/campus-position?positionId=261016012459690",
+   "https://talent.antgroup.com/campus-position?positionId=261105012757747",
+   "https://talent.antgroup.com/campus-position?positionId=261104012710187",
+   "https://talent.antgroup.com/campus-position?positionId=260827011735026",
+   "https://talent.antgroup.com/campus-position?positionId=261103012708302"
+  ],
+  "postings": [
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260721011006030&tid=218edba617969393351238726efd23",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "智能体与大模型应用工程",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州",
+      "深圳",
+      "成都"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "聚焦核心业务场景，利用Agent等前沿技术推动AI落地。你将参与从需求洞察到系统构建的全流程，通过研发智能应用与工具，提升业务效率与效果，实现技术驱动业务增长的完整闭环，推动智能规模化演进，实现技术价值转化。具体职责包括以下相关方向的一项或多项：1. 需求理解与归因。深入业务场景，利用数据挖掘与特征分析完成现象归因；精准识别高价值问题，将模糊的业务痛点转化为明确的 AI 解决目标。2. 架构设计。面向具体业务需求，设计 AI 原生系统架构；参与 Agent 系统核心模块的规划，包括记忆管理、推理策略与工具编排，兼顾架构的灵活性、可扩展性与工程可落地性。3. 知识与环境构建。搭建AI与现有业务系统的交互环境，涵盖 API 接入、RAG 知识库构建、记忆方案设计；持续优化召回质量与上下文注入策略，为模型提供准确、及时的执行环境与知识支撑。4. 核心能力实现。负责Agent关键模块的工程落地，实现意图识别、任务拆解与反思纠错闭环；封装标准化SDK/API服务，构建Agent观测体系，实现全链路追踪与多维归因分析。5. 系统迭代与演进。建立搭建自动化评测与回测机制，通过调优与Case分析不断收敛效果与性能提升的最优路径；沉淀方法论与可复用组件，推动 AI 能力从单点验证走向规模化落地。6. 性能优化。优化高并发场景下的系统性能，通过异步处理与降级策略保障稳定性，通过低侵入性观测手段保障系统的长期稳定运行。",
+     "requirements": [
+      "计算机、软件工程、人工智能等相关专业优先。",
+      "AI编程工具重度玩家：Codex、Claude code等AI编程工具重度或顶级玩家，具备极强的Prompt编写与调优能力，有过完整的项目级开发经验，理解如何让AI写出生产级代码。",
+      "大模型能力理解与掌握：理解主流LLM的能力与局限，能够清晰拆解任务并通过LLM或确定性逻辑兜底实现；熟悉主流大模型的应用范式(Context Engineering、Harness、Agent、工具/函数调用等等)及主流Agent框架(如LangChain等)，具备大模型幻觉、Prompt注入等风险的工程化应对思路。",
+      "扎实的代码和工程能力：具备扎实的计算机基础知识，深入理解数据结构、算法、网络和操作系统等相关知识，能至少在一种主流编程语言（如 Java / Python / JS 等）上有深度的实践经验，掌握常见工程实践并具备优秀的Coding 能力，能够根据场景灵活选型并快速上手。",
+      "学习能力： 具备快速啃透前沿论文（Paper）的能力，并能将理论知识转化为工程代码。",
+      "开放性与动手能力： 拒绝纸上谈兵，有自己独立完成的小项目（开源项目或个人 Demo），展现极客精神。",
+      "好奇心与想象力： 面对未知事物有独特的想法，具备敏锐的问题定义能力和坚韧的解决问题能力。",
+      "审美追求： 技术亦有审美，鼓励你提出能提出打动人心、简洁优雅的好想法。",
+      "高能动性： 具备强烈的自驱力，能够主动探索边界，而不是等待被分配任务。",
+      "有AI应用或Agent实际落地经验：包括不限于RAG系统、多智能体编排、结合MCP、Skill等的Agent项目，有可展示的项目/实习成果者优先。",
+      "开源贡献或技术影响力：在Github上有高质量AI项目、技术博客或社区影响力。",
+      "对AI Infra有基本理解：了解vLLM、Ollama等推理框架原理，理解延迟优化、KV cache优化、流式输出等工程全局视角。",
+      "在NLP或CV方向有扎实的理论基础，有实际业务场景模型训练(SFT、RL)等经验的优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 3026,
+    "text_hash": "72497df67f426f58798074053ab554fcd5cf3c0b703f3f4d253ade31106aa0a4",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260721010991745&tid=218edba617969393351238726efd23",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "大模型智能体优化算法",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "将大模型能力做成可上线、可迭代、可控成本的产品能力。通过打造数据飞轮、模型适配与后训练、评测与实验等关键手段，实现端到端的闭环交付，持续提升产品的效果与稳定性。具体职责包括以下相关方向的一项或多项：包括语言大模型（LLM）应用后训练与智能体优化、多模态大模型（VLM/MLLM）应用后训练与智能体优化，以及图像、视频、语音、文档等场景下的 AIGC 能力构建与生成效果优化。需求与问题定义：深入业务与产品共创需求，将文本、图像、视频、语音、文档等场景诉求转化为可执行的 AI 任务定义，明确目标、边界、优先级与验收口径。方案与应用架构：在Harness、RAG、微调、Agent等路线间做技术选型与权衡，设计端到端应用架构（含上下文、工具调用、记忆、权限与安全），并完成RAG、Multimodal RAGMemory、Tool Use、多Agent等能力的工程化落地与生产级集成。数据飞轮与治理：搭建高效的数据采集、清洗与标注工程流水线。前瞻性地探索合成数据与模型自标注等自循环策略，同时建立完善的数据版本追踪与质量评估体系，真正打通“模型训练-业务应用-用户反馈-数据迭代”的增强回路。模型适配与后训练：主导基座大模型向顶尖垂直行业专家的后训练的全链路技术演进，包括高质量的SFT、RL阶段PPO、GRPO等前沿强化学习与偏好优化算法攻坚，全面突破模型在复杂业务场景下的指令遵循精度、极致可控性与长链路逻辑推理天花板，显著提升大模型在复杂业务场景下应用能力。评测体系与实验：面向业务目标设计评测指标与Rubric，搭建自动化评测框架（含人工评审），建立离线基准与线上实验体系（A/B、Bandit），持续监控指标漂移与策略投机以防止效果退化。生产交付与运营：负责系统集成与上线发布，对线上质量、稳定性与成本负责，建立监控、告警、兜底与人工接管机制，推动持续迭代。",
+     "requirements": [
+      "计算机、数学、统计学等相关专业优先；",
+      "有顶会论文（ACL/ EMNLP/ ICLR/ NeurIPS/ ICML / CVPR/ ICCV/ ECCV等）/高影响项目/开源贡献者加分。",
+      "模型理解与优化：深入理解Transformer和主流LLM模型架构演进原理，对后训练算法有实操经验和深刻认知，拥有Agentic RL训练实操经验者优先；",
+      "Agent 与系统编排：能做任务拆解与多Agent协作；熟悉RAG、Memory、Tool-Use（含MCP/类协议/Skills等）并能工程化落地；独立开发过具备一定影响力AI应用者优先；",
+      "数据构建：具备Data-centric AI意识，精通后训练所需高质量数据挖掘与构造，具备合成数据（Synthetic Data）与动作轨迹（Trajectory）构建实践经验者优先；",
+      "评测与交付：能搭建评估闭环（autorater/LLM-as-judge、离线评测、A/B）；具备测试、调试、review、安全/隐私与质量门禁能力；能基于评测结果精准分析和定位问题，具备复杂多步任务的量化评估能力者优先；",
+      "工程与系统素养：能够通过Vibe Coding快速构建项目原型；理解分布式系统/数据库/计算机系统基础；精通至少一门语言，熟练掌握Python与Pytorch；熟悉Git/命令行；了解大模型训练与推理框架（Megatron-LM、vLLM、DeepSpeed/FSDP等），有分布式训练/大规模数据处理经验（Hadoop/MaxCompute等）加分。",
+      "学习力：对AI有热情、对前沿技术与产品好奇，对未知开放，能举一反三；",
+      "动手能力：积极主动体验市场中先进的模型和产品，独立阅读论文/技术报告等并快速复现，快速主动尝试落地先进开源项目，对主流AI开源项目有贡献者优先；",
+      "技术审美：对新技术有近乎本能的渴望，能区分“能跑”与“优雅”，追求简洁、可维护、可扩展；在模型/框架/工具选型上保持高信噪比决策。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 3213,
+    "text_hash": "bb91ad6e39d7016678c87da004ecc59cc886a800c09c73201d0ecd5dd83b5946",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260813011403184&tid=218edba617969393351238726efd23",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "【Plan A】健康预测模型-蚂蚁健康-27届",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "业务场景：\n面向下一代 Medical AGI，研究 AI 如何形成对医学世界及其变化规律的内部模型，建立从状态理解、后果推演到交互学习和规划决策的基础能力。研究方向包括医学世界的状态表征与动态建模、行动后果推演、可交互模拟与规划，以及基于世界模型的医学 Agent 训练和评测，覆盖患者照护、诊疗决策等临床场景。\n职位描述：\n1. 负责医学诊疗世界模型的算法研发和技术路线设计，面向复杂医疗场景，建设能够理解患者状态、预测病程演化并推演诊疗行动后果的医学世界模型；\n2. 组织多模态纵向医疗数据，形成统一的“患者状态—诊疗行动—临床反馈”数据体系，构建医疗世界模型和诊疗Agent的训练和评测体系，支撑算法快速迭代；\n3. 与临床、数据、产品和工程团队协作，从真实医疗问题中定义有价值的研究任务，推动算法成果在临床决策支持和患者管理等场景中落地。",
+     "requirements": [
+      "计算机、人工智能、生物医学工程、医学信息学、统计学等相关专业硕士及以上学历；",
+      "对实现AGI并解决人类健康问题抱有热情和决心；",
+      "在以下一个或多个方向有深入研究，具备数据构建、模型训练和评测经验：大模型预训练与后训练、多模态基础模型、Long-horizon Agent、Agentic RL、Reward Modeling、世界模型；",
+      "具备优秀的研究能力、技术判断力和工程能力，能够从复杂、开放的医学场景中识别关键科学问题，进行系统分析，提出创新方法，并设计实验推动模型能力取得实质性进展；",
+      "具有医疗 AI、电子病历、多模态临床数据、医疗 Agent 或大模型训练经验，或有AI/医学领域顶刊顶会论文、重要开源项目及临床 AI 落地成果者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2184,
+    "text_hash": "7ba3280bf56c712c3c17f7264787f0560504729748ae35cd2047e6b6938e3eed",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260813011416487&tid=218edba617969393351238726efd23",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "【Plan A】医疗健康前沿智能体-蚂蚁健康-27届",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "业务场景：\n随着pretrain scaling、RL scaling、RSI(recursive self-improvement)等技术的发展，当前前沿大模型已经能够胜任coding(swe-bench)、办公(gdpval)等场景的复杂长程任务，实现了生产力的跃迁。这样的long-horizon agentic task能力在医疗健康场景目前还处在早期阶段，我们希望结合自进化、持续学习方向的研究和探索，加速医疗大模型在医疗long horizion agentic task场景的生产力提升，解决之前模型无法应对的长程复杂流程类问题，提升模型和harness在医疗领域的自我迭代能力，将阿福医疗智能推向前沿水平，从而更好的服务于用户和合作机构。\n职位描述：\n1. 思考当前大模型训练范式存在的不足，结合业界最新成果进行调研和实验，尝试提出自己的方法，在医疗场景验证方法的有效性；\n2. 进行自进化、持续学习算法和工程架构的设计、研发、以及与infra、environment等团队的协同推动方案的落地；\n3. 通过探索RSI、self-evolve、auto research等相关方向的技术，加速医疗智能的迭代效率，提升医疗大模型在long-horizon agentic task场景的效果。",
+     "requirements": [
+      "硕士及以上学历，计算机科学或相关专业背景；",
+      "具备大模型研发经验，在 RSI、self-evolve、auto research某一方向上有实践和积累；",
+      "算法与工程兼备，熟悉数据与训练策略，也了解主流训练和推理框架（如 Megatron、SGLang、vLLM等）；",
+      "具有良好的学习和沟通能力，有好奇心和责任心，具有钻研精神，能够与算法团队、工程团队及其他技术团队紧密配合；",
+      "在大模型领域有科研或实践经验，在AI领域国际顶级会议/期刊发表过高质量论文优先；",
+      "具备算法和infra co-design经验, 对sglang/vllm/megatron有开发优化经验优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2232,
+    "text_hash": "ab93524af636af38eb0a3a10098749913d716ca8f693e2de770d4031a32a4d76",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=25062405364658&tid=218edba617969393351238726efd23",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "【蚂蚁星】具身智能算法工程师-灵波（实习）",
+     "job_type": "intern",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 核心模型研发：负责具身模型的全链路研发，包括数据处理、模型预训练、后训练优化及真机部署，确保模型在实际场景中的高效性和准确性； 2. 数据工程建设：主导大规模机器人数据集的采集、清洗、标注和管理工作，构建高质量的多模态数据pipeline，为模型预训练提供坚实基础； 3. 端到端模型训练：参与具身模型的预训练架构设计，并负责真机环境下的强化学习后训练，实现在线学习能力提升； 4. 前沿技术跟踪：持续跟踪具身智能领域的前沿进展（包括最新论文、开源项目等），快速验证并将先进技术落地到产品中，推动模型性能持续迭代。",
+     "requirements": [
+      "必备条件专业背景：计算机、自动化、机器人或相关专业硕士及以上学历；",
+      "核心技能：（1）深入理解机器人模仿学习（Imitation Learning）和强化学习（RL/RLHF）理论",
+      "（2）具备大规模机器人预训练模型或真机RL后训练的实际落地经验",
+      "（3）熟悉主流VLA架构（π系列, Gr00T, ACT, Diffusion Policy等）或者世界模型（Sora, Genie等）的技术原理",
+      "（4）熟悉主流机器人构型（方舟，松灵，franka，UR，非夕等）",
+      "技术栈：（1）精通PyTorch/TensorFlow等深度学习框架",
+      "（2）熟悉ROS/MuJoCo/Isaac等机器人仿真和控制技术栈",
+      "（3）具备优秀的工程实践能力和代码规范意识",
+      "【加分项】（1）在顶级会议发表论文（CoRL, RSS, ICRA, IROS, NeurIPS, ICLR, CVPR, ICCV等）",
+      "（2）具有具身智能、多模态大模型或机器人操作相关项目经验",
+      "（3）有开源项目贡献或技术竞赛获奖经历"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2198,
+    "text_hash": "0bcb96f62cf7bba33d3fcb4c28580cbda6d44b2a1b893fde0e0a2e1e1a00e2fd",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=260721011006030",
+    "ok": false,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "智能体与大模型应用工程",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州",
+      "深圳",
+      "成都"
+     ],
+     "degree": null,
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "聚焦核心业务场景，利用Agent等前沿技术推动AI落地。你将参与从需求洞察到系统构建的全流程，通过研发智能应用与工具，提升业务效率与效果，实现技术驱动业务增长的完整闭环，推动智能规模化演进，实现技术价值转化。具体职责包括以下相关方向的一项或多项：1. 需求理解与归因。深入业务场景，利用数据挖掘与特征分析完成现象归因；精准识别高价值问题，将模糊的业务痛点转化为明确的 AI 解决目标。2. 架构设计。面向具体业务需求，设计 AI 原生系统架构；参与 Agent 系统核心模块的规划，包括记忆管理、推理策略与工具编排，兼顾架构的灵活性、可扩展性与工程可落地性；3. 知识与环境构建。搭建AI与现有业务系统的交互环境，涵盖 API 接入、RAG 知识库构建、记忆方案设计；持续优化召回质量与上下文注入策略，为模型提供准确、及时的执行环境与知识支撑；4. 核心能力实现。负责Agent关键模块的工程落地，实现意图识别、任务拆解与反思纠错闭环；封装标准化SDK/API服务，构建Agent观测体系，实现全链路追踪与多维归因分析；5. 系统迭代与演进。建立搭建自动化评测与回测机制，通过调优与Case分析不断收敛效果与性能提升的最优路径；沉淀方法论与可复用组件，推动 AI 能力从单点验证走向规模化落地；6. 性能优化。优化高并发场景下的系统性能，通过异步处理与降级策略保障稳定性，通过低侵入性观测手段保障系统的长期稳定运行。",
+     "requirements": [
+      "计算机、软件工程、人工智能等相关专业优先。",
+      "AI编程工具重度玩家：Codex、Claude code等AI编程工具重度或顶级玩家，具备极强的Prompt编写与调优能力，有过完整的项目级开发经验，理解如何让AI写出生产级代码。",
+      "大模型能力理解与掌握：理解主流LLM的能力与局限，能够清晰拆解任务并通过LLM或确定性逻辑兜底实现；熟悉主流大模型的应用范式(Context Engineering、Harness、Agent、工具/函数调用等等)及主流Agent框架(如LangChain等)，具备大模型幻觉、Prompt注入等风险的工程化应对思路。",
+      "扎实的代码和工程能力：具备扎实的计算机基础知识，深入理解数据结构、算法、网络和操作系统等相关知识，能至少在一种主流编程语言（如 Java / Python / JS 等）上有深度的实践经验，掌握常见工程实践并具备优秀的Coding 能力，能够根据场景灵活选型并快速上手。",
+      "学习能力： 具备快速啃透前沿论文（Paper）的能力，并能将理论知识转化为工程代码。",
+      "开放性与动手能力： 拒绝纸上谈兵，有自己独立完成的小项目（开源项目或个人 Demo），展现极客精神。",
+      "好奇心与想象力： 面对未知事物有独特的想法，具备敏锐的问题定义能力和坚韧的解决问题能力。",
+      "审美追求： 技术亦有审美，鼓励你提出能提出打动人心、简洁优雅的好想法。",
+      "高能动性： 具备强烈的自驱力，能够主动探索边界，而不是等待被分配任务。",
+      "有AI应用或Agent实际落地经验：包括不限于RAG系统、多智能体编排、结合MCP、Skill等的Agent项目，有可展示的项目/实习成果者优先。",
+      "开源贡献或技术影响力：在Github上有高质量AI项目、技术博客或社区影响力。",
+      "对AI Infra有基本理解：了解vLLM、Ollama等推理框架原理，理解延迟优化、KV cache优化、流式输出等工程全局视角。",
+      "在NLP或CV方向有扎实的理论基础，有实际业务场景模型训练(SFT、RL)等经验的优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": "identical content to https://talent.antgroup.com/campus-position?positionId=260721011006030&tid=218edba617969393351238726efd23: the page did not show this job",
+    "tokens": 3011,
+    "text_hash": "",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=261204013205358",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "研究型实习生-大模型个性化引擎",
+     "job_type": "intern",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "研究领域：\n计算机科学与技术\n项目简介：\n当前vLLM 和 SGLang 为兼容多种设备、场景和优化策略，引入了多层抽象和模块耦合，导致推理效率低、耗时成本高。在国产卡上，还涉及设备后端、算子和并行策略，深度定制往往需要跨层联调、端到端验证，有比较高的上手难度。本项目希望开发一套基于AI Agent的大模型个性化引擎，预期能大幅提高效率、降低成本。",
+     "requirements": [
+      "目前正在攻读计算机科学或相关STEM领域的学士,硕士或博士学位",
+      "具有一种或多种通用编程语言的经验,包括但不限于: Java,C/C ++ 、Python、JavaScript或Go",
+      "具有上述研究领域的相关经验,包括行业经验或作为参与实验室研究",
+      "对技术研究充满热情,具有产生新思想和创新的能力; 在自学,问题分析和解决方面表现出色",
+      "在国际会议上或核心期刊发表一份或多份出版物或论文",
+      "至少3个月的全职工作"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 1795,
+    "text_hash": "0696e38da8d7107473d6a9f41904424e019442c9eb8a98effaeff00547b192dd",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=261126013069800",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "蚂蚁健康-语音对话&理解大模型算法实习生",
+     "job_type": "intern",
+     "cities": [
+      "北京",
+      "上海",
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2028,
+      2028
+     ],
+     "deadline": null,
+     "description": "1.面向蚂蚁集团医疗健康产品研发语音智能能力，参与下一代语音交互大模型技术探索，推动实时音视频场景中的语音能力升级；2.参与语音大模型相关研究与开发，包括但不限于：ASR大模型方向：参与语音识别相关模型优化，包括热词增强、多语言、多方言等方向；音频理解大模型（Audio Understanding）：探索音频事件理解、语音语义理解、多模态音频理解等前沿方向；Speech LLM / 语音对话模型：参与语音对话数据建设、模型训练、能力评测、推理优化等工作；3.参与语音大模型训练数据构建、实验设计、模型调优和效果分析，探索提升语音智能交互体验的新方法；4.跟踪学习国内外语音、多模态、大模型领域最新研究进展，参与前沿技术验证和创新探索。",
+     "requirements": [
+      "计算机科学、人工智能、电子信息、语音技术等相关专业，本科及以上学历，硕士、博士优先",
+      "对语音、大模型、多模态 AI 方向有浓厚兴趣，具备较强的算法研究和工程实践能力",
+      "熟悉深度学习基础知识，掌握 PyTorch 等深度学习框架，有模型训练、数据处理、实验分析经验",
+      "对以下方向有实践或研究经历者优先：语音识别（ASR）、语音理解（Audio LLM）；大语言模型训练、SFT、RLHF/RL、模型评测；多模态模型、Speech2Text/Audio2Text 数据构建",
+      "有语音相关项目经验、开源项目贡献、ICASSP/INTERSPEECH/ACL/NeurIPS/ICLR 等论文发表经历优先",
+      "学习能力强，对前沿 AI 技术保持热情，具备良好的沟通能力和团队协作能力"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2097,
+    "text_hash": "1b62cc038ab309824d17cc39be63327cd00b2fc93b2cfca4222109099106ba59",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=261124013041598",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "【蚂蚁星】Cyber模型训练工程师-大安全",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "杭州"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "训练具备前沿Cyber能力的大模型，实现大模型在漏洞挖掘、漏洞利用、安全攻防等Cyber场景中的能力提升。",
+     "requirements": [
+      "计算机、人工智能、网络安全等相关专业博士或硕士；",
+      "在大模型训练领域具有扎实的理论基础与实践能力，有Agentic SFT/RL等相关领域经验；",
+      "在以下方向中至少有一项研究或项目经验：LLM 后训练与领域数据工程；LLM for Code / LLM for Security；",
+      "在人工智能、网络安全、软件工程等相关领域有出色的科研经历。有高水平文章发表、开源项目或相关领域竞赛获奖者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 1646,
+    "text_hash": "036610bb3eb98130f66f23c148bfad62e5ae0f9c6913478f04411872a3860739",
+    "unchanged": false
+   },
+   {
+    "url": "https://talent.antgroup.com/campus-position?positionId=261020012478434",
+    "ok": true,
+    "extraction": {
+     "company": "蚂蚁集团",
+     "title": "研究型实习生-面向专业领域后训练数据的专家知识建模与人机协同生产系统研究",
+     "job_type": "intern",
+     "cities": [
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2029
+     ],
+     "deadline": null,
+     "description": "岗位研究方向是专家知识建模与人机协同数据生产，以及模型体验评测与质量诊断。我们希望从真实任务和模型表现出发，研究怎样把专家知识与人类反馈转化为可信、可复用的数据和方法，以及怎样通过评测和实验，找到值得改进的问题。研究场景包括医疗、心理健康、金融等专业领域，也包括通用模型在真实工作和多轮协作中的体验，具体课题和名额结合候选人的研究基础、兴趣及匹配情况安排。方向一：专家知识建模与人机协同数据生产；方向二：模型体验评测与质量诊断。",
+     "requirements": [
+      "研究兴趣与独立思考。对模型、数据和真实问题有好奇心，能提出值得研究的问题，解释为什么做、怎样验证，以及什么结果会改变自己的判断。",
+      "完整的研究经历。至少有一项相关工作，能讲清个人贡献、失败尝试、实验取舍和结论边界。",
+      "动手与学习能力。能持续阅读原始论文、体验模型和工具，愿意处理具体案例、实现方案，并根据证据调整方法。",
+      "跨学科协作能力。愿意理解专家和用户的工作方式，能够与不同背景的人共同定义问题、建立标准和验证结果。",
+      "相关专业背景。欢迎计算机、人工智能、数据科学、统计、心理学、认知科学、人机交互及相关交叉学科的在读同学。硕士、博士优先，研究能力突出的高年级本科生也欢迎。",
+      "领域理解。对医疗、心理健康或金融有较深入理解，具备相关研究、实践或跨学科合作经历的同学优先，尤其欢迎关注医疗领域的同学。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "蚂蚁集团招聘官网",
+    "error": null,
+    "tokens": 2583,
+    "text_hash": "871e3ec9f99662db6bd1cbf3888a9c096fd1aade6572f6221c1f745ec9f15dd5",
+    "unchanged": false
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "This is the campus recruiting home page. The \"看看热招职位\" button likely leads to a job list. I expect a list of postings. If it opens a chat panel instead, I'll try the 应届生招聘 card.",
+     "result": "RESULT: navigated\n\nURL: https://talent.antgroup.com/campus/home?chatbot=true\nTITLE: 蚂蚁集团校园招聘\n\nVISIBLE TEXT (355 chars, first 2500):\n\n📄 上传简历匹配 🔥 看看热招职位 🔎 帮我查进度\n准备好了吗？\n应届生招聘\n毕业时间:\n2026.11-2027.10\n蚂蚁星计划\n全年招聘全球尖端校园人才\n日常实习\n面向人群:\n全体在校生，毕业时间不限\n人才计划\n面向人群:\n在校具有科研能力的学生\n转正实习\n毕业时间:\n2026.11-2027.10\n常见问题\n蚂蚁集团校园招聘在线笔试公告\n蚂蚁集团校园招聘流程公告\n常见FAQ\nCopyright © 2026 蚂蚁科技集团股份有限公司\n经营许可证编号：合字B2-20190048\nICP备案：浙B2-20100257-3\n如需咨询招聘相关事宜，请拨打电话：0571-28280505\n退出\n热招职位\n思考中...\n去职位列表搜索 🔥 热招职位 🔎 查询进度\n校招\n- 小招的回答由 AI 生成 -\n\nELEMENTS (16 total, showing 16; use find_elements to search the rest):\n[0] link | 主页 | https://talent.antgroup.",
+     "tokens": 2732,
+     "seconds": 3.3
+    },
+    {
+     "n": 2,
+     "tool": "click",
+     "args": {
+      "element": 12
+     },
+     "thought": "The chatbot panel has a \"去职位列表搜索\" link which should lead to the job search/list page. I expect a list of postings with links.",
+     "result": "RESULT: navigated\n\nURL: https://talent.antgroup.com/campus-full-list?search=\nTITLE: 蚂蚁集团招聘官网\n\nVISIBLE TEXT (192 chars, first 2500):\n搜 索\n筛选\n清除\n工作地点\n职位类别\n部门\n招聘类型\n职位\n0\n1\n意向单\nCopyright © 2026 蚂蚁科技集团股份有限公司\n经营许可证编号：合字B2-20190048\nICP备案：浙B2-20100257-3\n如需咨询招聘相关事宜，请拨打电话：0571-28280505\n退出\n热招职位\n去职位列表搜索 🔥 热招职位 🔎 查询进度\n校招\n- 小招的回答由 AI 生成 -\n\nELEMENTS (21 total, showing 21; use find_elements to search the rest):\n[0] link | 主页 | https://talent.antgroup.com/home\n[1] link | 最新动态 | https://talent.antgroup.com/news\n[2] link | 研究成果 | https://talent.antgroup.com/research\n[3] link | 社会招聘 | https://talent.antgroup.com/of",
+     "tokens": 2849,
+     "seconds": 3.0
+    },
+    {
+     "n": 3,
+     "tool": "network_data",
+     "args": {},
+     "thought": "The campus-full-list page shows 0 jobs, likely loaded via an API. I'll inspect the background JSON to find job IDs and the detail URL shape.",
+     "result": "BACKGROUND JSON (newest first):\nhttps://render.alipay.com/p/yuyan/hr-h5data_campus-recruitment-config/zh_CN.json\n  list at $.talentPlan.projectList: 13 items; fields: id, content, hasBar, tips\n  item[0]: {\"id\": 103, \"content\": \"<p>为推动前端专业人才培养，储备技术新生力量，由蚂蚁集团推出，面向对前端技术有浓厚兴趣的在校大学生而成立的专项实习项目…\", \"hasBar\": true, \"tips\": [{\"item\": \"<p>如有任何疑问，可在校招官网咨询机器人蚂小招。</p>\"}]}\n  item[1]: {\"id\": 104, \"content\": \"<p>蚂蚁集团研究型实习生（Research Intern, 简称RI）项目招募对象是海内外高校的在读博士生。蚂蚁集团设…\", \"hasBar\": false, \"tips\": [{\"item\": \"<p>如有任何疑问，可在校招官网咨询机器人蚂小招。</p>\"}]}\nhttps://render.alipay.com/p/yuyan/hr-h5data_campus-home-config/zh_CN.j",
+     "tokens": 2940,
+     "seconds": 0.7
+    },
+    {
+     "n": 4,
+     "tool": "click",
+     "args": {
+      "element": 8
+     },
+     "thought": "The job list shows 0 items; clicking the 搜索 button should trigger the job query and render postings. I expect a list of job cards.",
+     "result": "RESULT: changed (same URL, content changed)\n\nURL: https://talent.antgroup.com/campus-full-list?search=\nTITLE: 蚂蚁集团招聘官网\n\nVISIBLE TEXT (1287 chars, first 2500):\n搜 索\n筛选\n清除\n工作地点\n职位类别\n部门\n招聘类型\n职位 416\n职位\n416\n智能体与大模型应用工程\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n智能体与大模型应用工程\n职位类别:\n技术类\n展开\n北京/上海/杭州/深圳/成都\n大模型智能体优化算法\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n大模型智能体优化算法\n职位类别:\n技术类\n展开\n北京/上海/杭州\n【Plan A】健康预测模型-蚂蚁健康-27届\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n【Plan A】健康预测模型-蚂蚁健康-27届\n职位类别:\n技术类\n展开\n北京/上海/杭州\n【Plan A】医疗健康前沿智能体-蚂蚁健康-27届\n职位类别:\n技术类\n毕业时间要求:\n2026-11-01 ~ 2027-10-31\n【Plan A】医疗健康前沿智能体-蚂蚁健康-27届\n职位类别:\n技术类\n展",
+     "tokens": 3769,
+     "seconds": 5.7
+    },
+    {
+     "n": 5,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       14,
+       15,
+       16,
+       17,
+       18
+      ],
+      "click_on": "title"
+     },
+     "thought": "These are job cards without hrefs; clicking the title should open each posting's detail page. I expect 5 detail URLs.",
+     "result": "Collected so far: 5 (target 5).\n- '智能体与大模型应用工程 | 职位类别: | 技术类 | 毕业时间要求: | 2026-11-01 ~' -> https://talent.antgroup.com/campus-position?positionId=260721011006030&tid=218edba617969393351238726efd23\n- '大模型智能体优化算法 | 职位类别: | 技术类 | 毕业时间要求: | 2026-11-01 ~ ' -> https://talent.antgroup.com/campus-position?positionId=260721010991745&tid=218edba617969393351238726efd23\n- '【Plan A】健康预测模型-蚂蚁健康-27届 | 职位类别: | 技术类 | 毕业时间要求: | ' -> https://talent.antgroup.com/campus-position?positionId=260813011403184&tid=218edba617969393351238726efd23\n- '【Plan A】医疗健康前沿智能体-蚂蚁健康-27届 | 职位类别: | 技术类 | 毕业时间要求:' -> https://talent.ant",
+     "tokens": 5271,
+     "seconds": 13.7
+    },
+    {
+     "n": 6,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://talent.antgroup.com/campus-position?positionId=260721011006030&tid=218edba617969393351238726efd23"
+     },
+     "thought": "Verify the first collected URL opens a single job posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='蚂蚁集团' title='智能体与大模型应用工程' type=fulltime cities=['北京', '上海', '杭州', '深圳', '成都'] deadline=None confidence=0.9\nrequirements: 13 items; page text 1934 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: navigated\n- click(\"element\": 12) -> RESULT: navigated\n- network_data() -> BACKGROUND JSON (newest first):\n- click(\"element\": 8) -> RESULT: changed (same URL, content changed)\n- collect_jobs(\"elements\": [14, 15, 16, 17, 18], \"click_on\": \"title\") -> Collected so far: 5 (target 5).\n- inspect_job(\"url\": \"https://talent.antgroup.com/campus-posit",
+     "tokens": 5891,
+     "seconds": 24.5
+    },
+    {
+     "n": 7,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "From https://talent.antgroup.com/campus/home I used the chatbot's \"去职位列表搜索\" link to reach the campus job list (campus-full-list), clicked 搜索 to load 416 postings, then collected 5 job cards by clicking their titles. Each card resolves to a detail page of the form https://talent.antgroup.com/campus-position?positionId=<id>&tid=<token>. inspect_job confirmed the first URL is a single posting (智能体与大模型应用工程, 蚂蚁集团, 5 cities, 13 requirement items). Collected postings include campus/new-grad (27届) and an internship (【蚂蚁星】具身智能算法工程师-灵波（实习）)."
+     },
+     "thought": "Collected 5 campus job posting URLs from Ant Group's campus list page and verified one opens a single posting.",
+     "result": "Finished.",
+     "tokens": 6379,
+     "seconds": 1.2
+    }
+   ],
+   "tokens": 29831,
+   "llm_calls": 7,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://talent.antgroup.com/campus",
+   "list_url": "https://talent.antgroup.com/campus-full-list?search=",
+   "detail_pattern": "^https://talent\\.antgroup\\.com/campus\\-position\\?positionId=\\d+\\&tid=\\d+[\\w-]+$",
+   "item_sig": "ul.ant-list-items>li.ant-list-item.ant-list-item-no-flex",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title",
+   "pager": {
+    "kind": "click",
+    "text": "下一页",
+    "sig": "ul.ant-pagination>li.ant-pagination-next",
+    "total": 416
+   },
+   "template": {
+    "url": "https://talent.antgroup.com/campus-position?positionId={}",
+    "field": "id",
+    "keys": [
+     "batchId",
+     "batchName",
+     "batchType",
+     "batchTypeDesc",
+     "bucket",
+     "categories",
+     "categoryName",
+     "code",
+     "degree",
+     "department",
+     "departmentPath",
+     "description",
+     "experience",
+     "featureTagList",
+     "graduationTime",
+     "id",
+     "interviewLocations",
+     "interviewLocationsCodes",
+     "isBatchLimitDeliver",
+     "isCollected",
+     "maxBatchDeliverTimes",
+     "name",
+     "positionTagList",
+     "positionType",
+     "positionUrl",
+     "project",
+     "publishTime",
+     "regionEnNameMap",
+     "requirement",
+     "showTeamDescription",
+     "tags",
+     "teamDescription",
+     "technologyNameIdMap",
+     "tid",
+     "workLocations",
+     "workLocationsCodes"
+    ],
+    "params": {}
+   },
+   "setup": [
+    {
+     "text": "搜 索",
+     "sig": "span.ant-input-group-addon>button.ant-btn.ant-btn-primary"
+    }
+   ]
+  },
+  "nav_tokens": 31423,
+  "extract_tokens": 23985,
+  "seconds": 257.6,
+  "listed": 60,
+  "list_pages": 6,
+  "stated_total": 416,
+  "pager": "click",
+  "via_data": true,
+  "complete": false,
+  "valid_count": 9
+ },
+ {
+  "seed": "https://career.tsinghua.edu.cn/",
+  "mode": "recipe",
+  "status": "partial",
+  "summary": "",
+  "found": [
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=565669009",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119608",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612129",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587765790",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587803009",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=564458734",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797988",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119614",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797969",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797998",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797995",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797985",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797986",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797987",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495697",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119605",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=586720879",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495699",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495696",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119601",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797983",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119602",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587803042",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797982",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=572710726",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119612",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=572257099",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587765771",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119610",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797978",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797979",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797975",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797980",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797977",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495678",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495673",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797965",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495668",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612104",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587803031",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495667",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495669",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612146",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612147",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612142",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612143",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495657",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612144",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495661",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495662",
+   "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612141"
+  ],
+  "postings": [
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=565669009&type=",
+    "ok": false,
+    "extraction": {
+     "company": "清华大学学生职业发展指导中心",
+     "title": "2027届全国各地选调生信息汇总",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "2027届全国各地选调生信息汇总\n选调生是各省区市党委组织部门有计划地从高等院校选调的品学兼优的应届大学本科及其以上的毕业生的简称，这些毕业生将以公务员的身份直接进入地方基层党政部门工作，作为党政领导干部后备人选和县级以上党政机关高素质的工作人员人选进行重点培养。\n全国各地选调生招录工作正在陆续启动，为帮助我校毕业生全面准确了解选调生政策，方便快捷获得各地选调生招录信息和学校关于选调生工作的重要通知，学生职业发展指导中心特开辟选调生信息专栏，为毕业生提供关于选调生的全面周到的信息服务。",
+     "requirements": [],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.3
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 2864,
+    "text_hash": "d08bb4e3da41b80a1282eff038dbf7bc69ab96244bf7e28dc5641c79576687fe",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119608&type=",
+    "ok": true,
+    "extraction": {
+     "company": "中共西藏自治区委员会组织部",
+     "title": "西藏自治区2027年度定向选调应届优秀大学毕业生",
+     "job_type": "fulltime",
+     "cities": [
+      "拉萨"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": "2026-12-15",
+     "description": "定向选调50人，其中自治区、地市、县（区、市）直属机关分别招录12人、21人、17人。新录用定向选调生须与各地市委组织部、相关区直单位签订在西藏最低服务5年的协议（含试用期），录用后试用期为1年；定向选调生录用后一年内安排基层锻炼，招录到自治区直属机关的到县（区、市）、乡镇（街道）进行不少于2年的基层锻炼，其中至少安排1年时间到村（社区）任职；招录到地市、县（区、市）机关的到村（社区）任职2年时间。",
+     "requirements": [
+      "具有中华人民共和国国籍，且无国（境）外永久居留权。",
+      "政治立场坚定，认真学习习近平新时代中国特色社会主义思想，深刻领悟“两个确立”的决定性意义、坚决做到“两个维护”，始终在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致。铸牢中华民族共同体意识，在反对分裂、维护祖国统一和加强民族团结等重大原则问题上立场坚定、旗帜鲜明。有理想抱负和家国情怀，志愿扎根西藏、服务各族人民。",
+      "年满18周岁（2008年12月及以前出生），大学本科生不超过25周岁（2001年1月及以后出生），硕士研究生不超过30周岁（1996年1月及以后出生），博士研究生不超过35周岁（1991年1月及以后出生）。",
+      "在校期间能顺利完成各学科学习任务，成绩优秀，2027年9月底前取得国家承认的相应学历、学位证书（以学历学位证书落款时间为准，博士研究生可放宽至12月底前取得），本科生必修课不得有不及格、补考或重修记录；以第二学士学位报考的学生，需获得国家承认的学历、学位证书。",
+      "有较好的人际沟通、语言文字表达和组织管理能力；身心健康，适应高原环境。",
+      "具备选调职位要求的其他资格条件。",
+      "法律、法规规定的其他条件。",
+      "中共党员（含中共预备党员）、优秀学生干部、获得过校级以上奖励、具有参军入伍经历之一的，同等条件下优先选调。"
+     ],
+     "apply_url": "http://xzgwy.appms.cn",
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 5400,
+    "text_hash": "b95e142a92a279dd479a640bdb573e8a2709b146942b7f2f74cd7c140f252cbb",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=588612129&type=",
+    "ok": false,
+    "extraction": {
+     "company": "中共安徽省委组织部",
+     "title": "安徽省2027年度定向招录选调生T类职位资格复审笔试分数线",
+     "job_type": "fulltime",
+     "cities": [
+      "合肥"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "安徽省2027年度定向招录选调生T类职位\n资格复审笔试分数线\n学校名称\n职位代码\n资格复审\n笔试分数线\n清华大学\n30021\n64\n清华大学\n30022\n68.5\n清华大学\n30023\n65\n清华大学\n30024\n65\n清华大学\n30025\n70\n清华大学\n30026\n64\n清华大学\n30027\n56.5\n清华大学\n30028\n57",
+     "requirements": [],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.3
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 1912,
+    "text_hash": "be4dc371b1a6a21b1207c21d5ca0eff5c7a4f7e624f521b2bf78a8152f7800f7",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587765790&type=",
+    "ok": false,
+    "extraction": {
+     "company": "中共辽宁省委组织部",
+     "title": "关于查询辽宁省2027年度定向选调应届优秀大学毕业生笔试成绩的通知",
+     "job_type": "fulltime",
+     "cities": [
+      "沈阳"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "请参加辽宁省2027年度定向选调应届优秀大学毕业生笔试的考生于2026年11月20日9时—11月23日17时登录辽宁省选调生报名系统（网址：https://ln.bmpta.com/ dx2027）查询本人笔试成绩及是否取得面试资格。取得面试资格的考生请继续在报名系统中查看面试通知，按要求参加面试。",
+     "requirements": [],
+     "apply_url": "https://ln.bmpta.com/ dx2027",
+     "salary": null,
+     "confidence": 0.4
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 1966,
+    "text_hash": "9fefec27d4d1af0ca378dae4f1e8ec7d4e894c8fac96f347374538236e5065de",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=587803009&type=",
+    "ok": true,
+    "extraction": {
+     "company": "中共福建省委组织部",
+     "title": "福建省2027年度选调生",
+     "job_type": "fulltime",
+     "cities": [
+      "福州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": "2026-11-28",
+     "description": "福建省2027年度选调生选拔工作公告。计划从福建省内外部分高校福建生源2027年全日制应届硕士、本科优秀毕业生中，选拔选调生400名（党政类355名、法院类25名、检察院类20名）；计划从福建省内外高校、科研院所2027年全日制应届博士优秀毕业生中，通过“双向选择”方式选拔一定数量选调生，不限生源地，名额不作指令性安排。",
+     "requirements": [
+      "具有中华人民共和国国籍，且无国（境）外永久居留权。",
+      "政治素质好，具有正确的政治立场和政治态度，认真学习习近平新时代中国特色社会主义思想，坚定拥护“两个确立”、坚决做到“两个维护”，自觉在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致，自觉践行社会主义核心价值观，爱党爱国，有理想抱负和家国情怀，甘于为新福建建设服务奉献。",
+      "品学兼优，作风朴实，诚实守信，吃苦耐劳，遵纪守法，组织纪律观念强，服从组织安排，志愿到基层和艰苦地区工作。有较强的组织协调、人际沟通和语言文字表达能力。",
+      "年满18周岁以上，大学本科生不超过25周岁（2001年11月及以后出生），硕士研究生不超过28周岁（1998年11月及以后出生），博士研究生不超过32周岁（1994年11月及以后出生）。",
+      "研究生须是参加教育部规定的统一考试（含联合考试）或按规定免于考试录取的，在2027年1月1日—12月31日期间毕业并取得相应学历学位；研究生的本科学历，须是参加普通高等学校招生全国统一考试（不含春季高考）或按规定免于考试入学取得的。本科生须是参加普通高等学校招生全国统一考试（不含春季高考）或按规定免于考试录取的，在2027年1月1日—7月31日期间毕业并取得相应学历学位。",
+      "研究生、本科生大学学习期间应担任学生干部，并获得一定的表彰、奖励和取得优秀的学习成果。",
+      "报考全省法院、检察院类选调生的，均须通过国家司法考试或统一法律职业资格考试，其中硕士研究生、本科生第一专业须为法学类。"
+     ],
+     "apply_url": "http://fjrclh.fzu.edu.cn",
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 5157,
+    "text_hash": "3d7fc1725731972230c5a4447ea9ec8ad186d5e60feda96f808d4e6b04b92db9",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=565669009",
+    "ok": false,
+    "extraction": {
+     "company": "清华大学学生职业发展指导中心",
+     "title": "2027届全国各地选调生信息汇总",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "2027届全国各地选调生信息汇总。选调生是各省区市党委组织部门有计划地从高等院校选调的品学兼优的应届大学本科及其以上的毕业生的简称，这些毕业生将以公务员的身份直接进入地方基层党政部门工作，作为党政领导干部后备人选和县级以上党政机关高素质的工作人员人选进行重点培养。全国各地选调生招录工作正在陆续启动，为帮助我校毕业生全面准确了解选调生政策，方便快捷获得各地选调生招录信息和学校关于选调生工作的重要通知，学生职业发展指导中心特开辟选调生信息专栏，为毕业生提供关于选调生的全面周到的信息服务。",
+     "requirements": [],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.3
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 2860,
+    "text_hash": "46b90231b3178d4102ed50c3af4fdd081a6e471cfa35e175b85ae816792ceb62",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797985",
+    "ok": true,
+    "extraction": {
+     "company": "四川电影电视学院",
+     "title": "四川电影电视学院2027年春季招聘公告",
+     "job_type": "fulltime",
+     "cities": [
+      "成都"
+     ],
+     "degree": "phd",
+     "grad_years": null,
+     "deadline": null,
+     "description": "四川电影电视学院2027年春季招聘公告 一、学校简介 四川电影电视学院是经教育部批准、中国第二所以电影命名的全日制民办本科院校……三、招聘岗位 详见《四川电影电视学院2027年春季招聘计划表》（附件1）",
+     "requirements": [
+      "坚持党的教育路线，热爱教育，具有良好的职业道德与学术道德。",
+      "爱岗敬业，品行端正，认同学校文化和价值观。",
+      "身心健康，仪表端庄、口齿清晰，具有良好的语言表达和沟通能力。",
+      "具有跨文化、跨学科教育背景优先考虑。",
+      "持有高等学校教师资格证优先考虑。",
+      "能够适应双校区工作（成都金牛校区、成都大邑安仁校区）。"
+     ],
+     "apply_url": "https://zhaopin.sfc.edu.cn/",
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 3023,
+    "text_hash": "fbc8678719a1e2198d33249c93df7dc2fd8c715b237bce5a1727fa39025a832a",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=590119602",
+    "ok": true,
+    "extraction": {
+     "company": "人民邮电出版社有限公司",
+     "title": "人民邮电出版社2027年度校园招聘",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "知识产品策划编辑：1.负责相关领域图书、数字产品等知识产品的项目运作；2.对产品进行市场调研，制定策划方案；3.建立与维护作者队伍，与作者沟通洽谈合作事项；4.指导作者按策划方案和出版协议要求编写书稿；5.初审稿件，对质量提出评价意见，并监控整个出版流程；6.与运营及相关部门配合，实施选题的营销方案，并对营销效果进行跟踪、检查；7.及时获取、分析销售及市场反馈信息，做好产品日常维护工作。知识产品运营：1.负责图书等知识产品的运营；2.参与微博、公众号、知乎等社会化媒体平台的内容生产；3.策划执行线上线下活动，提升粉丝数和用户黏度；4.跟踪市场动态，及时反馈、调整销售运营策略；5.拓展信息传播的合作机构和专家资源；6.负责产品销售的渠道开拓和维护；7.在数据指导下对市场做出正确的分析和判断，根据用户反馈和数据不断调整优化运营手段与方式。",
+     "requirements": [
+      "身心健康，愿意在从事知识产品服务工作中成就自己的价值",
+      "富有创新精神，善于发现读者的需求，学习能力强，勇于担当",
+      "具有较好的专业知识和英语水平，具备数字素养及人工智能应用能力",
+      "工作计划性强，有较强的沟通能力和团队协作能力",
+      "具有较强的创意策划能力和扎实的文字功底",
+      "具有独立思考的精神、分析和解决问题的能力",
+      "2027年应届高校毕业生",
+      "研究生，硕士及以上（运动人体科学等体育学相关专业要求博士）"
+     ],
+     "apply_url": "https://ryzhaopin.zhiye.com",
+     "salary": null,
+     "confidence": 0.8
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 3648,
+    "text_hash": "e3b91b84da4affbe40b0d1482ca987007f4ff638debb9b4d1a5109920eea7752",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589797975",
+    "ok": true,
+    "extraction": {
+     "company": "北京掌上先机网络科技有限公司",
+     "title": "电商独角兽-掌上先机/慧策-校园招聘",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "慧策集团-校园/实习招聘。公司基于云计算 SaaS 模式，以一体化智能零售解决方案，帮助零售企业实现数字化、智能化升级与规模化发展。集团专注 To B 业务，为电商企业量身打造高效能产品矩阵，包括电商 ERP 订单处理系统、WMS 仓储管理系统、业财一体化解决方案等。招聘岗位涵盖产研、业务、职能三大类全序列岗位：产研类包含Java开发、数据开发、后端开发（不限语言）、推荐算法、前端开发、产品经理、产品管培生、数据分析、产品运营、测试工程师、技术支持工程师等；业务类涵盖销售管培生、KA销售管培生、实施管培生、客户成功管培生、售前管培生、售后技术支持管培生等；职能类包含培训管培生、财务管培生、人力管培生、法务专员、行政管培生、CEO助理、招聘专员等。招聘流程：简历筛选-笔试/测评-线上面试-offer发放-三方签约-入职报道。",
+     "requirements": [
+      "招聘对象：应届生+实习生（实习生有转正机会），不限专业均有机会",
+      "要求本科及以上学历，不限制专业背景",
+      "产研、职能类岗位重点落地北京，少量分布于天津；业务类岗位覆盖全国100多个主要城市，可自由选择就业地点",
+      "投递邮箱（备注姓名+投递岗位）：hr@huice.com",
+      "网申链接：https://huicecom.zhiye.com/Campus"
+     ],
+     "apply_url": "https://huicecom.zhiye.com/Campus",
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 4352,
+    "text_hash": "322bdf0d1eb9e466a9c859d797e576cadc828325676e3e2a4e6e5c5e8361152e",
+    "unchanged": false
+   },
+   {
+    "url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=589495669",
+    "ok": true,
+    "extraction": {
+     "company": "蓝色光标传播集团",
+     "title": "AI营销解决方案专员",
+     "job_type": "fulltime",
+     "cities": [
+      "上海",
+      "北京",
+      "深圳",
+      "广州",
+      "杭州"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "【岗位职责】\n在这里，你将不再是营销链条上的一颗螺丝钉，而是驾驭整个AI营销生态的“全能ACE”。这个岗位是蓝色光标为未来领袖量身打造的最佳起点。你将有机会：\n1、站在更高视角：全面接触并实践AIGC、预测性分析、程序化广告、AI Agent等最前沿的应用，理解它们如何颠覆品牌与消费者的连接。\n2、成为复合型人才：你既是洞察人性的策略师，也是玩转AI工具的技术咖；既是挥洒创意的艺术家，也是驱动增长的商业顾问。\n你将作为项目的中枢大脑，协同作战，确保AI驱动的营销战役从概念到完美落地。\n1、运用各类AI洞察工具，深潜数据海洋，挖掘那些隐藏在数字背后、足以打动人心的用户故事与市场趋势，为品牌量身定制AI驱动的营销战略。\n2、与团队共同构思并执行引爆市场的AIGC整合营销战役。成为客户最信赖的AI营销顾问。\n3、链接创意、媒介与技术中台，打破部门壁垒。你将把复杂的AI技术翻译成客户能懂的语言，也将客户的需求转化为技术团队可执行的指令，确保项目高效运转。",
+     "requirements": [
+      "1、好奇心驱动： 专业不限，我们更看重你对世界无尽的好奇心，以及对AI、AIGC、元宇宙等前沿科技发自内心的渴望与热情。",
+      "2、极速学习者： 你是天生的“玩家”，能像玩乐高一样，快速上手并组合使用各类AI工具（如AIGC内容生成、数据分析模型等），并享受创造的过程。",
+      "3、逻辑与创意的共生体： 你既能进行严谨的逻辑推理，拆解复杂问题；又能迸发天马行空的创意，构想全新的解决方案。",
+      "4、出色的沟通者： 你善于倾听，更善于表达，能将复杂的概念清晰地传递给不同背景的人，并能激发团队的共鸣与协作。",
+      "5、强大的自驱力与抗压性： 面对快速变化的世界，你从不畏惧，视挑战为机遇，拥有将想法付诸行动的强大执行力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "清华大学学生职业发展指导中心",
+    "error": null,
+    "tokens": 2890,
+    "text_hash": "3df8fe56c75e111f8f335f3c0291878283b15b7fdd05ded93a2ab04f43e9107f",
+    "unchanged": false
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://career.tsinghua.edu.cn/",
+   "list_url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/xxfb",
+   "detail_pattern": "^https://career\\.cic\\.tsinghua\\.edu\\.cn/xsglxt/f/jyxt/anony/showZwxx\\?zpxxid=\\d+\\&type=$",
+   "item_sig": "li.clearfix>a",
+   "item_kind": "click",
+   "learned_from": 4,
+   "click_on": "title",
+   "pager": {
+    "kind": "click",
+    "text": "下一页",
+    "sig": "span>font",
+    "total": 15763
+   },
+   "template": {},
+   "setup": null
+  },
+  "nav_tokens": 1362,
+  "extract_tokens": 34072,
+  "seconds": 474.1,
+  "listed": 60,
+  "list_pages": 3,
+  "stated_total": 15763,
+  "pager": "click",
+  "via_data": false,
+  "complete": false,
+  "valid_count": 6
+ }
+]

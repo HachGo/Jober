@@ -1,0 +1,16 @@
+{
+ "seed": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html",
+ "list_url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE",
+ "detail_pattern": "^https://career\\.huawei\\.com/cn/job\\-details\\?advertisementId=\\d+$",
+ "item_sig": "div.job-item>div.job-name-box",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "number",
+  "text": "2",
+  "sig": "ul.pager-item-content-pc>li.pager-item-pager-pc",
+  "total": 78
+ },
+ "template": null
+}

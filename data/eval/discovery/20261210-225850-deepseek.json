@@ -1,0 +1,302 @@
+[
+ {
+  "seed": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "From the campus recruitment page I opened the fresh-graduate job list (https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE). Cards have no hrefs but clicking a title opens a detail page of the form https://career.huawei.com/cn/job-details?advertisementId=<id>. I verified one with inspect_job (AI Infra工程师, single posting) and used collect_jobs on the remaining cards to get 10 posting URLs total, e.g. AI应用工程师 (36390), AI模型工程师 (36383), 软件开发工程师 (36373), 硬件技术工程师 (36386), 数据科学工程师 (36392).",
+  "found": [
+   "https://career.huawei.com/cn/job-details?advertisementId=36390",
+   "https://career.huawei.com/cn/job-details?advertisementId=36383",
+   "https://career.huawei.com/cn/job-details?advertisementId=36397",
+   "https://career.huawei.com/cn/job-details?advertisementId=36386",
+   "https://career.huawei.com/cn/job-details?advertisementId=36389"
+  ],
+  "postings": [
+   {
+    "url": "https://career.huawei.com/cn/job-details?advertisementId=36390",
+    "ok": true,
+    "extraction": {
+     "company": "华为",
+     "title": "AI应用工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "南京",
+      "杭州",
+      "西安",
+      "东莞",
+      "成都",
+      "武汉",
+      "苏州",
+      "长沙",
+      "济南"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "请您详见岗位意向中的岗位职责",
+     "requirements": [
+      "请您详见岗位意向中的岗位要求"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "职位详情",
+    "error": null,
+    "tokens": 1540
+   },
+   {
+    "url": "https://career.huawei.com/cn/job-details?advertisementId=36383",
+    "ok": true,
+    "extraction": {
+     "company": "华为",
+     "title": "AI模型工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "南京",
+      "杭州",
+      "西安",
+      "东莞",
+      "成都",
+      "武汉",
+      "苏州",
+      "长沙",
+      "济南",
+      "合肥"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "请您详见岗位意向中的岗位职责",
+     "requirements": [
+      "请您详见岗位意向中的岗位要求"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "职位详情",
+    "error": null,
+    "tokens": 1558
+   },
+   {
+    "url": "https://career.huawei.com/cn/job-details?advertisementId=36397",
+    "ok": true,
+    "extraction": {
+     "company": "华为",
+     "title": "AI安全与隐私工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "南京",
+      "杭州",
+      "西安",
+      "东莞",
+      "成都",
+      "武汉",
+      "苏州",
+      "长沙",
+      "济南"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "请您详见岗位意向中的岗位职责",
+     "requirements": [
+      "请您详见岗位意向中的岗位要求"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "职位详情",
+    "error": null,
+    "tokens": 1548
+   },
+   {
+    "url": "https://career.huawei.com/cn/job-details?advertisementId=36386",
+    "ok": true,
+    "extraction": {
+     "company": "华为",
+     "title": "硬件技术工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "南京",
+      "杭州",
+      "西安",
+      "东莞",
+      "成都",
+      "武汉",
+      "苏州",
+      "合肥"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "请您详见岗位意向中的岗位职责",
+     "requirements": [
+      "请您详见岗位意向中的岗位要求"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "职位详情",
+    "error": null,
+    "tokens": 1523
+   },
+   {
+    "url": "https://career.huawei.com/cn/job-details?advertisementId=36389",
+    "ok": true,
+    "extraction": {
+     "company": "华为",
+     "title": "结构与材料工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "南京",
+      "杭州",
+      "西安",
+      "东莞",
+      "成都",
+      "武汉",
+      "苏州"
+     ],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "请您详见岗位意向中的岗位职责",
+     "requirements": [
+      "请您详见岗位意向中的岗位要求"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.6
+    },
+    "title": "职位详情",
+    "error": null,
+    "tokens": 1505
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 9
+     },
+     "thought": "This is the campus recruitment landing page. Element [9] \"查看职位\" under 应届生职位 should lead to the job list. Expect a list of postings.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: new_tab (opened in a new tab (not followed))",
+     "tokens": 4225,
+     "seconds": 2.7
+    },
+    {
+     "n": 2,
+     "tool": "open_url",
+     "args": {
+      "url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE"
+     },
+     "thought": "Open the job list URL for fresh graduates.",
+     "result": "RESULT: navigated\n\nURL: https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE\nTITLE: 校招职位列表\n\nVISIBLE TEXT (1617 chars, first 2500):\n挑战课题专项招聘 校园招聘 社会招聘 博士后 走进华为 成长与生活\n登录\n校招职位列表\n搜索\n筛选 清空选项\n招聘类别\n全部\n应届生\n实习生\n夏令营/冬令营\n岗位类别\n全部\n研发类\n工程师\n研究员/高级工程师\n服务类\n审计类\n动力保障类\n销售类\n财经类\n供应链类\n法务类\n人力资源类\n部门\n全部\nICT BG\n终端BG\n云计算BU\n数字能源BU\n智能汽车解决方案BU\n芯片与器件BU\n2012实验室\n半导体业务部\n质量与流程IT部\n集团财经部\n供应链管理部\n全球采购认证管理部\n制造部\n其他部门\n企业发展部\n公共及政府事务部\n董事会秘书处\n首席知识产权官\n道德遵从委员会\n公司产品投资评审委员会办公室\n首席合规官\n人力资源管理部\n首席后勤官\n法律事务部\n首席法务执行官\n公司总审计师\n战略预备总队\n工作地点\n全部\n中国\n深圳\n东莞\n上海\n北京\n杭州\n武汉\n成都\n西安\n南京\n苏州\n合肥\n长沙\n济南\n广州\n福州\n贵阳\n沈阳\n长春\n重庆\n太原\n兰州\n郑州\n天津\n乌鲁木齐\n",
+     "tokens": 4432,
+     "seconds": 4.6
+    },
+    {
+     "n": 3,
+     "tool": "network_data",
+     "args": {},
+     "thought": "Job cards are click-only. Look for the API that loaded the job list to get job IDs and build detail URLs.",
+     "result": "BACKGROUND JSON (newest first):\nhttps://apigw-dgg-b0.huawei.com/api/apig/channelhw/recruitmentPosition/pub/findCampusJobDeptList?X-HW-ID=app_000000035886\n  list at $.data: 26 items; fields: advertisementsIntegrationId, releaseDate, mainBusiness, language, jobRequire, jobName, jobNameNew, jobFamilyName, jobFamClsCode, jobFamClsCodeName, jobClass, workArea, workPlace, workYear, degree, jobSubcategory, jobArea, countryName, name, cityName, deptName, areaName, jobDesc, jobType, orderBy, jobAddress, workCountry, deployDate, studentAbroadPriority, channelType\n  item[0]: {\"advertisementsIntegrationId",
+     "tokens": 4402,
+     "seconds": 0.8
+    },
+    {
+     "n": 4,
+     "tool": "click",
+     "args": {
+      "element": 39
+     },
+     "thought": "Click the AI Infra工程师 card to see the detail page URL pattern.",
+     "result": "RESULT: new_tab (opened in a new tab (not followed))\nThe new tab's URL is https://career.huawei.com/cn/job-details?advertisementId=36384. Use open_url to go there, or collect_jobs if this element is a job item.\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: new_tab (opened in a new tab (not followed))\n- open_url(\"url\": \"https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType) -> RESULT: navigated\n- network_data() -> BACKGROUND JSON (newest first):\n- click(\"element\": 39) -> RESULT: new_tab (opened in a new tab (not followed))",
+     "tokens": 5664,
+     "seconds": 2.5
+    },
+    {
+     "n": 5,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://career.huawei.com/cn/job-details?advertisementId=36384"
+     },
+     "thought": "Verify this detail URL is a single job posting.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='华为' title='AI Infra工程师' type=fulltime cities=['深圳', '上海', '北京', '南京', '杭州', '西安', '东莞', '成都', '武汉', '苏州', '长沙', '济南', '合肥'] deadline=None confidence=0.6\nrequirements: 1 items; page text 1908 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 9) -> RESULT: new_tab (opened in a new tab (not followed))\n- open_url(\"url\": \"https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType) -> RESULT: navigated\n- network_data() -> BACKGROUND JSON (newest first):\n- click(\"element\": 39) -> RESULT: new_tab (opened in a new tab (not followed))\n- inspe",
+     "tokens": 5953,
+     "seconds": 11.2
+    },
+    {
+     "n": 6,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50
+      ],
+      "click_on": "title"
+     },
+     "thought": "Collect the remaining job cards on this list page; each opens a detail page with advertisementId.",
+     "result": "Collected so far: 9 (target 5).\n- 'AI应用工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisementId=36390\n- 'AI模型工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisementId=36383\n- 'AI安全与隐私工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisementId=36397\n- '硬件技术工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisementId=36386\n- '结构与材料工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisementId=36389\n- '热设计工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisementId=36391\n- '软件开发工程师 应届生' -> https://career.huawei.com/cn/job-details?advertisement",
+     "tokens": 6332,
+     "seconds": 26.2
+    },
+    {
+     "n": 7,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "From the campus recruitment page I opened the fresh-graduate job list (https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE). Cards have no hrefs but clicking a title opens a detail page of the form https://career.huawei.com/cn/job-details?advertisementId=<id>. I verified one with inspect_job (AI Infra工程师, single posting) and used collect_jobs on the remaining cards to get 10 posting URLs total, e.g. AI应用工程师 (36390), AI模型工程师 (36383), 软件开发工程师 (36373), 硬件技术工程师 (36386), 数据科学工程师 (36392)."
+     },
+     "thought": "Collected 10 individual campus-recruitment (应届生) job postings from Huawei's job list; verified the detail URL pattern with inspect_job.",
+     "result": "Finished.",
+     "tokens": 7133,
+     "seconds": 1.8
+    }
+   ],
+   "tokens": 38141,
+   "llm_calls": 7,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html",
+   "list_url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=FRESH_GRADUATE",
+   "detail_pattern": "^https://career\\.huawei\\.com/cn/job\\-details\\?advertisementId=\\d+$",
+   "item_sig": "div.job-item>div.job-name-box",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title"
+  },
+  "nav_tokens": 38141,
+  "extract_tokens": 15046,
+  "seconds": 91.7,
+  "valid_count": 5
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "seed": "https://talent.antgroup.com/campus",
+ "list_url": "https://talent.antgroup.com/campus-full-list?search=",
+ "detail_pattern": "^https://talent\\.antgroup\\.com/campus\\-position\\?positionId=\\d+\\&tid=\\d+[\\w-]+$",
+ "item_sig": "ul.ant-list-items>li.ant-list-item.ant-list-item-no-flex",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.ant-pagination>li.ant-pagination-next",
+  "total": 416
+ },
+ "template": {
+  "url": "https://talent.antgroup.com/campus-position?positionId={}",
+  "field": "id",
+  "keys": [
+   "batchId",
+   "batchName",
+   "batchType",
+   "batchTypeDesc",
+   "bucket",
+   "categories",
+   "categoryName",
+   "code",
+   "degree",
+   "department",
+   "departmentPath",
+   "description",
+   "experience",
+   "featureTagList",
+   "graduationTime",
+   "id",
+   "interviewLocations",
+   "interviewLocationsCodes",
+   "isBatchLimitDeliver",
+   "isCollected",
+   "maxBatchDeliverTimes",
+   "name",
+   "positionTagList",
+   "positionType",
+   "positionUrl",
+   "project",
+   "publishTime",
+   "regionEnNameMap",
+   "requirement",
+   "showTeamDescription",
+   "tags",
+   "teamDescription",
+   "technologyNameIdMap",
+   "tid",
+   "workLocations",
+   "workLocationsCodes"
+  ],
+  "params": {}
+ },
+ "setup": [
+  {
+   "text": "搜 索",
+   "sig": "span.ant-input-group-addon>button.ant-btn.ant-btn-primary"
+  }
+ ]
+}

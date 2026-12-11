@@ -1,0 +1,17 @@
+{
+ "seed": "https://career.tsinghua.edu.cn/",
+ "list_url": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/xxfb",
+ "detail_pattern": "^https://career\\.cic\\.tsinghua\\.edu\\.cn/xsglxt/f/jyxt/anony/showZwxx\\?zpxxid=\\d+\\&type=$",
+ "item_sig": "li.clearfix>a",
+ "item_kind": "click",
+ "learned_from": 4,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "span>font",
+  "total": 15763
+ },
+ "template": {},
+ "setup": null
+}

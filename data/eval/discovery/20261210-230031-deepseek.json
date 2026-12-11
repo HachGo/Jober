@@ -1,0 +1,929 @@
+[
+ {
+  "seed": "https://jobs.bytedance.com/campus",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+   "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+   "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+   "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+   "https://jobs.bytedance.com/campus/position/7628894203847117109/detail"
+  ],
+  "postings": [
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7716808470288566533/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "社交策略运营实习生 - 抖音社交与互动",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：抖音社交与互动团队服务于抖音连接人与人的愿景，希望为用户提供更好的社交、创作体验，以拓宽抖音的使用场景，成为更多人打开和使用抖音的新理由，提升抖音的用户规模。我们是一支有朝气、背景多元的团队，致力为用户提供最佳的产品体验，热衷听取用户声音和反馈，也运用科学严谨的分析方法，仔细衡量我们的工作成果。抖音社交与互动欢迎你的加入，和我们一起做有挑战的事情。\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、深度参与抖音社交资产（表情、气泡、精灵装扮等）的内容运营与资源上新，支持IP联动、主题活动等项目落地，对资源使用与运营效果负责；\n2、支持火花、火人等社交互动玩法的策略运营，参与玩法内容池建设、效果评测与用户反馈收集，协助沉淀IP形象设定与玩法资源库；\n3、协助采集并解读线上数据，开展用户调研，深入私信、群聊等社交场景挖掘用户需求，为运营策略优化提供数据支撑；\n4、支持内容传播与活动运营的横向工作，包括官号文案撰写、社群管理、热点话题策划及基础数据分析等。",
+     "requirements": [
+      "本科及以上学历在读，专业不限；",
+      "每周可到岗4天以上，实习期不少于3个月；",
+      "对内容、社交、直播等产品有浓厚兴趣，深度使用抖音、微信、QQ、Soul等主流社交产品，网感好、有用户意识；",
+      "具备较强的逻辑思维与沟通协调能力，责任心强，能够高效支持跨团队协作与多线任务推进；",
+      "具备基础的数据分析能力，熟练使用Excel，了解SQL、Python或其他数据分析工具者优先；",
+      "学习能力强，能快速拓展知识与能力边界，有内容运营、用户运营、活动运营或社群、自媒体运营相关实习及项目经历者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "社交策略运营实习生 - 抖音社交与互动 - 字节跳动",
+    "error": null,
+    "tokens": 1808
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7715365673125988613/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "印尼商家商品策略运营实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、协助策略团队展开Fashion行业商家商品的经营研究工作，包括行业的趋势分析、商家运营动作分析、商家商品策略下钻、数据收集整理与解读、业务指标的下钻分析等；\n2、结合对市场营销、电商生态的理解，深度参与业务执行，包括协助电商商家端、行业端沟通，协助部门进行信息梳理、项目跟进和其他日常运营；\n3、基于对业务全貌、电商活动玩法的深入了解，与策略、运营、市场等团队并肩作战，共同推动重点业务开展。",
+     "requirements": [
+      "本科及以上学历在读；",
+      "有相关研究、电商商家商品策略的实习经验优先；",
+      "有基础的数据分析和整理能力，必须熟练Excel公式应用和可视化图表等，能使用SQL、Python、Tableau等更佳；",
+      "有扎实的项目管理能力，包括跨团队协作和沟通、信息整理汇总、结构化提炼总结、清晰有逻辑的表达和写作；",
+      "英语可作为工作语言。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "印尼商家商品策略运营实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1650
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7714635577396513077/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop",
+     "job_type": "intern",
+     "cities": [
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、中国等全球多个国家和地区，在这里你将有机会深入国际业务场景，面向全世界商家及用户，和跨区域团队协作，共同探索创新购物模式。期待和优秀的你一起创造更多可能！\n日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、结合内容特性，制定各行业的完整运营方案，根据消费电子行业的特性、发展阶段及竞争趋势制定行业策略及商家的发展运营策略；\n2、对3C消费电子等行业有较高兴趣且具备一定了解，有较强的好奇心和快速学习的能力；\n3、了解短视频和直播流量规律，关注内容电商的玩法；\n4、善于主动学习、积极与商家沟通，了解商家痛点、解决商家日常运营问题；\n5、根据商家运营策略和销售规划有针对性地配合平台政策、项目玩法来提升商家销售。",
+     "requirements": [
+      "本科及以上学历在读，电子商务等相关专业优先；",
+      "聪明、学习能力强、有独立解决问题的能力；",
+      "关注自媒体KOL，对内容电商有一定了解；",
+      "能够支持实习6个月以上。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "菲律宾3C行业商家运营支持实习生 - TikTok Shop - 字节跳动",
+    "error": null,
+    "tokens": 1571
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7668648217572182325/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。我们的工作内容包括大规模推荐算法的优化、复杂约束的优化问题的解决、多模态大模型的落地，并着力研究下一代AI Search和Chatbot的核心研发技术，包括不限于Multi-Agent、Agentic RL、Harness、Loop Engineering，探索强化学习在大模型时代的新范式。在这里，你可以深入钻研机器学习算法的改进和优化，探索前沿的技术；可以感受不同文化的碰撞，激发认知；可以通过对产品和内容生态的深度分析，影响产品未来的发展方向。 1、负责国际化短视频中图文场景的算法工作，共同搭建业界领先的推荐系统，为用户提供一流的产品体验； 2、深度结合机器学习技术和各场景业务（内容消费，社交，推送，关注等），优化模型和策略，持续提升推荐效果； 3、应用先进的机器学习技术解决各种在线/离线，大数据量/小数据量，长期/短期信号等不同场景遇到的各种挑战，包括标签缺失，反馈周期长，收敛速度慢，信号相关性弱等； 4、和产品以及运营团队紧密合作，对用户、作者的行为做深入的理解和分析，制定针对性的算法策略促进生态良性发展。",
+     "requirements": [
+      "2027届获得硕士及以上学位，计算机相关专业；",
+      "具备优秀的编码能力，扎实的数据结构和算法功底；",
+      "优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；",
+      "对技术有热情，有良好的沟通表达能力和团队精神；",
+      "熟悉机器学习、自然语言处理、数据挖掘中一项或多项，对推荐系统、计算广告、搜索引擎相关领域有经验者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法 - 字节跳动",
+    "error": null,
+    "tokens": 1815
+   },
+   {
+    "url": "https://jobs.bytedance.com/campus/position/7628894203847117109/detail",
+    "ok": true,
+    "extraction": {
+     "company": "字节跳动",
+     "title": "抖音多业务场景的大模型训练与应用-抖音AI",
+     "job_type": "intern",
+     "cities": [
+      "北京"
+     ],
+     "degree": "phd",
+     "grad_years": null,
+     "deadline": null,
+     "description": "团队介绍：抖音AI团队主要负责抖音项目以及团队内的AI落地相关基础建设工作。我们的职责是用前沿的AI技术去赋能抖音应用以及抖音团队。团队主要负责抖音AI基础建设，包括但不限于模型训练、Agent相关的工程链路开发、通用Agent工具抽象以及AI Native的各类产品开发工作。课题介绍：抖音研发团队，负责抖音短视频、直播、中长视频、搜索、图文、音乐、社交通讯、医疗等业务技术开发，以及字节跳动旗下产品的客服平台、业务安全、用户增长、用户体验、抖音账号、AI技术研究与赋能等中台团队的研发工作。本次课题共涉及5个方向：1、用户体验：抖音场景下的端侧大模型架构与推理加速体系研究；2、抖音直播：迭代3D生成大模型，优化数据、编码和模型架构，提升3D资产生成效率和品质；3、汽水音乐：聚焦音乐生成大模型的核心算法研究与优化，旨在攻克上述技术瓶颈，提升AI音乐创作的质量、可控性与创新性，赋能短视频配乐、虚拟偶像等多元应用场景；4、AI技术研究与赋能：随着大模型在代码生成与软件开发中的应用不断深化，构建端到端AI Coding模型已成为提升研发效率的关键方向。本课题聚焦从数据构建、模型训练（SFT/RL）、到推理部署的全链路优化，探索从需求理解，代码生成与修复，与功能上线的一体化建模方法。重点解决领域知识注入、大规模SFT训练、Agentic RL等问题，推动AI在抖音等真实业务研发场景中的规模化落地；5、小荷健康：围绕问诊、工具调用、科普与病例分析，提升医疗大模型任务规划与推理能力，保证结果准确稳定可用。",
+     "requirements": [
+      "2027届及以后毕业，博士在读，计算机、软件工程、人工智能等相关专业背景",
+      "优秀的问题分析与解决能力，能够深入解决大模型训练及应用中的复杂问题",
+      "具备数据构建、指令微调及模型开发经验",
+      "熟悉大模型相关技术，掌握相关训练推理框架，对大模型预训练、指令微调、Agent训练，RL等方向有深入研究和实践",
+      "加分项：熟悉代码领域，熟悉Agent训练和Agentic RL训练，熟悉MoE模型训练者优先",
+      "加分项：以第一作者在ICML、ICLR、NeurIPS、ACL、ICSE、FSE等顶级学术会议发表过高影响力研究成果者优先",
+      "加分项：在ACM/ICPC、NOI/IOI、Kaggle等编程或AI竞赛中获奖者优先",
+      "加分项：主导或参与过具有广泛影响力的AI开源或闭源项目者优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "【实习】抖音多业务场景的大模型训练与应用-抖音AI - 字节跳动",
+    "error": null,
+    "tokens": 2658
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://jobs.bytedance.com/campus",
+   "list_url": "https://jobs.bytedance.com/campus/position",
+   "detail_pattern": "^https://jobs\\.bytedance\\.com/campus/position/\\d+/detail$",
+   "item_sig": "div.listItems__1q9i5>a",
+   "item_kind": "link",
+   "learned_from": 5,
+   "click_on": "card"
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 9502,
+  "seconds": 74.1,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://join.qq.com/",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://join.qq.com/post_detail.html?postid=1282707398326592512",
+   "https://join.qq.com/post_detail.html?postid=1282707395466077184",
+   "https://join.qq.com/post_detail.html?postid=1282707395466077185",
+   "https://join.qq.com/post_detail.html?postid=1282707395466077186",
+   "https://join.qq.com/post_detail.html?postid=1283126460798018560"
+  ],
+  "postings": [
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707398326592512",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "AI全栈工程师",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责产品业务系统的全栈开发，涵盖前端交互、后端服务、数据存储等，参与需求分析、架构设计、开发交付与迭代优化；\n2、构建基于大模型的全链路应用系统，包括AI能力接入、Agent架构设计、RAG系统搭建、业务知识库建设等，实现端到端的AI应用落地；\n3、跟踪AI与全栈技术的前沿发展，关注行业前沿动态，并结合业务场景进行落地实践。",
+     "requirements": [
+      "熟练掌握主流前后端技术栈，具备扎实的计算机基础知识和全栈工程能力，能够完成需求分析、方案设计、开发交付及迭代优化的完整流程；",
+      "熟练使用 AI 编程工具，能通过 AI 完成业务开发与应用搭建；",
+      "了解大模型基本原理与推理部署方式，熟悉RAG技术、Agent原理（包括 Tool Use、Planning、Memory 等），有相关实践经验；",
+      "具备系统设计能力，了解分布式系统、微服务架构、消息队列、缓存等后端核心技术；",
+      "对 AI 前沿技术有浓厚兴趣，愿意主动探索AI在业务场景的创新应用；",
+      "具备良好的沟通协作与问题解决能力，有较强的责任心，能高效配合团队完成项目交付。",
+      "有全栈项目经验（如独立开发过 Web 应用 / SaaS 产品 / AI 应用平台等）；",
+      "具备模型算法调优经验、个人项目、开源项目或成熟业务系统开发经验者优先；",
+      "有RAG、主流Agent框架（如LangGraph / AutoGen 等）使用经验；",
+      "有复杂Agent构建经验，能够系统性评估质量、持续改进效果、优化应用性能/成本；",
+      "参与过开源项目或有技术博客、技术作品；",
+      "在技术竞赛、开源社区中有突出表现。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1569
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707395466077184",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "Agent开发工程师",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责智能Agent系统的架构设计与开发，包括多Agent协作框架、任务规划与调度、工具调用与执行引擎等核心模块建设；\n2、设计并实现Agent的记忆系统、推理链路和决策机制，提升Agent在复杂业务场景下的自主性与可靠性；\n3、搭建Agent应用的评测与质量保障体系，建立系统性的效果评估、持续优化与性能、成本管控机制；\n4、跟踪Agent技术前沿发展，结合业务需求进行技术预研与落地实践。",
+     "requirements": [
+      "熟练掌握至少一门主流编程语言（Python/TypeScript/Go 等），具备扎实的数据结构与算法基础，代码质量意识强；",
+      "深入理解Agent原理与架构，包括 Planning、Memory、Tool Use、Reflection等核心机制；",
+      "熟悉主流Agent开发框架（如 LangGraph、AutoGen、CrewAI、MetaGPT 等），有实际搭建经验；",
+      "了解大模型基本原理，熟悉Prompt Engineering技巧，能设计高质量的系统提示词与工具描述；",
+      "对AI Agent技术有强烈兴趣，关注行业动态，具备独立调研与技术选型能力；",
+      "具备良好的系统思维和问题解决能力，能在复杂场景中设计可靠的Agent方案。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1410
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707395466077185",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "AI应用工程师",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责AI应用产品的开发与交付，将大模型能力转化为面向用户的产品功能，参与需求分析、方案设计、开发实现与持续迭代；\n2、构建基于大模型的业务应用，包括智能对话、内容生成、智能推荐、知识问答等场景，通过AI技术创造业务价值；\n3、关注用户体验与产品质量，建立AI应用的效果评估与反馈优化闭环，持续提升应用表现。",
+     "requirements": [
+      "熟练掌握主流开发技术栈，具备良好的软件工程能力，能完成应用系统的开发与交付；",
+      "熟练使用AI编程工具，能通过AI提升开发效率与代码质量；",
+      "了解大模型基本原理，熟悉主流模型API的使用，有调用与集成经验；",
+      "了解RAG技术原理，包括文档解析、分块策略、向量化、检索排序等关键环节；",
+      "具备产品思维，能从用户视角思考问题，平衡技术方案与用户体验；",
+      "具备良好的沟通协作能力和学习能力，对AI应用方向有热情，愿意持续探索新技术。",
+      "加分项：有AI应用项目经验；",
+      "加分项：有RAG系统建设经验，熟悉向量数据库的使用与调优；",
+      "加分项：对产品设计有一定理解，有独立产品或作品上线经验；",
+      "加分项：参与过技术竞赛、开源项目或有技术内容输出（博客/视频等）。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1373
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707395466077186",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "AI算法工程",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、深入理解业务场景与数据特征，设计并优化 AI 算法方案（如模型微调、检索增强、多模态融合等），将算法能力转化为可落地的业务效果；2、负责算法从实验到生产的全链路工程化，包括数据预处理、模型训练与评估、推理服务部署、在线效果监控与持续迭代；3、在工程实践中持续改进算法效果，通过Prompt优化、模型路由、召回策略、精排等工程手段提升AI应用的准确性、稳定性和效率；4、跟踪大模型与深度学习前沿技术（如RAG、Agent、多模态等），结合业务痛点推进技术预研与创新应用。",
+     "requirements": [
+      "扎实的机器学习与深度学习基础，熟悉Transformer架构、预训练与微调范式，具备算法方案设计能力；",
+      "熟练掌握Python及PyTorch等深度学习框架，有实际的模型训练、实验与调优经验；",
+      "了解大模型应用工程化技术，如模型服务部署、向量检索、RAG Pipeline等，有相关实践；",
+      "具备较强的工程落地意识，能从数据质量、推理延迟、成本效率等维度系统性评估和优化AI系统；",
+      "对AI技术有深度好奇心，既能钻入算法细节，也能跳出技术看业务价值，乐于将前沿成果转化为实际产品；",
+      "具备良好的沟通协作与问题拆解能力，能理解业务需求并将其翻译为可执行的技术方案。",
+      "有大模型预训练或微调经验（如 LoRA/QLoRA/Full Fine-tune），熟悉分布式训练（DeepSpeed/FSDP/Megatron）；",
+      "有模型推理优化经验（如 vLLM、TensorRT-LLM、量化部署等），了解Serving系统设计；",
+      "在 NLP/CV/多模态/RL等方向有研究，发表过顶会/顶刊论文。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1589
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1283126460798018560",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "技术研究-高性能计算方向",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "包含GPU、网络、大模型框架等细分方向。\n1、针对业务需求，解决算力瓶颈、通信延迟、分布式系统扩展性等问题；\n2、协同算法、硬件及运维团队，构建高效、稳定的计算基础设施。\n1）GPU方向：研究GPU集群的调度策略，优化资源利用率。探索混合精度计算、模型量化等GPU加速技术；\n2）网络方向：设计低延迟、高吞吐的分布式网络架构（如InfiniBand/RoCE/DPU）。优化MPI、NCCL等通信库性能，解决大规模集群中的网络拥塞问题；\n3）大模型工程框架方向：开发或优化大模型训练框架（如PyTorch/TensorFlow/DeepSpeed/Megatron-LM），设计分布式训练策略（模型并行、流水线并行、混合并行），提升千亿级参数模型的训练效率。研究训练加速技术（梯度压缩、显存优化、动态计算图调度）。",
+     "requirements": [
+      "扎实的计算机体系结构基础，熟悉并行计算、数据密集型系统设计；",
+      "良好的数学基础（线性代数、数值分析、算法复杂度优化）。",
+      "加分项或注意事项",
+      "有TensorRT/Triton Inference Server等推理框架经验者优先；",
+      "深入理解TCP/IP、RDMA协议栈，熟悉DPDK/SPDK开发、有超算中心或云计算网络调优经验者优先；",
+      "熟悉Transformer架构及主流大模型训练流程。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1458
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://join.qq.com/",
+   "list_url": "https://join.qq.com/post.html",
+   "detail_pattern": "^https://join\\.qq\\.com/post_detail\\.html\\?postid=\\d+$",
+   "item_sig": "ul.post_list>li.post_box",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title"
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 7399,
+  "seconds": 53.9,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://zhaopin.meituan.com/web/campus",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697320043&highlightType=campus",
+   "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697280304&highlightType=campus",
+   "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4694982338&highlightType=campus",
+   "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697309845&highlightType=campus",
+   "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697324893&highlightType=campus"
+  ],
+  "postings": [
+   {
+    "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697320043&highlightType=campus",
+    "ok": true,
+    "extraction": {
+     "company": "美团",
+     "title": "AI全栈工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "成都",
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 参与 AI 应用的全栈开发：负责 AI 产品功能的前端界面（Web/小程序）与后端服务的设计与实现，保障高可用与用户体验；\n2. 大模型能力工程化：参与LLM 应用架构设计与开发，包括 Prompt 模板工程、RAG检索管线搭建、Agent 工作流编排等；\n3. 模型效果调优与评估：参与模型输出的质量评估，分析 Bad Case，优化提示词策略与检索链路，提升 AI 回答的准确率与可用性；\n4. AI 工程基础设施建设：参与模型服务化部署、推理性能优化、流式响应设计，构建高效稳定的 AI 应用底座；\n5. 技术探索与落地：跟踪前沿AI 技术动态，参与从 0 到 1 的 AI 功能创新验证。",
+     "requirements": [
+      "本科及以上学历，计算机科学、软件工程或相关专业；",
+      "扎实的编程基础：熟练掌握至少一门编程语言（Python / Java / TypeScript / Go 等），具备良好的代码习惯；",
+      "基本功扎实：了解前端框架（React / Vue 等）或后端框架（Spring / Django / Express 等）之一，具备完整 Web 项目开发经验；",
+      "AI 素养与好奇心：熟悉大模型基本原理与应用范式，有 ChatGPT / Claude 等工具的深度使用经验，理解 Prompt Engineering 基本技巧；",
+      "学习与解决问题能力：对新技术保持敏感，能快速学习并应用 AI 领域新知识，具备良好的逻辑思维与沟通协作能力。",
+      "有独立完成AI应用（Bot/Agent/自动化工作流）从0到1上线的经历者优先"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "职位详情 | 美团招聘",
+    "error": null,
+    "tokens": 1573
+   },
+   {
+    "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697280304&highlightType=campus",
+    "ok": true,
+    "extraction": {
+     "company": "美团",
+     "title": "AI后端开发工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "成都"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 负责各类后台服务和业务系统的需求分析、系统设计、开发实现；\n2. 参与后端模块、数据平台、基础服务等的开发工作，探索大模型能力（如LLM API调用、RAG检索增强、AI Agent编排等）在业务系统中的集成与落地；\n3. 分析并优化业务流程，参与系统长期架构设计与规划，探索合理、可扩展的系统模型，通过自动化及AI辅助手段提升研发效率，提升需求迭代速度与系统能力；\n4. 保证系统稳定性，提升系统的容灾、降级及应急能力，协同QA保证高质量开发交付，优化系统性能、及时排查线上故障，保证系统稳定；\n5. 积极主动协调相关团队完成项目，促进团队合作，积极影响其它成员。",
+     "requirements": [
+      "本科及以上学历；",
+      "掌握一种以上的开发语言，包括但不限于Java、C、C++、Python、Golang等，了解MySQL等基本使用，熟练使用SQL语句，会常用的shell命令；",
+      "具有扎实的数据结构、操作系统、数据库、算法、网络等计算机基础知识；",
+      "了解大语言模型（LLM）的基本原理与能力边界，有使用主流大模型API（如GPT、Claude、Llama等）或AI编程工具（如Cursor、Copilot等）进行开发的经验；",
+      "优秀的学习能力和自驱力，对新技术有强烈的求知精神，能深入代码研究，能通过英文论文等第一手资料了解业界新技术；",
+      "优秀的逻辑思维能力，善于从复杂系统表象中分析问题，具有较强的解决问题能力；",
+      "善于交流，有良好的团队合作精神和协调沟通能力。",
+      "具备以下经验者优先：有参与各级计算机竞赛并获奖经历；有原创的技术博客或开源项目；有大模型应用开发经验，如使用LangChain/LlamaIndex等框架构建RAG系统、开发AI Agent应用等。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "职位详情 | 美团招聘",
+    "error": null,
+    "tokens": 1738
+   },
+   {
+    "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4694982338&highlightType=campus",
+    "ok": true,
+    "extraction": {
+     "company": "美团",
+     "title": "智能商业分析师（BA/DS）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 参与业务规划、策略制定、经营分析，为复杂的商业问题设计解决方案；\n2. 使用一流的数据分析工具和技能，洞察商业规律、用户需求，为业务出谋划策；\n3. 参与建设业界一流水平的公司级实验中台，为重大实验决策提供科学方案支撑（数据科学方向）；\n4. 探索大模型在商业分析场景的应用，如利用LLM辅助行业研究、自动化报告生成、智能数据洞察、自然语言数据查询等。",
+     "requirements": [
+      "本科及以上学历，数学、统计、计算机、工科、商科等相关专业背景更佳；",
+      "聪明严谨、积极有韧性，乐于面对挑战、具备优秀的分析能力；",
+      "具备充分的好奇心，有钻研的精神，喜欢从数据中发现问题、分析规律更佳；对商业运作模式和企业经营感兴趣；",
+      "数据科学（DS方向）具备计算机背景或经济学和理工科双学位专业背景更佳；",
+      "了解大语言模型的基本能力，对AI赋能商业分析有探索兴趣，有使用AI工具辅助数据分析或报告撰写的经验者优先。",
+      "有使用AI工具辅助商业研究的实践经验，如利用大模型进行行业报告生成、数据可视化、用户调研分析等；",
+      "了解Text-to-SQL、自然语言数据分析等AI+数据分析前沿方向；",
+      "了解主流 Agent 开发框架（如 LangChain、Dify 等），有将 Agent 应用于数据分析或商业研究场景的经验。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "职位详情 | 美团招聘",
+    "error": null,
+    "tokens": 1557
+   },
+   {
+    "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697309845&highlightType=campus",
+    "ok": true,
+    "extraction": {
+     "company": "美团",
+     "title": "AI产品经理岗",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "成都",
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "1. 迎接多样化的产品研发和运营实战的挑战，产品岗位类型包含功能产品、策略产品、数据产品、工具产品、硬件产品等，覆盖AI驱动产品创新、大模型应用落地等前沿方向；\n2. 从复杂的业务场景/数据中挖掘用户痛点和本质需求，探索AI技术在产品中的应用机会，以结果为导向，推动产品的优化和发展；\n3. 与AI算法团队紧密协作，理解大模型能力边界，将AI技术转化为可落地的产品功能，推动产品智能化升级。",
+     "requirements": [
+      "本科及以上学历；",
+      "有强烈的好奇心和进取心，突出的学习能力；",
+      "熟悉互联网产品和技术的主流发展动态，有产品经验或能证明这方面的潜力；",
+      "对AI感兴趣、有热情，了解大语言模型（如GPT、Claude等）的基本原理与能力边界，了解主流AI产品形态（对话式产品、Copilot模式、Agent产品、多模态交互），有使用大模型产品或AI工具进行产品设计的经验者优先；",
+      "具备AI产品思维，能够识别哪些场景适合AI赋能，理解AI产品的评估指标（如准确率、用户满意度、幻觉率等）者优先。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "职位详情 | 美团招聘",
+    "error": null,
+    "tokens": 1434
+   },
+   {
+    "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4697324893&highlightType=campus",
+    "ok": true,
+    "extraction": {
+     "company": "美团",
+     "title": "AI产品运营岗",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "科威特城",
+      "上海",
+      "深圳"
+     ],
+     "degree": "bachelor",
+     "grad_years": null,
+     "deadline": null,
+     "description": "【岗位职责】\n在这里你有机会参与美团的各类运营岗位，可以全方位感受运营的魅力！如果你对以下任意一个方向感兴趣，欢迎网申这个岗位。\n1. 用户运营：以用户为中心，制定运营策略与运营目标，做好全过程的项目推进与执行落地，持续增加用户洞察、为用户创造更多价值。\n2. 商家及供给运营：以商家/骑手/司机/供应商为运营主体，运用科学合理的方式制定策略，实现业务渗透、规模增长、结构优化等。\n3. 内容运营：以内容/信息/数据的生产、消费、业务应用为核心，开展UGC、PGC、新媒体运营，搭建良性生产循环。\n4. 工具系统运营：围绕内部用户，通过数据分析、系统开发和使用、规则流程制定等方式推动各方效率提升。\n5. 体验运营：为体验问题定位、分析、解决、评估提供全流程支持，推动服务工具的效率和体验提升。\n其中部分境外岗位面向2025年6月至2027年10月毕业的全球毕业生，如遇系统投递问题，请前往Keeta Careers英文招聘官网投递。",
+     "requirements": [
+      "本科及以上学历；",
+      "对用户侧信息有充分的敏感度；",
+      "喜欢O2O或B2C行业，善于思考富有创意；",
+      "强烈的目标导向和分解、落地的能力，强大的执行力；",
+      "良好的团队合作意识、能有效组织和协调跨职能、跨部门资源；",
+      "了解AI工具（如大模型对话助手、AI内容生成工具等）的基本使用，对AI赋能运营提效有好奇心和学习意愿。愿意探索AI工具在运营场景的应用，如利用大模型辅助内容生成、用户洞察分析、运营策略优化等，推动运营效率提升。",
+      "有以下经验者优先：熟练使用SQL、Python；",
+      "有以下经验者优先：有使用AI工具进行运营工作的经验，如利用大模型辅助文案撰写、数据分析、智能客服等；",
+      "有以下经验者优先：了解主流 Agent 开发框架（如 LangChain、Dify 等），有使用AI工具提升运营效率的实际案例。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "职位详情 | 美团招聘",
+    "error": null,
+    "tokens": 1832
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://zhaopin.meituan.com/web/campus",
+   "list_url": "https://zhaopin.meituan.com/web/campus",
+   "detail_pattern": "^https://zhaopin\\.meituan\\.com/web/position/detail\\?jobUnionId=\\d+\\&highlightType=campus$",
+   "item_sig": "div.postion_list_wrapper>div.position_list_item.cursor_pointer",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title"
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 8134,
+  "seconds": 42.4,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://campus.jd.com/",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://campus.jd.com/#/details?id=9475",
+   "https://campus.jd.com/#/details?id=9473",
+   "https://campus.jd.com/#/details?id=9468",
+   "https://campus.jd.com/#/details?id=9460",
+   "https://campus.jd.com/#/details?id=9459"
+  ],
+  "postings": [
+   {
+    "url": "https://campus.jd.com/#/details?id=9475",
+    "ok": true,
+    "extraction": {
+     "company": "京东健康",
+     "title": "医师（正骨方向）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "天津",
+      "太原"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2026,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.疾病诊断与评估：通过问诊、触诊、影像及相关检查，准确判断患者脊柱、关节等问题，形成诊断结论；\n2.制定并实施诊疗方案：辨证施治，运用传统中医正骨手法及中医疗法，制定诊疗方案，治疗痛症问题；\n3.规范医疗文书书写：正确书写病历、处方等医疗文件，确保门诊病历符合临床质量控制管理要求；\n4.落实医疗规章制度：认真执行各项规章制度和诊疗操作规范，严防差错事故，保障医疗安全；",
+     "requirements": [
+      "2026年10月1日至2027年9月30日期间毕业，硕士及以上学历，针灸推拿、中医骨伤、中医相关专业方向（毕业后需持有中医执业医师资格证）",
+      "掌握中医传统正骨手法，中医理论扎实",
+      "较强的服务意识和亲和力，良好的沟通协调能力和团队协作能力"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "京东校招",
+    "error": null,
+    "tokens": 1128
+   },
+   {
+    "url": "https://campus.jd.com/#/details?id=9473",
+    "ok": true,
+    "extraction": {
+     "company": "京东健康",
+     "title": "医师（正骨方向）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "天津",
+      "太原"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2026,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.疾病诊断与评估：通过问诊、触诊、影像及相关检查，准确判断患者脊柱、关节等问题，形成诊断结论；\n2.制定并实施诊疗方案：辨证施治，运用传统中医正骨手法及中医疗法，制定诊疗方案，治疗痛症问题；\n3.规范医疗文书书写：正确书写病历、处方等医疗文件，确保门诊病历符合临床质量控制管理要求；\n4.落实医疗规章制度：认真执行各项规章制度和诊疗操作规范，严防差错事故，保障医疗安全；",
+     "requirements": [
+      "2026年10月1日至2027年9月30日期间毕业，硕士及以上学历，针灸推拿、中医骨伤、中医相关专业方向（毕业后需持有中医执业医师资格证）",
+      "掌握中医传统正骨手法，中医理论扎实",
+      "较强的服务意识和亲和力，良好的沟通协调能力和团队协作能力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "京东校招",
+    "error": null,
+    "tokens": 1128
+   },
+   {
+    "url": "https://campus.jd.com/#/details?id=9468",
+    "ok": true,
+    "extraction": {
+     "company": "京东健康",
+     "title": "医师（正骨方向）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "天津",
+      "太原"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2026,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.疾病诊断与评估：通过问诊、触诊、影像及相关检查，准确判断患者脊柱、关节等问题，形成诊断结论；\n2.制定并实施诊疗方案：辨证施治，运用传统中医正骨手法及中医疗法，制定诊疗方案，治疗痛症问题；\n3.规范医疗文书书写：正确书写病历、处方等医疗文件，确保门诊病历符合临床质量控制管理要求；\n4.落实医疗规章制度：认真执行各项规章制度和诊疗操作规范，严防差错事故，保障医疗安全；",
+     "requirements": [
+      "2026年10月1日至2027年9月30日期间毕业，硕士及以上学历，针灸推拿、中医骨伤、中医相关专业方向（毕业后需持有中医执业医师资格证）；",
+      "掌握中医传统正骨手法，中医理论扎实；",
+      "较强的服务意识和亲和力，良好的沟通协调能力和团队协作能力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "京东校招",
+    "error": null,
+    "tokens": 1129
+   },
+   {
+    "url": "https://campus.jd.com/#/details?id=9460",
+    "ok": true,
+    "extraction": {
+     "company": "京东",
+     "title": "医师（正骨方向）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "天津",
+      "太原"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2026,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.疾病诊断与评估：通过问诊、触诊、影像及相关检查，准确判断患者脊柱、关节等问题，形成诊断结论；\n2.制定并实施诊疗方案：辨证施治，运用传统中医正骨手法及中医疗法，制定诊疗方案，治疗痛症问题；\n3.规范医疗文书书写：正确书写病历、处方等医疗文件，确保门诊病历符合临床质量控制管理要求；\n4.落实医疗规章制度：认真执行各项规章制度和诊疗操作规范，严防差错事故，保障医疗安全；",
+     "requirements": [
+      "2026年10月1日至2027年9月30日期间毕业，硕士及以上学历，针灸推拿、中医骨伤、中医相关专业方向（毕业后需持有中医执业医师资格证）",
+      "掌握中医传统正骨手法，中医理论扎实",
+      "较强的服务意识和亲和力，良好的沟通协调能力和团队协作能力"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "京东校招",
+    "error": null,
+    "tokens": 1127
+   },
+   {
+    "url": "https://campus.jd.com/#/details?id=9459",
+    "ok": true,
+    "extraction": {
+     "company": "京东健康",
+     "title": "医师（正骨方向）",
+     "job_type": "fulltime",
+     "cities": [
+      "北京",
+      "上海",
+      "天津",
+      "太原"
+     ],
+     "degree": "master",
+     "grad_years": [
+      2026,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.疾病诊断与评估：通过问诊、触诊、影像及相关检查，准确判断患者脊柱、关节等问题，形成诊断结论；\n2.制定并实施诊疗方案：辨证施治，运用传统中医正骨手法及中医疗法，制定诊疗方案，治疗痛症问题；\n3.规范医疗文书书写：正确书写病历、处方等医疗文件，确保门诊病历符合临床质量控制管理要求；\n4.落实医疗规章制度：认真执行各项规章制度和诊疗操作规范，严防差错事故，保障医疗安全；",
+     "requirements": [
+      "2026年10月1日至2027年9月30日期间毕业，硕士及以上学历，针灸推拿、中医骨伤、中医相关专业方向（毕业后需持有中医执业医师资格证）；",
+      "掌握中医传统正骨手法，中医理论扎实；",
+      "较强的服务意识和亲和力，良好的沟通协调能力和团队协作能力。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "京东校招",
+    "error": null,
+    "tokens": 1129
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://campus.jd.com/",
+   "list_url": "https://campus.jd.com/#/jobs",
+   "detail_pattern": "^https://campus\\.jd\\.com/\\#/details\\?id=\\d+$",
+   "item_sig": "div.positionList___3Sh7f>div",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title"
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 5641,
+  "seconds": 45.5,
+  "valid_count": 5
+ },
+ {
+  "seed": "https://talent.baidu.com/jobs/list",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "page loaded, then blanked itself (bot detection)",
+  "found": [],
+  "postings": [],
+  "agent": null,
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 11.5,
+  "valid_count": 0
+ },
+ {
+  "seed": "https://hr.xiaomi.com/campus",
+  "mode": "recipe",
+  "status": "ok",
+  "summary": "",
+  "found": [
+   "https://xiaomi.jobs.f.mioffice.cn/campus/position/7701601407622875418/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/campus/position/7699101736816036138/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594040734402858/detail",
+   "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670935284204374335/detail"
+  ],
+  "postings": [
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7701601407622875418/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "国际视觉设计师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1、负责新品发布海报、新媒体图文、营销活动、线下物料等市场视觉设计，保障画面贴合品牌风格与营销场景。2、配合市场各类推广活动，高效完成设计输出、修改交付，支撑品牌传播与活动落地。3、维护品牌视觉规范，整理设计素材资源，保障品牌视觉统一。4、紧跟行业设计趋势，优化创意方案，持续提升市场物料视觉质感与传播效果。",
+     "requirements": [
+      "学历：本科及以上学历，设计类相关专业优先，优秀非科班可投。",
+      "技能：熟练使用PS、AI，具备扎实的版式、色彩功底，拥有良好的商业审美。",
+      "能力：有基础创意思维，能独立完成营销、品牌类视觉设计，有完整作品集优先。",
+      "素质：热爱设计、学习能力强，沟通顺畅、责任心强，能适配市场工作节奏。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "国际视觉设计师 - 小米校园招聘",
+    "error": null,
+    "tokens": 1088
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7699101736816036138/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "技术支持工程师",
+     "job_type": "fulltime",
+     "cities": [
+      "北京"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "岗位描述：\n1、产品在服务端产生的质量问题预警及推进改善；\n2、参与编写产品技术知识与文档，参与一线服务人员技能培训，保障一线人员技术服务能力；\n3、服务工治具的创新及优化，提高服务人员解决问题能力；\n4、负责项目功能测试、外观标准、BOM组合方案、故障代码等资料撰写与运营；\n5、负责服务不良物料分析、产品类技术升级鉴定，协助处理解决紧急突发事件。",
+     "requirements": [
+      "对技术问题及科技类产品功能特性有兴趣，具备基础问题的拆解判断及分析能力；",
+      "良好的逻辑思维能力，良好的文字语言分析和理解能力；",
+      "熟悉Excel报表及PPT的制作；",
+      "对行业动态敏感，具备良好的职业素养与职业道德，敬业诚信、严谨务实；",
+      "拥有良好的跨部门沟通能力与积极学习的心态，工作耐心、细致；",
+      "本科及以上学历，计算机系统架构、数据分析等相关专业优先。",
+      "加分项：对手机/电视/笔记本/大家电/小家电/智能设备等任一产品线有深入了解，熟悉行业发展及技术特性、产品特性者优先；",
+      "加分项：擅长数据分析，有十万级或以上数据分析项目经验者优先；",
+      "加分项：有科技媒体内容运营、专栏撰写经验，或有长期更新维护技术类 博客/公众号/视频号经验者优先；"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.95
+    },
+    "title": "技术支持工程师 - 小米校园招聘",
+    "error": null,
+    "tokens": 1289
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594040734402858/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "商务计划-local",
+     "job_type": "fulltime",
+     "cities": [
+      "香港"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；\n5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。",
+     "requirements": [
+      "本科及以上学历；",
+      "认真目标感强，有耐力，较强的学习能力和自驱力；",
+      "具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。",
+      "粤语可作为工作语言."
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "商务计划-local - 小米校园招聘",
+    "error": null,
+    "tokens": 1016
+   },
+   {
+    "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670935284204374335/detail",
+    "ok": true,
+    "extraction": {
+     "company": "小米",
+     "title": "GTM运营专员-外派",
+     "job_type": "fulltime",
+     "cities": [
+      "开罗"
+     ],
+     "degree": "bachelor",
+     "grad_years": [
+      2027,
+      2027
+     ],
+     "deadline": null,
+     "description": "1. Support Market Strategy Planning:\n- Assist in developing GTM strategies and plans for mobile products based on market research and competitive analysis.\n-Identify target customer segments, key selling points, and market entry strategies.\n2. Support Product Launch Execution:\n- Coordinate new product launch activities, including timeline planning, resource allocation, and budget management.\n- Create and implement marketing materials (e.g., advertisements, sales toolkits).\n3. Assist with Data Analysis and Feedback:\n- Collect and analyze market data, sales data, and customer feedback to optimize GTM strategies.\n- Monitor market trends and promptly adjust marketing plans as needed.\n13. Other Assigned Tasks:\n- Complete tasks assigned by the mentor or supervisor as needed.",
+     "requirements": [
+      "1. Bachelor's degree or higher in Marketing, Business Administration, or a related field.",
+      "2. Proficiency in market analysis tools and data management methods.",
+      "3. Quick thinker with strong learning, analytical, and problem-solving skills.",
+      "4. Excellent communication and teamwork abilities, strong resilience, and the capability to handle a multi-tasking work environment.",
+      "5. Proficiency in English and Mandarin Chinese as working languages;",
+      "14. Enthusiastic about joining Xiaomi as a full-time employee after graduation."
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "GTM运营专员-外派 - 小米校园招聘",
+    "error": null,
+    "tokens": 1232
+   }
+  ],
+  "agent": null,
+  "recipe": {
+   "seed": "https://hr.xiaomi.com/campus",
+   "list_url": "https://hr.xiaomi.com/website/opportunities.html?project=%E6%A0%A1%E6%8B%9B",
+   "detail_pattern": "^https://xiaomi\\.jobs\\.f\\.mioffice\\.cn/campus/position/\\d+/detail$",
+   "item_sig": "div.job-title-row>a.job-title",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "title"
+  },
+  "nav_tokens": 0,
+  "extract_tokens": 4625,
+  "seconds": 87.7,
+  "valid_count": 4
+ }
+]

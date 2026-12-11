@@ -1,0 +1,16 @@
+{
+ "seed": "https://job.byd.com/",
+ "list_url": "https://job.byd.com/portal/pc/#/school/schoolPositionList?PCqS+zep8xbS+1I50C7P+rt50gpEX1ceP26yps5NwiQ=",
+ "detail_pattern": null,
+ "item_sig": "div.job-list>div.job-item",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "div.el-pagination>button.btn-next",
+  "total": 369
+ },
+ "template": null
+}

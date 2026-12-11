@@ -1,6 +1,6 @@
 import { useSession, type User } from './session'
 
-export const API_URL: string = import.meta.env.VITE_API_URL ?? 'http://localhost:8010/v1'
+export const API_URL: string = import.meta.env.VITE_API_URL || 'http://localhost:8010/v1'
 
 /** Server error shape (develop.md §5): { code, message, ...extra }. */
 export class ApiError extends Error {

@@ -1,0 +1,16 @@
+[
+ {
+  "seed": "https://talent.baidu.com/jobs/list",
+  "mode": "agent",
+  "status": "blocked",
+  "summary": "page loaded, then blanked itself (bot detection)",
+  "found": [],
+  "postings": [],
+  "agent": null,
+  "recipe": null,
+  "nav_tokens": 0,
+  "extract_tokens": 0,
+  "seconds": 11.1,
+  "valid_count": 0
+ }
+]

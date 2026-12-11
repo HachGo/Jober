@@ -1,0 +1,16 @@
+{
+ "seed": "https://jobs.mihoyo.com/#/campus",
+ "list_url": "https://jobs.mihoyo.com/#/campus/position",
+ "detail_pattern": "^https://jobs\\.mihoyo\\.com/\\#/campus/position/\\d+$",
+ "item_sig": "div.jobList>div.jobItem___B0Ggv",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.ant-pagination>li.ant-pagination-next",
+  "total": 211
+ },
+ "template": null
+}

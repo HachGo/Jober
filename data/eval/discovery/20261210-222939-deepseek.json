@@ -1,0 +1,241 @@
+[
+ {
+  "seed": "https://join.qq.com/",
+  "mode": "agent",
+  "status": "ok",
+  "summary": "From https://join.qq.com/ I clicked \"岗位投递\" to reach the job list (987 positions, campus/new-graduate). The cards have no hrefs but clicking them navigates to detail pages of the form https://join.qq.com/post_detail.html?postid=<id>. collect_jobs on the first 5 cards yielded 5 postings: AI全栈工程师, Agent开发工程师, AI应用工程师, AI算法工程, 技术研究-高性能计算方向. inspect_job on the first confirmed a single posting with title and requirements.",
+  "found": [
+   "https://join.qq.com/post_detail.html?postid=1282707398326592512",
+   "https://join.qq.com/post_detail.html?postid=1282707395466077184",
+   "https://join.qq.com/post_detail.html?postid=1282707395466077185",
+   "https://join.qq.com/post_detail.html?postid=1282707395466077186",
+   "https://join.qq.com/post_detail.html?postid=1283126460798018560"
+  ],
+  "postings": [
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707398326592512",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "AI全栈工程师",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责产品业务系统的全栈开发，涵盖前端交互、后端服务、数据存储等，参与需求分析、架构设计、开发交付与迭代优化；\n2、构建基于大模型的全链路应用系统，包括AI能力接入、Agent架构设计、RAG系统搭建、业务知识库建设等，实现端到端的AI应用落地；\n3、跟踪AI与全栈技术的前沿发展，关注行业前沿动态，并结合业务场景进行落地实践。",
+     "requirements": [
+      "熟练掌握主流前后端技术栈，具备扎实的计算机基础知识和全栈工程能力，能够完成需求分析、方案设计、开发交付及迭代优化的完整流程；",
+      "熟练使用 AI 编程工具，能通过 AI 完成业务开发与应用搭建；",
+      "了解大模型基本原理与推理部署方式，熟悉RAG技术、Agent原理（包括 Tool Use、Planning、Memory 等），有相关实践经验；",
+      "具备系统设计能力，了解分布式系统、微服务架构、消息队列、缓存等后端核心技术；",
+      "对 AI 前沿技术有浓厚兴趣，愿意主动探索AI在业务场景的创新应用；",
+      "具备良好的沟通协作与问题解决能力，有较强的责任心，能高效配合团队完成项目交付。",
+      "有全栈项目经验（如独立开发过 Web 应用 / SaaS 产品 / AI 应用平台等）；",
+      "具备模型算法调优经验、个人项目、开源项目或成熟业务系统开发经验者优先；",
+      "有RAG、主流Agent框架（如LangGraph / AutoGen 等）使用经验；",
+      "有复杂Agent构建经验，能够系统性评估质量、持续改进效果、优化应用性能/成本；",
+      "参与过开源项目或有技术博客、技术作品；",
+      "在技术竞赛、开源社区中有突出表现。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1569
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707395466077184",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "Agent开发工程师",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责智能Agent系统的架构设计与开发，包括多Agent协作框架、任务规划与调度、工具调用与执行引擎等核心模块建设；\n2、设计并实现Agent的记忆系统、推理链路和决策机制，提升Agent在复杂业务场景下的自主性与可靠性；\n3、搭建Agent应用的评测与质量保障体系，建立系统性的效果评估、持续优化与性能、成本管控机制；\n4、跟踪Agent技术前沿发展，结合业务需求进行技术预研与落地实践。",
+     "requirements": [
+      "熟练掌握至少一门主流编程语言（Python/TypeScript/Go 等），具备扎实的数据结构与算法基础，代码质量意识强；",
+      "深入理解Agent原理与架构，包括 Planning、Memory、Tool Use、Reflection等核心机制；",
+      "熟悉主流Agent开发框架（如 LangGraph、AutoGen、CrewAI、MetaGPT 等），有实际搭建经验；",
+      "了解大模型基本原理，熟悉Prompt Engineering技巧，能设计高质量的系统提示词与工具描述；",
+      "对AI Agent技术有强烈兴趣，关注行业动态，具备独立调研与技术选型能力；",
+      "具备良好的系统思维和问题解决能力，能在复杂场景中设计可靠的Agent方案。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1410
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707395466077185",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "AI应用工程师",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、负责AI应用产品的开发与交付，将大模型能力转化为面向用户的产品功能，参与需求分析、方案设计、开发实现与持续迭代；\n2、构建基于大模型的业务应用，包括智能对话、内容生成、智能推荐、知识问答等场景，通过AI技术创造业务价值；\n3、关注用户体验与产品质量，建立AI应用的效果评估与反馈优化闭环，持续提升应用表现。",
+     "requirements": [
+      "熟练掌握主流开发技术栈，具备良好的软件工程能力，能完成应用系统的开发与交付；",
+      "熟练使用AI编程工具，能通过AI提升开发效率与代码质量；",
+      "了解大模型基本原理，熟悉主流模型API的使用，有调用与集成经验；",
+      "了解RAG技术原理，包括文档解析、分块策略、向量化、检索排序等关键环节；",
+      "具备产品思维，能从用户视角思考问题，平衡技术方案与用户体验；",
+      "具备良好的沟通协作能力和学习能力，对AI应用方向有热情，愿意持续探索新技术。",
+      "加分项：有AI应用项目经验；",
+      "加分项：有RAG系统建设经验，熟悉向量数据库的使用与调优；",
+      "加分项：对产品设计有一定理解，有独立产品或作品上线经验；",
+      "加分项：参与过技术竞赛、开源项目或有技术内容输出（博客/视频等）。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1373
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1282707395466077186",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "AI算法工程",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "1、深入理解业务场景与数据特征，设计并优化 AI 算法方案（如模型微调、检索增强、多模态融合等），将算法能力转化为可落地的业务效果；\n2、负责算法从实验到生产的全链路工程化，包括数据预处理、模型训练与评估、推理服务部署、在线效果监控与持续迭代；\n3、在工程实践中持续改进算法效果，通过Prompt优化、模型路由、召回策略、精排等工程手段提升AI应用的准确性、稳定性和效率；\n4、跟踪大模型与深度学习前沿技术（如RAG、Agent、多模态等），结合业务痛点推进技术预研与创新应用。",
+     "requirements": [
+      "扎实的机器学习与深度学习基础，熟悉Transformer架构、预训练与微调范式，具备算法方案设计能力；",
+      "熟练掌握Python及PyTorch等深度学习框架，有实际的模型训练、实验与调优经验；",
+      "了解大模型应用工程化技术，如模型服务部署、向量检索、RAG Pipeline等，有相关实践；",
+      "具备较强的工程落地意识，能从数据质量、推理延迟、成本效率等维度系统性评估和优化AI系统；",
+      "对AI技术有深度好奇心，既能钻入算法细节，也能跳出技术看业务价值，乐于将前沿成果转化为实际产品；",
+      "具备良好的沟通协作与问题拆解能力，能理解业务需求并将其翻译为可执行的技术方案。",
+      "有大模型预训练或微调经验（如 LoRA/QLoRA/Full Fine-tune），熟悉分布式训练（DeepSpeed/FSDP/Megatron）；",
+      "有模型推理优化经验（如 vLLM、TensorRT-LLM、量化部署等），了解Serving系统设计；",
+      "在 NLP/CV/多模态/RL等方向有研究，发表过顶会/顶刊论文。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.85
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1595
+   },
+   {
+    "url": "https://join.qq.com/post_detail.html?postid=1283126460798018560",
+    "ok": true,
+    "extraction": {
+     "company": "腾讯",
+     "title": "技术研究-高性能计算方向",
+     "job_type": "fulltime",
+     "cities": [],
+     "degree": null,
+     "grad_years": null,
+     "deadline": null,
+     "description": "包含GPU、网络、大模型框架等细分方向。\n1、针对业务需求，解决算力瓶颈、通信延迟、分布式系统扩展性等问题；\n2、协同算法、硬件及运维团队，构建高效、稳定的计算基础设施。\n1）GPU方向：研究GPU集群的调度策略，优化资源利用率。探索混合精度计算、模型量化等GPU加速技术；\n2）网络方向：设计低延迟、高吞吐的分布式网络架构（如InfiniBand/RoCE/DPU）。优化MPI、NCCL等通信库性能，解决大规模集群中的网络拥塞问题；\n3）大模型工程框架方向：开发或优化大模型训练框架（如PyTorch/TensorFlow/DeepSpeed/Megatron-LM），设计分布式训练策略（模型并行、流水线并行、混合并行），提升千亿级参数模型的训练效率。研究训练加速技术（梯度压缩、显存优化、动态计算图调度）。",
+     "requirements": [
+      "扎实的计算机体系结构基础，熟悉并行计算、数据密集型系统设计；",
+      "良好的数学基础（线性代数、数值分析、算法复杂度优化）。",
+      "加分项或注意事项",
+      "有TensorRT/Triton Inference Server等推理框架经验者优先；",
+      "深入理解TCP/IP、RDMA协议栈，熟悉DPDK/SPDK开发、有超算中心或云计算网络调优经验者优先；",
+      "熟悉Transformer架构及主流大模型训练流程。"
+     ],
+     "apply_url": null,
+     "salary": null,
+     "confidence": 0.9
+    },
+    "title": "岗位详情 | 腾讯校招",
+    "error": null,
+    "tokens": 1457
+   }
+  ],
+  "agent": {
+   "steps": [
+    {
+     "n": 1,
+     "tool": "click",
+     "args": {
+      "element": 3
+     },
+     "thought": "The homepage is a landing page. \"岗位投递\" (job posting) is the most likely entry to the job list. Expect a list of positions, possibly with filters.",
+     "result": "RESULT: navigated\n\nURL: https://join.qq.com/post.html\nTITLE: 岗位投递 | 腾讯校招\n\nVISIBLE TEXT (1387 chars, first 2500):\n腾讯校园招聘\n3\n首页 青云招聘\n青云奖学金\n青云计划 岗位投递 招聘动态 了解腾讯 求职攻略 登录\n查看\n应聘项目\n应届毕业生\n2027校园招聘\n招聘范围\n实习生\n应届实习\n招聘范围\n日常实习\n招聘范围\n人才专项\n青云计划-应届生\n招聘范围\n青云计划-实习生\n招聘范围\n岗位类别\n青云课题\n大语言模型、NLP 多模态、视觉、语音 智能体、强化学习 搜索、推荐、模型应用 AI基础设施、系统与安全 AI数据、数据工程 其他\n技术\n软件开发类 技术运营类 安全技术类 测试与质量管理类 算法研究类 解决方案与服务类 硬件开发类\n产品\nAI产品经理培训生 游戏产品类 内容制作类 通用产品类 金融产品类 项目管理类\n设计\n游戏美术类 平面交互类\n市场\n战略投资类 市场营销类 公共关系类 销售拓展类\n职能\n财经分析类 人力资源类 法律与公共策略类 行政支持类\n工作城市\n中国\n深圳 北京 广州 上海 成都 武汉 中国香港 重庆 杭州 合肥 南京 西安 厦门 芜湖 韶关\n海外\n贝尔维尤 英国-远程 帕罗奥多 洛杉矶 阿姆斯特丹 法兰克福 首尔 东京 曼谷 吉隆坡 新加坡 伦敦 ",
+     "tokens": 2921,
+     "seconds": 4.0
+    },
+    {
+     "n": 2,
+     "tool": "collect_jobs",
+     "args": {
+      "elements": [
+       27,
+       28,
+       29,
+       30,
+       31
+      ]
+     },
+     "thought": "Cards [27]-[31] are individual postings without hrefs. collect_jobs should click each and capture the detail URL. If nothing happens, I'll try click_on='title' or network_data.",
+     "result": "Collected so far: 5 (target 5).\n- 'AI全栈工程师 | 技术 ｜ 应届毕业生 ｜CDG CSIG IEG PCG TEG WXG | 工' -> https://join.qq.com/post_detail.html?postid=1282707398326592512\n- 'Agent开发工程师 | 技术 ｜ 应届毕业生 ｜CDG CSIG IEG PCG TEG WXG ' -> https://join.qq.com/post_detail.html?postid=1282707395466077184\n- 'AI应用工程师 | 技术 ｜ 应届毕业生 ｜CSIG IEG PCG TEG WXG | 工作地点：' -> https://join.qq.com/post_detail.html?postid=1282707395466077185\n- 'AI算法工程 | 技术 ｜ 应届毕业生 ｜CSIG IEG PCG TEG WXG | 工作地点： ' -> https://join.qq.com/post_detail.html?postid=1282707395466077186\n- '技术研究-高性能计算方向 | 技术 ｜ 应届毕业生 ｜CDG CSIG PCG TEG WXG | ' -> https://join.qq.com/po",
+     "tokens": 4012,
+     "seconds": 14.5
+    },
+    {
+     "n": 3,
+     "tool": "inspect_job",
+     "args": {
+      "url": "https://join.qq.com/post_detail.html?postid=1282707398326592512"
+     },
+     "thought": "Verify the post_detail.html?postid= pattern opens a single posting with title and duties.",
+     "result": "LOOKS LIKE ONE JOB POSTING\ncompany='腾讯' title='AI全栈工程师' type=fulltime cities=[] deadline=None confidence=0.9\nrequirements: 12 items; page text 967 chars\n\nYOUR RECENT ACTIONS (oldest first):\n- click(\"element\": 3) -> RESULT: navigated\n- collect_jobs(\"elements\": [27, 28, 29, 30, 31]) -> Collected so far: 5 (target 5).\n- inspect_job(\"url\": \"https://join.qq.com/post_detail.html?postid=1282707398326592512\") -> LOOKS LIKE ONE JOB POSTING",
+     "tokens": 4481,
+     "seconds": 12.2
+    },
+    {
+     "n": 4,
+     "tool": "finish",
+     "args": {
+      "outcome": "ok",
+      "summary": "From https://join.qq.com/ I clicked \"岗位投递\" to reach the job list (987 positions, campus/new-graduate). The cards have no hrefs but clicking them navigates to detail pages of the form https://join.qq.com/post_detail.html?postid=<id>. collect_jobs on the first 5 cards yielded 5 postings: AI全栈工程师, Agent开发工程师, AI应用工程师, AI算法工程, 技术研究-高性能计算方向. inspect_job on the first confirmed a single posting with title and requirements."
+     },
+     "thought": "Collected 5 campus-recruiting (应届毕业生) postings from Tencent's join.qq.com job list; the post_detail.html?postid= pattern was verified as a single job posting.",
+     "result": "Finished.",
+     "tokens": 4875,
+     "seconds": 1.8
+    }
+   ],
+   "tokens": 16289,
+   "llm_calls": 4,
+   "stop_reason": "finished"
+  },
+  "recipe": {
+   "seed": "https://join.qq.com/",
+   "list_url": "https://join.qq.com/post.html",
+   "detail_pattern": "^https://join\\.qq\\.com/post_detail\\.html\\?postid=\\d+$",
+   "item_sig": "ul.post_list>li.post_box",
+   "item_kind": "click",
+   "learned_from": 5,
+   "click_on": "card"
+  },
+  "nav_tokens": 16289,
+  "extract_tokens": 7404,
+  "seconds": 65.8,
+  "valid_count": 5
+ }
+]

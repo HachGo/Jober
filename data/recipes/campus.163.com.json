@@ -1,0 +1,16 @@
+{
+ "seed": "https://campus.163.com/",
+ "list_url": "https://campus.163.com/app/job/position?id=103",
+ "detail_pattern": "^https://campus\\.\\d+\\.com/app/detail/index\\?id=\\d+\\&projectId=\\d+$",
+ "item_sig": "div.p-name>a.f-cp",
+ "item_kind": "click",
+ "learned_from": 4,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.ant-pagination>li.ant-pagination-next",
+  "total": null
+ },
+ "template": null
+}

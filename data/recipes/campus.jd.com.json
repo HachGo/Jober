@@ -1,0 +1,16 @@
+{
+ "seed": "https://campus.jd.com/",
+ "list_url": "https://campus.jd.com/#/jobs",
+ "detail_pattern": "^https://campus\\.jd\\.com/\\#/details\\?id=\\d+$",
+ "item_sig": "div.positionList___3Sh7f>div",
+ "item_kind": "click",
+ "learned_from": 5,
+ "click_on": "title",
+ "pager": {
+  "kind": "click",
+  "text": "下一页",
+  "sig": "ul.ant-pagination>li.ant-pagination-next",
+  "total": null
+ },
+ "template": null
+}
