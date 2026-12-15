@@ -39,12 +39,27 @@ class Settings(BaseSettings):
     browser_path: str | None = None  # a system Chrome; None = Playwright's bundled Chromium
     crawl_cap: int = 300  # most job pages read per source per crawl
 
+    # Browser origins allowed to call the API (CORS). The desktop app's webview origin
+    # (Tauri: http://tauri.localhost on Windows, tauri://localhost on macOS/Linux);
+    # set as JSON, e.g. JOBGET_CORS_ORIGINS='["http://tauri.localhost"]'.
+    cors_origins: list[str] = [
+        "http://tauri.localhost",
+        "https://tauri.localhost",
+        "tauri://localhost",
+    ]
+    # Added in local dev only: the Vite dev server (apps/desktop `pnpm dev`).
+    cors_dev_origins: list[str] = ["http://localhost:1420", "http://127.0.0.1:1420"]
+
     limits_file: Path = SERVER_DIR / "limits.yaml"
     terms_version: str = "2026-12-10"
 
     @property
     def is_dev(self) -> bool:
         return self.env == "local"
+
+    @property
+    def allowed_origins(self) -> list[str]:
+        return self.cors_origins + (self.cors_dev_origins if self.is_dev else [])
 
 
 @lru_cache

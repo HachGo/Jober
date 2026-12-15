@@ -1,0 +1,134 @@
+{
+  "_readme": "推广素材的唯一数据源。改这里，再运行 python3 marketing/render.py 重新生成 images/ 和 index.html。文案里 \\n 是换行，{jobs} 等会换成 stats 里的数字。",
+  "product": {
+    "name": "job_get",
+    "tagline": "校招 AI 助手",
+    "platform": "Windows 10 / 11 桌面端",
+    "status": "内测招募中"
+  },
+  "stats": {
+    "_readme": "只写数据库里查得到的真实数字，并更新 as_of。查询方法见 README.md。",
+    "as_of": "2026-12-11",
+    "jobs": 611,
+    "companies": 122,
+    "sources": 20,
+    "interns": 87
+  },
+  "colors": {
+    "_readme": "与 docs/prototype.md §2.1 设计令牌一致",
+    "bg": "#F7F8FA",
+    "surface": "#FFFFFF",
+    "border": "#E5E7EB",
+    "text": "#111827",
+    "muted": "#6B7280",
+    "primary": "#4F46E5",
+    "primary_light": "#818CF8",
+    "primary_soft": "#EEF2FF",
+    "success": "#16A34A",
+    "warning": "#D97706",
+    "danger": "#DC2626"
+  },
+  "font_stack": "'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif",
+  "cta": {
+    "qr": "扫码预约内测",
+    "note": "免费内测 · 填写只要 1 分钟",
+    "xiaohongshu": "评论「内测」，拉你进内测群",
+    "disclaimer": "界面示意，岗位为示例"
+  },
+  "variants": [
+    {
+      "id": "A",
+      "slug": "deadline",
+      "angle": "不错过截止日",
+      "hypothesis": "最大的焦虑是漏掉网申截止日",
+      "headline": "网申截止日\n不再错过",
+      "sub": "AI 每天替你看一遍企业校招官网和学校就业网，\n截止前 3 天、1 天各提醒一次",
+      "bullets": [
+        "自动读出每个岗位的截止日",
+        "Windows 通知，到点提醒",
+        "每天早上一份新岗位简报"
+      ],
+      "visual": "deadline",
+      "url": ""
+    },
+    {
+      "id": "B",
+      "slug": "one-list",
+      "angle": "一个列表看全",
+      "hypothesis": "最大的麻烦是每天刷很多个网站",
+      "headline": "{sources} 个招聘源\n汇成一个列表",
+      "sub": "企业校招官网、高校就业网、国聘……\nAI 自动读取、去重，每天更新",
+      "bullets": [
+        "同一岗位多处发布，只显示一次",
+        "保留官方原链接，直接去官网投递",
+        "粘贴任意招聘页网址，AI 自己学会怎么读"
+      ],
+      "visual": "aggregate",
+      "url": ""
+    },
+    {
+      "id": "C",
+      "slug": "memory",
+      "angle": "记得你的要求",
+      "hypothesis": "最烦的是每次都要重新筛选",
+      "headline": "说一次\n它就记住",
+      "sub": "“只看上海、杭州，不要外包”\n之后的每一条推荐都照做",
+      "bullets": [
+        "硬性条件绝不违反",
+        "从你的收藏和“不感兴趣”里学习，先问你再记",
+        "记住了什么，随时查看、修改、删除"
+      ],
+      "visual": "memory",
+      "url": ""
+    },
+    {
+      "id": "D",
+      "slug": "resume",
+      "angle": "按岗位改简历",
+      "hypothesis": "最没底的是简历和岗位对不上",
+      "headline": "每个岗位\n简历差在哪",
+      "sub": "对照岗位要求，指出缺的技能和写弱的经历，\n逐条给出改写建议",
+      "bullets": [
+        "只用你真实的经历，绝不编造",
+        "逐条对照，接受或拒绝由你决定",
+        "一键导出 PDF"
+      ],
+      "visual": "resume",
+      "url": ""
+    }
+  ],
+  "formats": [
+    {
+      "id": "xhs",
+      "label": "小红书笔记 3:4",
+      "w": 1080,
+      "h": 1440,
+      "layout": "portrait",
+      "qr": false
+    },
+    {
+      "id": "square",
+      "label": "朋友圈 / 社群 1:1",
+      "w": 1080,
+      "h": 1080,
+      "layout": "square",
+      "qr": true
+    },
+    {
+      "id": "story",
+      "label": "校园海报 / 视频号封面 9:16",
+      "w": 1080,
+      "h": 1920,
+      "layout": "story",
+      "qr": true
+    },
+    {
+      "id": "banner",
+      "label": "公众号头图 2.35:1",
+      "w": 900,
+      "h": 383,
+      "layout": "banner",
+      "qr": false
+    }
+  ]
+}

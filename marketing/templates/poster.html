@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>$product_name · $variant_id · $format_id</title>
+<style>
+  :root {
+    --bg: $c_bg; --surface: $c_surface; --border: $c_border; --text: $c_text; --muted: $c_muted;
+    --primary: $c_primary; --primary-light: $c_primary_light; --primary-soft: $c_primary_soft;
+    --success: $c_success; --warning: $c_warning; --danger: $c_danger;
+    --w: ${w}px; --h: ${h}px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: var(--w); height: var(--h); overflow: hidden; }
+  body {
+    font-family: $font_stack;
+    color: var(--text);
+    background:
+      radial-gradient(circle at 92% 6%, color-mix(in srgb, var(--primary-light) 32%, transparent) 0, transparent 38%),
+      radial-gradient(circle at 0% 100%, color-mix(in srgb, var(--primary) 14%, transparent) 0, transparent 45%),
+      var(--bg);
+  }
+  .page { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; padding: 72px; gap: 36px; }
+
+  /* brand row */
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .logo { width: 64px; height: 64px; flex: none; }
+  .brand-name { font-size: 34px; font-weight: 700; letter-spacing: .5px; }
+  .brand-tag { font-size: 22px; color: var(--muted); margin-top: 2px; }
+  .status { margin-left: auto; padding: 10px 22px; border-radius: 999px; background: var(--primary); color: #fff; font-size: 24px; font-weight: 600; }
+
+  /* message */
+  .headline { text-wrap: balance; font-size: 104px; line-height: 1.14; font-weight: 800; letter-spacing: 2px; white-space: pre-line; }
+  .headline em { font-style: normal; color: var(--primary); }
+  .sub { font-size: 34px; line-height: 1.55; color: #374151; max-width: 92%; white-space: pre-line; }
+  .bullets { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .bullets li { font-size: 30px; display: flex; gap: 14px; align-items: baseline; }
+  .bullets li::before { content: "✓"; color: var(--success); font-weight: 800; }
+
+  /* product visual: an app window mock-up */
+  .visual { flex: 1; min-height: 0; display: flex; }
+  .window { width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 28px;
+            box-shadow: 0 30px 60px -20px rgba(17, 24, 39, .25); padding: 30px; display: flex; flex-direction: column; gap: 18px; overflow: hidden; position: relative;
+            /* a list that runs on: fade the cut-off end instead of slicing a card */
+            -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 90px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 90px), transparent); }
+  .titlebar { display: flex; align-items: center; gap: 10px; font-size: 22px; color: var(--muted); }
+  .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--primary); }
+  .card { border: 1px solid var(--border); border-radius: 18px; padding: 20px 24px; display: flex; align-items: center; gap: 18px; background: #fff; }
+  .card .t { font-size: 28px; font-weight: 600; }
+  .card .m { font-size: 22px; color: var(--muted); margin-top: 6px; }
+  .card .grow { flex: 1; min-width: 0; }
+  .chip { flex: none; padding: 8px 16px; border-radius: 999px; font-size: 22px; font-weight: 600; background: var(--primary-soft); color: var(--primary); white-space: nowrap; }
+  .chip.red { background: #FEE2E2; color: var(--danger); }
+  .chip.amber { background: #FEF3C7; color: var(--warning); }
+  .chip.green { background: #DCFCE7; color: var(--success); }
+  .chip.gray { background: #F3F4F6; color: var(--muted); }
+  .toast { position: absolute; right: 26px; top: 22px; background: #111827; color: #fff; border-radius: 16px; padding: 16px 22px; font-size: 22px; box-shadow: 0 12px 30px rgba(0,0,0,.25); max-width: 62%; }
+  .toast b { color: #FCD34D; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .bubble { border-radius: 22px; padding: 18px 24px; font-size: 26px; line-height: 1.5; max-width: 82%; }
+  .bubble.me { align-self: flex-end; background: var(--primary); color: #fff; border-bottom-right-radius: 6px; }
+  .bubble.ai { align-self: flex-start; background: var(--primary-soft); color: var(--text); border-bottom-left-radius: 6px; }
+  .arrow { text-align: center; font-size: 30px; color: var(--primary); }
+  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .compare div { border-radius: 16px; padding: 18px 20px; font-size: 23px; line-height: 1.5; }
+  .compare .before { background: #F9FAFB; color: var(--muted); text-decoration: line-through; text-decoration-color: #D1D5DB; }
+  .compare .after { background: #F0FDF4; color: var(--text); }
+  .label { font-size: 20px; color: var(--muted); }
+
+  /* footer */
+  .footer { display: flex; align-items: center; gap: 30px; }
+  .cta { flex: 1; }
+  .cta .big { font-size: 40px; font-weight: 800; color: var(--primary); }
+  .cta .small { font-size: 24px; color: var(--muted); margin-top: 8px; }
+  .qr { width: 190px; height: 190px; flex: none; background: #fff; border-radius: 20px; padding: 14px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
+  .qr img, .qr svg { width: 100%; height: 100%; }
+  .qr.empty { border: 3px dashed #C7D2FE; color: #A5B4FC; font-size: 22px; text-align: center; line-height: 1.4; }
+  .disclaimer { position: absolute; right: 72px; bottom: 26px; font-size: 18px; color: #9CA3AF; }
+
+  /* layouts */
+  .square .page { padding: 60px; gap: 26px; }
+  .square .headline { font-size: 84px; }
+  .square .sub { font-size: 30px; }
+  .square .bullets { display: none; }
+  .square .card .t { font-size: 25px; }
+  .square .qr { width: 160px; height: 160px; }
+
+  .story .page { padding: 88px 80px; gap: 44px; }
+  .story .headline { font-size: 124px; }
+  .story .sub { font-size: 38px; }
+  .story .bullets li { font-size: 34px; }
+  .story .qr { width: 230px; height: 230px; }
+
+  .banner .page { flex-direction: row; padding: 40px 44px; gap: 30px; align-items: stretch; }
+  .banner .left { flex: 1.05; display: flex; flex-direction: column; gap: 14px; justify-content: center; }
+  .banner .brand { gap: 10px; }
+  .banner .logo { width: 36px; height: 36px; }
+  .banner .brand-name { font-size: 22px; }
+  .banner .brand-tag { display: none; }
+  .banner .status { font-size: 15px; padding: 5px 12px; }
+  .banner .headline { font-size: 54px; letter-spacing: 1px; }
+  .banner .sub { font-size: 18px; max-width: 100%; }
+  .banner .visual { flex: 1; min-width: 0; align-items: center; }
+  .banner .window { zoom: .5; height: auto; max-height: 620px; }
+  .banner .disclaimer { right: 20px; bottom: 10px; font-size: 12px; }
+</style>
+</head>
+<body class="$layout">
+  <div class="page">
+    $body
+    <div class="disclaimer">$disclaimer</div>
+  </div>
+</body>
+</html>

@@ -1,6 +1,5 @@
+import { API_URL } from './config'
 import { useSession, type User } from './session'
-
-export const API_URL: string = import.meta.env.VITE_API_URL || 'http://localhost:8010/v1'
 
 /** Server error shape (develop.md §5): { code, message, ...extra }. */
 export class ApiError extends Error {
@@ -78,6 +77,10 @@ function refreshOnce(): Promise<boolean> {
 }
 
 export async function api<T>(path: string, init: RequestInit = {}): Promise<T> {
+  // After a restart only the refresh token is known: get an access token first
+  // instead of spending a request on a certain 401.
+  const { accessToken, refreshToken } = useSession.getState()
+  if (!accessToken && refreshToken) await refreshOnce()
   let res = await send(path, init, useSession.getState().accessToken)
   if (res.status === 401 && useSession.getState().refreshToken && (await refreshOnce())) {
     res = await send(path, init, useSession.getState().accessToken)

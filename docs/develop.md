@@ -12,9 +12,11 @@ Related docs: [req.md](req.md) (requirements, IDs like MEM-2), [prototype.md](pr
 │  job_get desktop app (Tauri 2)                          │
 │  ┌──────────────────────┐   ┌────────────────────────┐ │
 │  │ UI: React + TS       │◄─►│ Rust core              │ │
-│  │ shadcn/ui, Tailwind  │   │ tray, notifications,   │ │
-│  │ TanStack Query       │   │ local SQLite cache,    │ │
-│  └──────────────────────┘   │ token store, updater   │ │
+│  │ TanStack Query       │   │ tray, notifications,   │ │
+│  │  + offline persister │   │ updater                │ │
+│  └──────────────────────┘   │ store crate:           │ │
+│                             │  Vault → Credential Mgr│ │
+│                             │  Cache → cache.redb    │ │
 │                             └───────────┬────────────┘ │
 └─────────────────────────────────────────┼──────────────┘
                                           │ HTTPS (REST + SSE)
@@ -33,6 +35,18 @@ Related docs: [req.md](req.md) (requirements, IDs like MEM-2), [prototype.md](pr
 
 Key rule: **all heavy work and all paid-feature checks run on the server.** The desktop app is a fast, good-looking client with a local cache.
 
+What stays on the user's PC (all of it disposable; the account's data is on the server):
+
+| What | Where | Code |
+| --- | --- | --- |
+| The app | `%LOCALAPPDATA%\job_get\` (NSIS, per user) or `Program Files` (MSI) | installer |
+| Refresh token | Windows Credential Manager, service = app identifier, account `refresh_token` | `apps/desktop/src-tauri/store/src/vault.rs` |
+| Access token | memory only (15 min) | `apps/desktop/src/lib/session.ts` |
+| Offline cache: last good response of every query, 7 days; emptied on logout, ignored after an app update | `%LOCALAPPDATA%\com.jobget.desktop\cache.redb` | `apps/desktop/src-tauri/store/src/cache.rs`, `apps/desktop/src/lib/offline.ts` |
+| Theme, language, the non-secret profile shown before the network answers | webview localStorage, `%LOCALAPPDATA%\com.jobget.desktop\EBWebView\` | `apps/desktop/src/lib/prefs.ts`, `apps/desktop/src/lib/session.ts` |
+
+The uninstaller's "delete app data" box removes the `com.jobget.desktop` folder; logging out first also removes the credential.
+
 ## 2. Tech stack
 
 | Layer | Choice | Notes |
@@ -43,9 +57,9 @@ Key rule: **all heavy work and all paid-feature checks run on the server.** The 
 | Animation | Framer Motion | Keep under 200 ms |
 | Data fetching | TanStack Query | Caching, retries, background refresh |
 | Local state | Zustand | Small global state (user, theme) |
-| Local cache | SQLite via tauri-plugin-sql | Offline feed, tracker |
+| Local cache | redb (pure-Rust embedded key-value file) behind TanStack Query's per-query persister | Offline feed, tracker. Not SQLite: rusqlite can only build SQLite from C source on Windows, and the cache needs no SQL |
 | Tauri plugins | notification, updater, autostart, global-shortcut, single-instance, deep-link, store | |
-| Token storage | Windows Credential Manager (keyring crate) | Never in plain files |
+| Token storage | Windows Credential Manager (keyring-core + windows-native-keyring-store) | Never in plain files |
 | Backend | Python 3.12 + FastAPI + Pydantic v2 + SQLAlchemy 2 + Alembic | |
 | Workers | Celery + Redis (beat for schedules) | |
 | Crawler | httpx + selectolax; Playwright for JS pages | |
@@ -299,9 +313,21 @@ Failure handling: `fail_count` +1 on error; after 5 fails set `status='broken'` 
 
 Release: tag → GitHub Actions builds signed installer → uploads to OSS → updates the updater manifest (beta first, then stable).
 
+### Configuration
+
+Every value that differs between environments is a variable, set in one place:
+
+| Variable | Read by | Where to set it |
+| --- | --- | --- |
+| `VITE_API_URL` | desktop build: baked into the app, and its origin added to the CSP `connect-src` (`apps/desktop/scripts/tauri.mjs`) | `apps/desktop/.env.development` (localhost), `.env.production.local`, or the GitHub Actions variable. Release builds stop if it is missing or not https |
+| `RELEASE_VERSION` | CI: app and installer version, from the tag | `.github/workflows/build-windows.yml` |
+| `JOBGET_*` | server (`server/jobget/core/config.py`), e.g. `JOBGET_DATABASE_URL`, `JOBGET_CORS_ORIGINS` | `server/.env` (see `server/.env.example`) |
+
+Constants that are not per environment (cache max age, storage keys) live in `apps/desktop/src/lib/config.ts` and `apps/desktop/src-tauri/src/store.rs`, not where they are used.
+
 ## 15. Testing
 
-- **Unit tests:** pytest for domain logic (rules → SQL, dedup, limits), Vitest for UI logic.
+- **Unit tests:** pytest for domain logic (rules → SQL, dedup, limits), Vitest for UI logic (`pnpm test`), `cargo test -p jobget-store` for the vault and the offline cache.
 - **Extraction eval:** `data/eval/` with 200+ labelled pages; CI fails if field accuracy drops below 95% (deadline 98%).
 - **Resume guardrail eval:** 50 cases; zero invented facts allowed.
 - **E2E:** Playwright against the desktop web view for login → onboarding → feed → save → tailor.

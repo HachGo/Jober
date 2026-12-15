@@ -10,12 +10,8 @@ def create_app() -> FastAPI:
     s = get_settings()
     app = FastAPI(title="job_get API", version="0.1.0")
     app.add_exception_handler(ApiError, api_error_handler)
-    # Tauri's webview origin on Windows, plus the Vite dev server.
-    origins = ["http://tauri.localhost", "https://tauri.localhost", "tauri://localhost"]
-    if s.is_dev:
-        origins += ["http://localhost:1420", "http://127.0.0.1:1420"]
     app.add_middleware(
-        CORSMiddleware, allow_origins=origins, allow_methods=["*"], allow_headers=["*"]
+        CORSMiddleware, allow_origins=s.allowed_origins, allow_methods=["*"], allow_headers=["*"]
     )
 
     v1 = APIRouter(prefix="/v1")

@@ -1,0 +1,25 @@
+[package]
+name = "jobget-store"
+version = "0.1.0"
+edition = "2021"
+description = "Local storage for the job_get desktop app: the OS credential vault and an offline cache"
+publish = false
+
+# No Tauri here, so `cargo test -p jobget-store` runs on any dev machine.
+[dependencies]
+keyring-core = "1.1"
+redb = "5.0"
+
+[target.'cfg(windows)'.dependencies]
+windows-native-keyring-store = "1.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+apple-native-keyring-store = { version = "1.0", features = ["keychain"] }
+
+# Linux is only a dev platform: the kernel keyring needs no system packages
+# (it forgets secrets on reboot, which is fine for development).
+[target.'cfg(target_os = "linux")'.dependencies]
+linux-keyutils-keyring-store = "1.0"
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,32 +1,39 @@
-# React + TypeScript + Vite
+# job_get desktop app
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Tauri 2 + React + TypeScript. Design: [docs/develop.md](../../docs/develop.md) §1, §12.
 
-Currently, two official plugins are available:
+## Commands
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Command | What it does |
+| --- | --- |
+| `pnpm tauri dev` | Run the app against the API in `.env.development` (localhost:8010) |
+| `pnpm tauri build` | Release build; needs `VITE_API_URL` (see below) |
+| `pnpm dev` | The UI alone in a browser (vault and cache fall back to localStorage) |
+| `pnpm test` | Vitest: session, offline cache, build settings |
+| `cargo test -p jobget-store` (in `src-tauri/`) | Rust: credential vault and offline cache |
 
-## React Compiler
+`pnpm tauri` is `scripts/tauri.mjs`: the Tauri CLI with the API server's origin added
+to the CSP, from the same env files Vite reads.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Settings
 
-## Expanding the Oxlint configuration
+The server address is one variable, `VITE_API_URL` (see `.env.example`):
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- development: `.env.development` (committed, localhost)
+- release: `.env.production.local` (git-ignored), the shell, or the GitHub Actions
+  repository variable `VITE_API_URL`. The build stops if it is missing, or not https
+  for a server other than this machine.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Other app constants (offline cache age, storage keys) are in `src/lib/config.ts`.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## What the app stores on the user's PC
+
+| What | Where |
+| --- | --- |
+| Refresh token | Windows Credential Manager (`src-tauri/store/src/vault.rs`) |
+| Access token | memory only |
+| Offline cache of API responses | `%LOCALAPPDATA%\com.jobget.desktop\cache.redb` (`src-tauri/store/src/cache.rs`, `src/lib/offline.ts`) |
+| Theme, language, non-secret profile | webview localStorage |
+
+Logging out empties the vault entry and the cache. A query that must never touch the
+disk sets `meta: { offline: false }`.

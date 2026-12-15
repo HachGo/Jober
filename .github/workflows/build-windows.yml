@@ -26,8 +26,10 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 60
     env:
-      # Production API base URL, e.g. https://api.example.com/v1. Set it under
-      # Settings -> Secrets and variables -> Actions -> Variables. Empty = localhost (dev).
+      # API base URL baked into the app, e.g. https://api.example.com/v1 (see
+      # apps/desktop/.env.example). Set it under Settings -> Secrets and variables ->
+      # Actions -> Variables. Required: the build stops without it rather than ship an
+      # app that cannot reach its server. Its origin is added to the CSP by scripts/tauri.mjs.
       VITE_API_URL: ${{ vars.VITE_API_URL }}
     defaults:
       run:
@@ -58,7 +60,15 @@ jobs:
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Set release version and API origin
+      # Run here on Windows, so the store crate is built with its Windows credential
+      # store (the tests themselves use a mock store and a temp cache file).
+      - name: Test
+        shell: bash
+        run: |
+          pnpm test
+          cargo test --manifest-path src-tauri/Cargo.toml -p jobget-store
+
+      - name: Set release version
         id: prep
         shell: bash
         run: |

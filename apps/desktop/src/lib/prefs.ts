@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { STORAGE_KEYS } from './config'
 
 export type Theme = 'light' | 'dark' | 'system'
 export type Locale = 'zh-CN' | 'en'
@@ -19,7 +20,7 @@ export const usePrefs = create<Prefs>()(
       setTheme: (theme) => set({ theme }),
       setLocale: (locale) => set({ locale }),
     }),
-    { name: 'jobget.prefs' },
+    { name: STORAGE_KEYS.prefs },
   ),
 )
 

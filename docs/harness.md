@@ -1,7 +1,7 @@
 # job_get: Crawl Harness Design (harness.md)
 
 Version 0.1 · 2026-12-10
-Related: [develop.md](develop.md) §6 (crawl pipeline), [req.md](req.md) SRC-1~6
+Related: [develop.md](develop.md) §6 (crawl pipeline), [req.md](req.md) SRC-1~6, [sourcing.md](sourcing.md) (where to crawl, legal limits, dual-channel proposal)
 
 ---
 
