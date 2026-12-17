@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>方案二 · 早报 Editorial — job_get</title>
+<meta name="claude:search" content="An interactive mockup of one design direction for a campus job-hunting desktop app, with sample data. A floating switcher moves between the today, jobs, detail, tracker, memory and login screens.">
+<style>
+:root{
+  --paper:#f5f0e6; --paper-2:#efe8da; --ink:#1c1a17; --ink-2:#5b554b; --ink-3:#8e8676; --rule:#1c1a17; --hair:rgba(28,26,23,.16);
+  --red:#b8321f; --red-soft:#f2dcd3; --green:#2d6a4f; --amber:#a8650a;
+  --serif:'Noto Serif CJK SC','Source Han Serif SC','Songti SC','SimSun',serif;
+  --sans:'Microsoft YaHei UI','Noto Sans CJK SC','PingFang SC',system-ui,sans-serif;
+  --num:'Georgia','Noto Serif CJK SC',serif;
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%}
+body{background:var(--paper);color:var(--ink);font:14px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+#app{height:100%;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+.tb{height:36px;display:flex;align-items:center;padding-left:18px;font-size:12px;color:var(--ink-3);flex-shrink:0;letter-spacing:.5px}
+.tb .sp{flex:1}.win{display:flex;height:100%}.win span{width:44px;display:grid;place-items:center;color:var(--ink-2)}
+
+.mast{padding:0 40px;flex-shrink:0}
+.mast-top{display:flex;align-items:flex-end;justify-content:space-between;padding:6px 0 10px;border-bottom:3px double var(--rule)}
+.mast h1{font-family:var(--serif);font-weight:900;font-size:34px;margin:0;letter-spacing:2px;line-height:1}
+.mast h1 em{font-style:normal;color:var(--red)}
+.mast .ed{font-size:12px;color:var(--ink-2);text-align:right;line-height:1.5}
+.mast .ed b{font-family:var(--serif);color:var(--ink);font-size:13px}
+.menu{display:flex;align-items:center;gap:0;border-bottom:1px solid var(--rule);height:38px}
+.menu a{padding:0 16px;height:100%;display:flex;align-items:center;font-size:14px;color:var(--ink-2);border-right:1px solid var(--hair);cursor:pointer;position:relative}
+.menu a:first-child{padding-left:0}
+.menu a.on{color:var(--ink);font-weight:700}
+.menu a.on::after{content:'';position:absolute;left:16px;right:16px;bottom:-1px;height:3px;background:var(--red)}
+.menu a:first-child.on::after{left:0}
+.menu .sp{flex:1}
+.menu .q{display:flex;align-items:center;gap:6px;color:var(--ink-3);font-size:13px;border-bottom:1px solid var(--ink-3);padding:2px 2px;width:220px}
+
+.body{flex:1;overflow:auto;padding:0 40px 40px}
+.kicker{font-size:12px;letter-spacing:3px;color:var(--red);font-weight:700}
+.serif{font-family:var(--serif)}
+.headline{font-family:var(--serif);font-weight:900;font-size:40px;line-height:1.2;margin:6px 0 8px;letter-spacing:.5px}
+.dek{font-size:15px;color:var(--ink-2);max-width:640px}
+.cols{display:grid;gap:0}
+.col{padding:0 22px;border-left:1px solid var(--hair)}
+.col:first-child{padding-left:0;border-left:0}.col:last-child{padding-right:0}
+.sh{font-family:var(--serif);font-weight:700;font-size:16px;border-top:2px solid var(--rule);padding-top:8px;margin:0 0 4px;display:flex;justify-content:space-between;align-items:baseline}
+.sh small{font-family:var(--sans);font-weight:400;font-size:12px;color:var(--ink-3)}
+
+.ddl{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--hair);align-items:flex-start}
+.ddl .n{font-family:var(--num);font-size:40px;line-height:.9;width:44px;text-align:center;color:var(--ink)}
+.ddl .n small{display:block;font-family:var(--sans);font-size:11px;color:var(--ink-3);margin-top:4px}
+.ddl.hot .n{color:var(--red)}
+.ddl .t b{font-family:var(--serif);font-size:15px;display:block;line-height:1.35}
+.ddl .t span{font-size:12px;color:var(--ink-2)}
+.ddl .t .acts{margin-top:6px;display:flex;gap:12px;font-size:12px}
+.a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;cursor:pointer}
+.a.red{color:var(--red)}
+
+.lead{padding-top:6px}
+.lead .co{font-size:12px;letter-spacing:2px;color:var(--ink-2)}
+.lead h3{font-family:var(--serif);font-weight:900;font-size:28px;line-height:1.25;margin:4px 0 10px}
+.lead p{margin:0 0 10px;font-size:14px;text-align:justify}
+.lead p:first-of-type::first-letter{font-family:var(--serif);font-size:44px;float:left;line-height:.9;padding:4px 8px 0 0;color:var(--red);font-weight:900}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:12px 0}
+.facts div{padding:8px 10px;border-left:1px solid var(--hair)}.facts div:first-child{border-left:0;padding-left:0}
+.facts small{display:block;font-size:11px;color:var(--ink-3);letter-spacing:1px}
+.facts b{font-family:var(--serif);font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 16px;border:1.5px solid var(--ink);font-size:13px;font-weight:600;background:transparent}
+.btn.ink{background:var(--ink);color:var(--paper)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+
+.note{background:var(--paper-2);padding:14px 16px;border-top:3px solid var(--red);margin-top:14px}
+.note .kicker{font-size:11px}
+.note p{font-family:var(--serif);font-size:16px;line-height:1.5;margin:6px 0 10px}
+.brief li{padding:9px 0;border-bottom:1px solid var(--hair);list-style:none}
+.brief{margin:0;padding:0}
+.brief b{font-family:var(--serif);font-size:14px;display:block;line-height:1.4}
+.brief span{font-size:12px;color:var(--ink-2)}
+.brief .m{float:right;font-family:var(--num);font-size:15px;color:var(--green)}
+.stat{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--hair)}
+.stat b{font-family:var(--num);font-size:26px;font-weight:400}
+.stat span{font-size:12px;color:var(--ink-2)}
+
+/* jobs table */
+.tbl{width:100%;border-collapse:collapse;margin-top:10px}
+.tbl th{font-size:11px;letter-spacing:2px;color:var(--ink-3);font-weight:400;text-align:left;padding:8px 10px;border-bottom:2px solid var(--rule)}
+.tbl td{padding:14px 10px;border-bottom:1px solid var(--hair);vertical-align:top}
+.tbl tr.sel td{background:var(--paper-2)}
+.tbl .co{font-family:var(--serif);font-weight:700;font-size:15px;white-space:nowrap}
+.tbl .ti{font-family:var(--serif);font-size:16px;line-height:1.35}
+.tbl .ti small{display:block;font-family:var(--sans);font-size:12px;color:var(--ink-2);margin-top:2px}
+.tbl .num{font-family:var(--num);font-size:20px;text-align:right;white-space:nowrap}
+.tbl .num.g{color:var(--green)}.tbl .num.r{color:var(--red)}.tbl .num.am{color:var(--amber)}
+.tbl .new{display:inline-block;font-family:var(--sans);font-size:10px;letter-spacing:1px;color:var(--red);border:1px solid var(--red);padding:0 4px;margin-left:6px;vertical-align:2px}
+.filt{display:flex;gap:18px;font-size:13px;color:var(--ink-2);padding:10px 0;border-bottom:1px solid var(--hair)}
+.filt b{color:var(--ink)}
+.filt .on{color:var(--ink);font-weight:700;border-bottom:2px solid var(--red)}
+
+/* article */
+.article{display:grid;grid-template-columns:1fr 300px;gap:0;margin-top:14px}
+.article .main{padding-right:32px}
+.article .side{padding-left:24px;border-left:1px solid var(--hair)}
+.article h2{font-family:var(--serif);font-weight:900;font-size:38px;line-height:1.2;margin:6px 0}
+.byline{font-size:12px;color:var(--ink-2);padding:8px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--hair);display:flex;gap:16px}
+.pull{font-family:var(--serif);font-size:20px;line-height:1.5;border-left:4px solid var(--red);padding:2px 0 2px 16px;margin:18px 0}
+.article .main p{text-align:justify}
+.side h4{font-family:var(--serif);font-size:15px;margin:16px 0 6px;border-top:2px solid var(--rule);padding-top:8px}
+.side h4:first-child{margin-top:0}
+.tick{font-size:13px;padding:4px 0}
+.tick b{color:var(--green);margin-right:6px}.tick.n b{color:var(--ink-3)}
+
+/* tracker as columns of a ledger */
+.ledger{display:grid;grid-template-columns:repeat(6,1fr);border-top:2px solid var(--rule);margin-top:16px}
+.lc{border-left:1px solid var(--hair);padding:0 12px;min-height:250px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:26px}
+.wd{padding:8px 10px 12px;border-left:1px solid var(--hair);min-height:110px}.wd:first-child{border-left:0;padding-left:0}
+.wd h5{margin:0;font-family:var(--serif);font-size:14px;display:flex;justify-content:space-between}.wd h5 span{font-family:var(--num);font-weight:400;color:var(--ink-3)}
+.wd.today h5{color:var(--red)}
+.ev{font-size:12px;margin-top:6px;padding-left:8px;border-left:2px solid var(--ink)}.ev.r{border-color:var(--red);color:var(--red)}.ev b{display:block;font-family:var(--serif);font-size:13px;color:var(--ink)}.lc:first-child{border-left:0;padding-left:0}
+.lc h4{font-family:var(--serif);font-size:15px;margin:10px 0 2px;display:flex;justify-content:space-between}
+.lc h4 span{font-family:var(--num);font-weight:400;color:var(--ink-3)}
+.lc .it{padding:10px 0;border-bottom:1px solid var(--hair)}
+.lc .it b{font-family:var(--serif);display:block;font-size:15px}
+.lc .it span{font-size:12px;color:var(--ink-2)}
+.lc .it.alert span{color:var(--red);font-weight:700}
+.lc .empty{font-family:var(--serif);font-style:italic;color:var(--ink-3);padding:14px 0;font-size:13px}
+
+/* memory dossier */
+.dossier{max-width:760px}
+.clause{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.clause .no{font-family:var(--num);color:var(--red);width:32px;font-size:15px}
+.clause .tx{flex:1;font-family:var(--serif);font-size:17px}
+.clause .src{font-size:12px;color:var(--ink-3)}
+.clause .ed{font-size:12px;display:flex;gap:10px}
+.ask{display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--ink);padding:10px 0;margin:14px 0 6px;font-family:var(--serif);font-size:17px;color:var(--ink-3)}
+.ask .sp{flex:1}
+
+/* login */
+.login{flex:1;display:grid;grid-template-columns:1.15fr 1fr}
+.login .l{padding:44px 48px;border-right:1px solid var(--rule);display:flex;flex-direction:column}
+.login .l h2{font-family:var(--serif);font-weight:900;font-size:64px;line-height:1.12;margin:18px 0 18px;letter-spacing:1px}
+.login .l h2 em{font-style:normal;color:var(--red)}
+.login .l .q{font-family:var(--serif);font-size:17px;color:var(--ink-2);max-width:440px}
+.login .l .sp{flex:1}
+.login .l .row{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--rule);padding-top:10px}
+.login .l .row b{font-family:var(--num);font-size:34px;font-weight:400;display:block;line-height:1.1}
+.login .l .row span{font-size:12px;color:var(--ink-2)}
+.login .r{display:flex;align-items:center;justify-content:center}
+.form{width:340px}
+.form h3{font-family:var(--serif);font-size:24px;margin:0 0 4px}
+.uf{display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--ink);height:46px;margin-top:18px;font-size:15px}
+.uf .p{color:var(--ink-3)}.uf .x{margin-left:auto;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.form .btn{width:100%;justify-content:center;height:44px;margin-top:26px;font-size:15px}
+.chk{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-2);margin-top:14px}
+.chk i{width:14px;height:14px;border:1.5px solid var(--ink);display:grid;place-items:center;background:var(--ink);color:var(--paper)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/data.js"></script>
+<script>
+const { icon: I } = JG
+function tb() { return `<header class="tb">job_get · 校招早报<div class="sp"></div><div class="win"><span>${I('min', 14, 1.5)}</span><span>${I('max', 11, 1.5)}</span><span>${I('x', 14, 1.5)}</span></div></header>` }
+function mast(active) {
+  return `<div class="mast"><div class="mast-top"><h1>校招<em>早报</em></h1><div class="ed"><b>${JG.today.full}</b><br>第 351 期 · 为 ${JG.user.name} 编辑 · 今日收录 ${JG.today.newCount} 则新岗位</div></div>
+  <nav class="menu">${JG.nav.map((n) => `<a class="${n.key === active ? 'on' : ''}" data-go="${n.key}">${n.label}</a>`).join('')}<div class="sp"></div><div class="q">${I('search', 14)}搜索岗位、公司</div><a style="border:0;padding-right:0">设置</a></nav></div>`
+}
+const page = (active, inner) => tb() + mast(active) + `<div class="body">${inner}</div>`
+const mtxt = (j) => `${j.match}`
+
+function today() {
+  const D = JG.deadlines, L = JG.jobs[0]
+  return page('today', `
+  <div style="padding:22px 0 18px;border-bottom:1px solid var(--rule)"><div class="kicker">今日要闻</div>
+  <div class="headline">两个岗位明天截止，<br>腾讯微信支付与你的匹配度 92%</div>
+  <div class="dek">今天新收录 12 个符合你要求的岗位，本周有 3 个截止。我已按“只看上海、杭州，不要外包”过滤。</div></div>
+  <div class="cols" style="grid-template-columns:260px 1fr 270px;margin-top:16px">
+   <section class="col"><h3 class="sh">截止提醒<small>按天数</small></h3>
+    ${D.map((j) => `<div class="ddl ${j.days <= 1 ? 'hot' : ''}"><div class="n">${j.days}<small>${j.days <= 1 ? '明天' : '天后'}</small></div><div class="t"><b>${j.company} · ${j.title}</b><span>${j.cities.join('、')} · 截止 ${j.ddl}</span><div class="acts"><span class="a red">去投递 ↗</span><span class="a">已投递</span></div></div></div>`).join('')}
+   </section>
+   <section class="col lead"><h3 class="sh">头条推荐<small>匹配度 ${L.match}%</small></h3>
+    <div class="co">${L.company} · ${L.team}</div><h3>${L.title}：<br>你的缓存项目正是他们要的</h3>
+    <p>微信支付后台团队正在招 2027 届后台开发，Go 或 C++ 均可，明确写了“分布式系统经验优先”。你在浙江大学做过的分布式缓存项目，加上美团的后端实习，正好落在这两条要求上。</p>
+    <p>唯一的缺口是消息队列：简历里没有提到 Kafka。如果你用过，建议在投递前补上一行。</p>
+    <div class="facts"><div><small>城市</small><b>上海 / 深圳</b></div><div><small>学历</small><b>硕士+</b></div><div><small>截止</small><b>12-20</b></div><div><small>来源</small><b>3 处</b></div></div>
+    <div style="display:flex;gap:10px"><button class="btn ink" data-go="detail">读全文</button><button class="btn">收藏</button><button class="btn">按岗位改简历</button></div>
+   </section>
+   <aside class="col"><div class="note" style="margin-top:0"><div class="kicker">编者按 · AI 观察</div><p>这周你隐藏了 6 个销售岗位。以后不再给你推销售类岗位？</p><div style="display:flex;gap:14px;font-size:13px"><span class="a red">好，不再推</span><span class="a">先不用</span></div></div>
+    <h3 class="sh" style="margin-top:18px">也值得一看</h3>
+    <ul class="brief">${[JG.jobs[7], JG.jobs[1], JG.jobs[4]].map((j) => `<li><span class="m">${j.match}</span><b>${j.company} · ${j.title}</b><span>${j.cities.join('、')} · ${JG.ddlText(j.days)}</span></li>`).join('')}</ul>
+    <h3 class="sh" style="margin-top:18px">本周进度</h3>
+    <div class="stat"><span>投递中</span><b>5</b></div><div class="stat"><span>笔试（12-19 19:00）</span><b>1</b></div><div class="stat"><span>面试（12-22）</span><b>1</b></div>
+   </aside>
+  </div>`)
+}
+
+function jobs() {
+  return page('jobs', `<div style="display:flex;align-items:flex-end;justify-content:space-between;padding:18px 0 6px"><div><div class="kicker">岗位总览</div><div class="headline" style="font-size:30px;margin:2px 0 0">共 ${JG.stats.jobs} 个岗位，来自 ${JG.stats.companies} 家公司</div></div><div style="font-size:13px;color:var(--ink-2)">排序：<b style="color:var(--ink)">最匹配</b> · 截止最近 · 最新</div></div>
+  <div class="filt"><span class="on">全部</span><span>新岗位 <b>12</b></span><span>本周截止 <b>3</b></span><span>城市：上海、杭州</span><span>类型：校招</span><span style="margin-left:auto">已按你的规则过滤：不要外包 · <span class="a">修改</span></span></div>
+  <table class="tbl"><thead><tr><th style="width:120px">公司</th><th>岗位</th><th style="width:110px">城市</th><th style="width:110px;text-align:right">截止</th><th style="width:80px;text-align:right">匹配</th><th style="width:150px"></th></tr></thead><tbody>
+  ${JG.jobs.map((j, i) => `<tr class="${i === 0 ? 'sel' : ''}"><td class="co">${j.company}</td><td class="ti">${j.title}${j.isNew ? '<span class="new">新</span>' : ''}<small>${j.reason}</small></td><td style="font-size:13px">${j.cities.join('、')}</td><td class="num ${j.days <= 1 ? 'r' : j.days <= 3 ? 'am' : ''}">${j.ddl}<div style="font-family:var(--sans);font-size:11px;color:var(--ink-3)">${JG.ddlText(j.days)}</div></td><td class="num ${j.match >= 85 ? 'g' : ''}">${j.match}</td><td style="text-align:right;font-size:13px"><span class="a" data-go="detail">详情</span> &nbsp; <span class="a">收藏</span> &nbsp; <span class="a red">投递 ↗</span></td></tr>`).join('')}
+  </tbody></table>`)
+}
+
+function detail() {
+  const j = JG.jobs[0]
+  return page('jobs', `<div style="padding-top:14px;font-size:13px"><span class="a" data-go="jobs">← 返回岗位总览</span></div>
+  <div class="article"><div class="main"><div class="kicker">${j.company} · ${j.team}</div><h2>${j.title}</h2>
+  <div class="byline"><span>${j.cities.join('、')}</span><span>${j.grad} · ${j.degree}</span><span style="color:var(--red);font-weight:700">截止 ${j.ddl}（${JG.ddlText(j.days)}）</span><span style="margin-left:auto">${j.checked}核对 · 3 个来源</span></div>
+  <div class="pull">“你的 Go + Redis 分布式缓存项目，正好对上他们缓存组的要求。”<div style="font-family:var(--sans);font-size:12px;color:var(--ink-3);margin-top:4px">— AI 摘要，仅供参考</div></div>
+  <p><b>岗位职责。</b>负责微信支付后台核心系统的设计与开发，参与高并发、高可用的分布式服务建设，持续优化系统性能与稳定性。</p>
+  <p><b>任职要求。</b>2027 届本科及以上学历，计算机相关专业；熟悉 Go 或 C++，有扎实的数据结构与算法基础；了解分布式系统、缓存、消息队列者优先；有大型互联网公司实习经历者优先。</p>
+  <div style="display:flex;gap:10px;margin-top:18px"><button class="btn red">去官网投递 ↗</button><button class="btn ink">按岗位优化简历</button><button class="btn">收藏</button><button class="btn" style="border-color:transparent;color:var(--ink-3)">不感兴趣</button></div></div>
+  <aside class="side"><h4>匹配度</h4><div style="font-family:var(--num);font-size:64px;line-height:1;color:var(--green)">${j.match}<span style="font-size:22px">%</span></div>
+  <h4>为什么推荐</h4>${j.hits.map((h) => `<div class="tick"><b>✓</b>${h}</div>`).join('')}${j.miss.map((h) => `<div class="tick n"><b>✗</b>简历里没有 ${h}</div>`).join('')}
+  <h4>来源</h4><div class="tick">careers.tencent.com <span style="color:var(--ink-3);font-size:12px">· 2 小时前</span></div><div class="tick">浙江大学就业网 <span style="color:var(--ink-3);font-size:12px">· 5 小时前</span></div><div class="tick">国聘 <span style="color:var(--ink-3);font-size:12px">· 1 天前</span></div>
+  <div style="margin-top:12px;font-size:12px"><span class="a">信息有误？报告给我们</span></div></aside></div>`)
+}
+
+function tracker() {
+  return page('tracker', `<div style="display:flex;align-items:flex-end;justify-content:space-between;padding:18px 0 0"><div><div class="kicker">投递台账</div><div class="headline" style="font-size:30px;margin:2px 0 0">8 份申请在路上，周六晚上有一场笔试</div></div><button class="btn ink">＋ 手动登记</button></div>
+  <div class="ledger">${JG.tracker.map((c) => `<div class="lc"><h4>${c.name}<span>${c.items.length}</span></h4>${c.items.length ? c.items.map((k) => `<div class="it ${k.alert ? 'alert' : ''}"><b>${k.c}</b><span>${k.t} · ${k.meta}</span></div>`).join('') : '<div class="empty">暂无，等好消息。</div>'}</div>`).join('')}</div>
+  <h3 class="sh" style="margin-top:26px;border:0;padding:0">本周日程<small>截止、笔试、面试都在这里</small></h3>
+  <div class="week" style="margin-top:6px">${[['周四','17',[]],['周五','18',[['r','截止','蚂蚁集团 · 服务端'],['r','截止','字节跳动 · 后端']]],['周六','19',[['','19:00 笔试','美团 · 到店后端']]],['周日','20',[['r','截止','腾讯 · 后台开发'],['r','截止','招商银行 · 金融科技']]],['周一','21',[]],['周二','22',[['','14:00 一面','阿里巴巴 · 后端']]],['周三','23',[]]].map(([w,d,evs],i)=>`<div class="wd ${i===0?'today':''}"><h5>${w}<span>${d}</span></h5>${evs.map(([c,t,n])=>`<div class="ev ${c}">${t}<b>${n}</b></div>`).join('')}</div>`).join('')}</div>`)
+}
+
+function memory() {
+  const M = JG.memory
+  let n = 0
+  const cl = (it) => `<div class="clause"><span class="no">${String(++n).padStart(2, '0')}</span><span class="tx">${it.text}</span><span class="src">${it.src}</span><span class="ed"><span class="a">改</span><span class="a">删</span></span></div>`
+  return page('memory', `<div class="dossier"><div style="padding:18px 0 0"><div class="kicker">备忘录</div><div class="headline" style="font-size:30px;margin:2px 0 4px">我记得的关于你的 ${M.rules.length + M.prefs.length + M.instr.length + M.facts.length} 件事</div><div class="dek">每次搜索、排序和改简历都会照这些来。哪条不对，直接改。</div></div>
+  <div class="ask">告诉我一件事，比如“不要北京的岗位”<span class="sp"></span><span class="a" style="font-family:var(--sans);font-size:13px;color:var(--ink)">记住 →</span></div>
+  <div class="note"><div class="kicker">待你确认</div><p>${M.pending[0].text}</p><div style="display:flex;gap:14px;font-size:13px"><span class="a red">好</span><span class="a">不用</span></div></div>
+  <h3 class="sh" style="margin-top:22px">一、规则（一定遵守）</h3>${M.rules.map(cl).join('')}
+  <h3 class="sh" style="margin-top:22px">二、偏好</h3>${M.prefs.map(cl).join('')}
+  <h3 class="sh" style="margin-top:22px">三、指令</h3>${M.instr.map(cl).join('')}
+  <h3 class="sh" style="margin-top:22px">四、关于你</h3>${M.facts.map(cl).join('')}</div>`)
+}
+
+function login() {
+  return tb() + `<div class="login" style="border-top:3px double var(--rule)"><div class="l"><div class="kicker">job_get · 校招早报</div><h2>网申截止日，<br><em>不再错过</em>。</h2><p class="q">每天早上，AI 替你读一遍企业校招官网和学校就业网，把符合你要求的岗位编成一份早报。</p><div class="sp"></div>
+  <div class="row"><div><b>${JG.stats.sources}</b><span>个招聘源</span></div><div><b>${JG.stats.companies}</b><span>家公司</span></div><div><b>${JG.stats.jobs}</b><span>个在招岗位</span></div></div></div>
+  <div class="r"><div class="form"><h3>登录或注册</h3><div style="font-size:13px;color:var(--ink-2)">用手机号，验证码登录</div>
+  <div class="uf"><span class="p">+86</span><span>138 0013 8812</span></div><div class="uf"><span class="p">短信验证码</span><span class="x">获取验证码</span></div>
+  <button class="btn ink">登录 / 注册</button><div class="chk"><i>${I('check', 10, 3)}</i>我已阅读并同意《用户协议》和《隐私政策》</div></div></div></div>`
+}
+
+window.render = (k) => ({ today, jobs, detail, tracker, memory, login }[k] || today)()
+</script>
+<script src="../shared/harness.js"></script>
+</body>
+</html>

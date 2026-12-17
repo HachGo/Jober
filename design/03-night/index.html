@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>方案三 · 夜航 Command — job_get</title>
+<meta name="claude:search" content="An interactive mockup of one design direction for a campus job-hunting desktop app, with sample data. A floating switcher moves between the today, jobs, detail, tracker, memory and login screens.">
+<style>
+:root{
+  --bg:#0b0d10; --p1:#111418; --p2:#161a20; --p3:#1c2128; --line:#222831; --line-2:#2c333d;
+  --tx:#e7e9ec; --tx2:#9aa3ae; --tx3:#626b77;
+  --acc:#c4f24a; --acc-d:rgba(196,242,74,.12); --amber:#ffb547; --amber-d:rgba(255,181,71,.12); --red:#ff6b5e; --red-d:rgba(255,107,94,.13); --blue:#6aa8ff; --violet:#a98bff;
+  --mono:'JetBrains Mono','Cascadia Code','Consolas','Noto Sans Mono CJK SC',monospace;
+  --sans:'Inter','Segoe UI Variable Text','Microsoft YaHei UI','Noto Sans CJK SC',system-ui,sans-serif;
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--tx);font:13px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+#app{height:100%;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.mono{font-family:var(--mono)}
+.tb{height:40px;display:flex;align-items:center;gap:12px;padding-left:12px;border-bottom:1px solid var(--line);flex-shrink:0;background:var(--bg)}
+.tb .br{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--tx2);width:200px}
+.tb .br i{width:8px;height:8px;background:var(--acc);border-radius:2px;box-shadow:0 0 12px var(--acc)}
+.cmd{flex:0 1 520px;margin:0 auto;height:28px;display:flex;align-items:center;gap:8px;padding:0 10px;border:1px solid var(--line-2);border-radius:6px;background:var(--p1);color:var(--tx3);font-size:12px}
+.cmd kbd,.k{font-family:var(--mono);font-size:10.5px;color:var(--tx2);border:1px solid var(--line-2);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--p2);line-height:16px;display:inline-block}
+.cmd kbd{margin-left:auto}
+.win{display:flex;height:100%;margin-left:auto}.win span{width:44px;display:grid;place-items:center;color:var(--tx3)}
+.shell{flex:1;display:flex;min-height:0}
+.rail{width:52px;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding:10px 0;gap:4px;background:var(--bg)}
+.rail a{width:36px;height:36px;border-radius:8px;display:grid;place-items:center;color:var(--tx3);position:relative;cursor:pointer}
+.rail a:hover{color:var(--tx);background:var(--p2)}
+.rail a.on{color:var(--acc);background:var(--acc-d)}
+.rail a .dot{position:absolute;top:6px;right:6px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.rail .sp{flex:1}
+.av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#2b3340,#3b4656);display:grid;place-items:center;font-size:12px;color:var(--tx);border:1px solid var(--line-2)}
+.main{flex:1;min-width:0;display:flex;min-height:0}
+.pane{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line)}
+.ph{height:48px;display:flex;align-items:center;gap:10px;padding:0 16px;border-bottom:1px solid var(--line);flex-shrink:0}
+.ph h1{font-size:14px;font-weight:600;margin:0}
+.ph .c{font-family:var(--mono);font-size:11px;color:var(--tx3)}
+.ph .sp{flex:1}
+.scroll{flex:1;overflow:auto}
+
+.grp{padding:14px 16px 4px;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--tx3);font-family:var(--mono);text-transform:uppercase;letter-spacing:.8px}
+.grp .ln{flex:1;height:1px;background:var(--line)}
+.it{display:flex;align-items:center;gap:12px;height:44px;padding:0 16px;border-left:2px solid transparent;cursor:pointer}
+.it:hover{background:var(--p1)}
+.it.on{background:var(--p2);border-left-color:var(--acc)}
+.sq{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;font-size:11px;font-weight:600;flex-shrink:0;color:#0b0d10}
+.it .t{flex:1;min-width:0;display:flex;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden}
+.it .t b{font-weight:500;overflow:hidden;text-overflow:ellipsis}
+.it .t span{color:var(--tx3);font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.tagm{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:4px;white-space:nowrap}
+.tagm.danger{color:var(--red);background:var(--red-d)}.tagm.warn{color:var(--amber);background:var(--amber-d)}.tagm.muted{color:var(--tx3);background:var(--p2)}
+.mt{font-family:var(--mono);font-size:12px;width:34px;text-align:right}
+.mt.high{color:var(--acc)}.mt.mid{color:var(--blue)}.mt.low{color:var(--tx3)}
+.new{width:6px;height:6px;border-radius:50%;background:var(--acc);flex-shrink:0}
+.bar{width:44px;height:4px;border-radius:2px;background:var(--p3);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+
+.det{flex:1;min-width:0;display:flex;flex-direction:column}
+.dbody{padding:22px 28px 40px}
+.crumb{font-family:var(--mono);font-size:11px;color:var(--tx3)}
+.det h2{font-size:22px;font-weight:600;margin:6px 0 4px;letter-spacing:-.2px}
+.det .co{color:var(--tx2)}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:18px 0}
+.kv div{background:var(--p1);padding:10px 12px}
+.kv small{display:block;font-family:var(--mono);font-size:10.5px;color:var(--tx3);text-transform:uppercase;letter-spacing:.6px}
+.kv b{font-weight:500;font-size:14px}
+.kv .acc{color:var(--acc)}.kv .am{color:var(--amber)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{height:30px;display:inline-flex;align-items:center;gap:8px;padding:0 12px;border-radius:6px;border:1px solid var(--line-2);background:var(--p2);font-size:12.5px;color:var(--tx)}
+.btn:hover{border-color:#3a4350}
+.btn.pri{background:var(--acc);color:#0b0d10;border-color:var(--acc);font-weight:600}
+.btn .k{margin-left:2px}
+.btn.pri .k{background:rgba(0,0,0,.12);border-color:rgba(0,0,0,.2);color:#0b0d10}
+.blk{margin-top:22px}
+.blk h3{font-family:var(--mono);font-size:11px;color:var(--tx3);font-weight:400;text-transform:uppercase;letter-spacing:.8px;margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.blk h3 .ln{flex:1;height:1px;background:var(--line)}
+.ai{border:1px solid var(--line);border-radius:8px;background:linear-gradient(180deg,rgba(196,242,74,.05),transparent);padding:12px 14px}
+.ai li{margin:2px 0;color:var(--tx)}.ai ul{margin:0;padding-left:18px}
+.diff{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.diff div{padding:5px 12px}
+.diff .p{background:rgba(196,242,74,.07);color:#d9f59a}.diff .m{background:rgba(255,107,94,.07);color:#ffb0a8}
+.src{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px;color:var(--tx2)}
+.src span{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--tx3)}
+
+/* today */
+.td{flex:1;overflow:auto}
+.hero{padding:26px 28px 16px;display:flex;align-items:flex-end;gap:20px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:26px;font-weight:600;margin:0;letter-spacing:-.3px}
+.hero p{margin:4px 0 0;color:var(--tx2)}
+.hero .sp{flex:1}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.nums div{padding:16px 28px;border-left:1px solid var(--line)}.nums div:first-child{border-left:0}
+.nums b{font-family:var(--mono);font-size:28px;font-weight:500;display:block;line-height:1.1}
+.nums span{font-size:12px;color:var(--tx3)}
+.two{display:grid;grid-template-columns:1fr 360px;min-height:0}
+.two > section{border-right:1px solid var(--line)}
+.agent{padding:16px}
+.msg{border:1px solid var(--line-2);border-radius:10px;background:var(--p1);padding:12px 14px}
+.msg .who{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;color:var(--acc);margin-bottom:6px}
+.msg p{margin:0 0 10px}
+.rule{font-family:var(--mono);font-size:12px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-top:10px;color:var(--tx2)}
+.rule .kw{color:var(--violet)}.rule .s{color:var(--acc)}.rule .op{color:var(--tx3)}
+.hint{font-family:var(--mono);font-size:11px;color:var(--tx3);display:flex;gap:14px;padding:12px 16px;border-top:1px solid var(--line)}
+.hint span{display:flex;gap:6px;align-items:center}
+
+/* tracker */
+.kb{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(6,1fr);}
+.kcol{border-right:1px solid var(--line);min-height:100%}
+.kcol:last-child{border-right:0}
+.kh{height:40px;display:flex;align-items:center;gap:8px;padding:0 12px;border-bottom:1px solid var(--line);font-size:12px;font-weight:600}
+.kh i{width:8px;height:8px;border-radius:2px}
+.kh .c{font-family:var(--mono);color:var(--tx3);font-weight:400;margin-left:auto}
+.kc{margin:8px;border:1px solid var(--line-2);background:var(--p1);border-radius:8px;padding:10px}
+.kc .r1{display:flex;align-items:center;gap:8px;font-weight:500}
+.kc .r1 .sq{width:20px;height:20px;font-size:10px}
+.kc .m{font-family:var(--mono);font-size:11px;color:var(--tx3);margin-top:6px}
+.kc.alert{border-color:rgba(255,181,71,.5)}.kc.alert .m{color:var(--amber)}
+.kempty{margin:8px;border:1px dashed var(--line-2);border-radius:8px;height:64px;display:grid;place-items:center;color:var(--tx3);font-family:var(--mono);font-size:11px}
+
+/* memory as config */
+.cfg{font-family:var(--mono);font-size:13px;line-height:1.9;padding:18px 24px}
+.cfg .ln{display:flex;gap:16px;align-items:center;border-radius:6px;padding:0 8px}
+.cfg .ln:hover{background:var(--p1)}
+.cfg .no{color:var(--tx3);width:22px;text-align:right;user-select:none}
+.cfg .cm{color:var(--tx3)}
+.cfg .kw{color:var(--violet)}.cfg .s{color:var(--acc)}.cfg .k2{color:var(--blue)}.cfg .op{color:var(--tx3)}
+.cfg .src{margin-left:auto;border:0;padding:0;font-size:11px;color:var(--tx3)}
+.cfg .pend{background:var(--amber-d);border:1px solid rgba(255,181,71,.35)}
+
+/* palette */
+.pscrim{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
+.pal{position:fixed;left:50%;top:90px;transform:translateX(-50%);width:620px;background:var(--p1);border:1px solid var(--line-2);border-radius:12px;box-shadow:0 30px 90px rgba(0,0,0,.7);overflow:hidden}
+.pin{height:52px;display:flex;align-items:center;gap:10px;padding:0 16px;border-bottom:1px solid var(--line);color:var(--tx3);font-size:15px}
+.pq{color:var(--tx)}.caret{width:1.5px;height:18px;background:var(--acc);margin-left:-8px}
+.pg{font-family:var(--mono);font-size:10.5px;color:var(--tx3);text-transform:uppercase;letter-spacing:.8px;padding:10px 16px 4px}
+.pi{display:flex;align-items:center;gap:12px;height:40px;padding:0 16px;margin:0 6px;border-radius:7px}
+.pi.on{background:var(--p3)}.pi.on .pic{color:var(--acc)}
+.pic{color:var(--tx3);display:flex}.pt{color:var(--tx)}.ps{color:var(--tx3);font-size:12px;margin-left:auto}
+.pi .k{margin-left:12px}
+.pf{display:flex;gap:16px;padding:10px 16px;border-top:1px solid var(--line);margin-top:6px;font-size:11px;color:var(--tx3)}
+/* login */
+.login{flex:1;display:grid;place-items:center;position:relative;overflow:hidden;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;background-position:-1px -1px}
+.login::before{content:'';position:absolute;inset:0;background:radial-gradient(500px 300px at 50% 45%,rgba(196,242,74,.10),transparent 70%),radial-gradient(ellipse at center,transparent 30%,var(--bg) 75%)}
+.lbox{position:relative;width:380px;background:var(--p1);border:1px solid var(--line-2);border-radius:12px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lbox h1{font-size:20px;margin:14px 0 2px;font-weight:600}
+.lbox p{margin:0;color:var(--tx2)}
+.inp{white-space:nowrap;height:40px;border:1px solid var(--line-2);border-radius:8px;background:var(--bg);display:flex;align-items:center;gap:10px;padding:0 12px;margin-top:12px;color:var(--tx3)}
+.inp.f{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-d)}
+.inp .v{color:var(--tx);font-family:var(--mono)}
+.lbox .btn{width:100%;justify-content:center;height:40px;margin-top:18px;font-size:13.5px}
+.term{font-family:var(--mono);font-size:11px;color:var(--tx3);margin-top:16px;line-height:1.7}
+.term b{color:var(--acc);font-weight:400}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/data.js"></script>
+<script>
+const { icon: I } = JG
+const sqc = (h) => `hsl(${h} 70% 68%)`
+const sq = (j, s = '') => `<span class="sq" style="background:${sqc(j.hue)};${s}">${j.mark}</span>`
+function tb(cmd = true) { return `<header class="tb"><div class="br"><i></i>job_get</div>${cmd ? `<div class="cmd">${I('search', 13)}<span>搜索岗位、跳转页面、添加规则…</span><kbd>Ctrl K</kbd></div>` : ''}<div class="win"><span>${I('min', 14, 1.5)}</span><span>${I('max', 11, 1.5)}</span><span>${I('x', 14, 1.5)}</span></div></header>` }
+function rail(active) {
+  return `<nav class="rail">${JG.nav.map((n) => `<a title="${n.label}" class="${n.key === active ? 'on' : ''}" data-go="${n.key}">${I(n.icon, 18)}${n.key === 'jobs' ? '<i class="dot"></i>' : ''}</a>`).join('')}<div class="sp"></div><a title="VIP" style="color:#e0b84a">${I('star', 18)}</a><a title="设置">${I('settings', 18)}</a><span class="av">林</span></nav>`
+}
+const shell = (active, body) => tb() + `<div class="shell">${rail(active)}<div class="main">${body}</div></div>`
+
+function row(j, on) {
+  return `<div class="it ${on ? 'on' : ''}" data-go="jobs">${j.isNew ? '<i class="new"></i>' : '<i class="new" style="background:transparent"></i>'}${sq(j)}<div class="t"><b>${j.title}</b><span>${j.company} · ${j.cities.join('/')}</span></div><span class="tagm ${JG.ddlLevel(j.days)}">${j.days <= 1 ? '明天' : j.days + 'd'}</span><span class="bar"><i style="width:${j.match}%;${j.match < 85 ? 'background:var(--blue)' : ''}"></i></span><span class="mt ${JG.matchLevel(j.match)}">${j.match}</span></div>`
+}
+function detailPane(j) {
+  return `<section class="det"><div class="ph"><span class="crumb">jobs / ${j.company} / #${1000 + j.id}</span><div class="sp"></div><span class="k">J</span><span class="k">K</span><span class="c">上下切换</span></div><div class="scroll"><div class="dbody">
+  <div style="display:flex;gap:14px;align-items:center">${sq(j, 'width:44px;height:44px;border-radius:10px;font-size:18px')}<div><h2 style="margin:0">${j.title}</h2><div class="co">${j.company} · ${j.team}</div></div></div>
+  <div class="kv"><div><small>匹配度</small><b class="acc">${j.match}%</b></div><div><small>截止</small><b class="am">${j.ddl} · ${j.days}d</b></div><div><small>城市</small><b>${j.cities.join(' / ')}</b></div><div><small>学历</small><b>${j.degree}</b></div></div>
+  <div class="acts"><button class="btn pri">去官网投递 <span class="k">A</span></button><button class="btn">${I('edit', 13)}优化简历 <span class="k">R</span></button><button class="btn">${I('bookmark', 13)}收藏 <span class="k">S</span></button><button class="btn">${I('eye', 13)}隐藏 <span class="k">H</span></button></div>
+  <div class="blk"><h3>AI 摘要<span class="ln"></span>AI 生成</h3><div class="ai"><ul>${j.summary.map((s) => `<li>${s}</li>`).join('')}</ul></div></div>
+  <div class="blk"><h3>和你的简历对照<span class="ln"></span></h3><div class="diff">${j.hits.map((h) => `<div class="p">+ ${h}</div>`).join('')}${j.miss.map((h) => `<div class="m">- ${h}（简历里没写）</div>`).join('')}</div></div>
+  <div class="blk"><h3>任职要求 · 原文<span class="ln"></span></h3><div style="color:var(--tx2);line-height:1.8">2027 届本科及以上，计算机相关专业；熟悉 Go 或 C++；了解分布式系统、缓存、消息队列者优先；有大型互联网公司实习经历者优先。</div></div>
+  <div class="blk"><h3>来源<span class="ln"></span>${j.sources}</h3><div class="src">${I('link', 13)}careers.tencent.com<span>2h ago</span></div><div class="src">${I('link', 13)}浙江大学就业网<span>5h ago</span></div><div class="src">${I('link', 13)}国聘<span>1d ago</span></div></div>
+  </div></div></section>`
+}
+
+function jobs() {
+  const J = JG.jobs
+  return shell('jobs', `<section class="pane" style="width:500px"><div class="ph"><h1>岗位</h1><span class="c">${JG.stats.jobs}</span><div class="sp"></div><button class="btn">${I('filter', 13)}上海 · 杭州 · 校招</button><button class="btn">匹配 ↓</button></div>
+  <div class="scroll"><div class="grp">今天截止前要看<span class="ln"></span>3</div>${[J[1], J[2], J[0]].map((j, i) => row(j, i === 2)).join('')}
+  <div class="grp">新岗位<span class="ln"></span>12</div>${[J[7], J[3], J[5]].map((j) => row(j)).join('')}
+  <div class="grp">其他<span class="ln"></span>596</div>${[J[4], J[6]].map((j) => row(j)).join('')}</div>
+  <div class="hint"><span><i class="k">J</i><i class="k">K</i>移动</span><span><i class="k">S</i>收藏</span><span><i class="k">H</i>隐藏</span><span><i class="k">↵</i>打开</span></div></section>${detailPane(J[0])}`)
+}
+function detail() { return jobs() }
+
+function today() {
+  const J = JG.jobs
+  return shell('today', `<div class="td"><div class="hero"><div><div class="mono" style="font-size:11px;color:var(--tx3)">${JG.today.full} · 21:40</div><h1>晚上好，${JG.user.name}</h1><p>今天新增 12 个符合你规则的岗位。有 2 个明天截止。</p></div><div class="sp"></div><button class="btn">${I('bell', 13)}简报设置</button><button class="btn pri" data-go="jobs">处理新岗位 <span class="k">G</span><span class="k">J</span></button></div>
+  <div class="nums"><div><b style="color:var(--acc)">12</b><span>新岗位</span></div><div><b style="color:var(--red)">2</b><span>明天截止</span></div><div><b>5</b><span>投递中</span></div><div><b style="color:var(--amber)">1</b><span>笔试 · 12-19 19:00</span></div></div>
+  <div class="two"><section><div class="grp">快截止<span class="ln"></span>按剩余时间</div>${JG.deadlines.map((j, i) => row(j, i === 0)).join('')}
+  <div class="grp">为你推荐<span class="ln"></span>匹配 ≥ 85</div>${[J[0], J[7], J[1]].map((j) => row(j)).join('')}</section>
+  <aside class="agent"><div class="grp" style="padding:0 0 10px">助手<span class="ln"></span></div><div class="msg"><div class="who">${I('sparkles', 12)}job_get 发现</div><p>这周你隐藏了 6 个销售岗位。以后不再给你推销售类岗位？</p><div class="rule"><span class="kw">hide</span> <span class="op">where</span> category <span class="op">=</span> <span class="s">"销售"</span></div><div style="display:flex;gap:8px;margin-top:10px"><button class="btn pri">好 <span class="k">Y</span></button><button class="btn">先不用 <span class="k">N</span></button></div></div>
+  <div class="msg" style="margin-top:10px"><div class="who" style="color:var(--blue)">${I('clock', 12)}提醒</div><p style="margin:0">美团笔试在 <b class="mono">12-19 19:00</b>，我会在前一天 20:00 再提醒你一次。</p></div>
+  <div class="inp" style="margin-top:12px">${I('sparkles', 14)}<span>告诉我一条规则…</span></div></aside></div></div>`)
+}
+
+function tracker() {
+  const col = { saved: '#626b77', applied: '#6aa8ff', test: '#ffb547', interview: '#a98bff', offer: '#c4f24a', rejected: '#ff6b5e' }
+  return shell('tracker', `<div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="ph"><h1>投递进度</h1><span class="c">8 active</span><div class="sp"></div><button class="btn">${I('cal', 13)}日历视图</button><button class="btn pri">＋ 添加 <span class="k">N</span></button></div>
+  <div class="kb">${JG.tracker.map((c) => `<div class="kcol"><div class="kh"><i style="background:${col[c.key]}"></i>${c.name}<span class="c">${c.items.length}</span></div>${c.items.length ? c.items.map((k) => `<div class="kc ${k.alert ? 'alert' : ''}"><div class="r1"><span class="sq" style="background:${sqc(k.hue)}">${k.c[0]}</span>${k.c}</div><div style="color:var(--tx2);margin-top:4px">${k.t}</div><div class="m">${k.meta}</div></div>`).join('') : '<div class="kempty">drop here</div>'}</div>`).join('')}</div></div>`)
+}
+
+function memory() {
+  const M = JG.memory
+  let n = 0
+  const L = (code, src, cls = '') => `<div class="ln ${cls}"><span class="no">${++n}</span><span>${code}</span><span class="src">${src || ''}</span></div>`
+  return shell('memory', `<div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="ph"><h1>记忆</h1><span class="c">memory.jg · 7 条</span><div class="sp"></div><span class="c">从操作中学习</span><span class="tagm" style="color:var(--acc);background:var(--acc-d)">ON</span><button class="btn">${I('edit', 13)}用自然语言编辑</button></div>
+  <div class="scroll"><div class="cfg">
+  ${L('<span class="cm"># 规则：一定遵守</span>')}
+  ${L('<span class="kw">only</span> city <span class="op">in</span> [<span class="s">"上海"</span>, <span class="s">"杭州"</span>]', '你说的 · 12-10')}
+  ${L('<span class="kw">never</span> company.type <span class="op">=</span> <span class="s">"外包"</span>', '你说的 · 12-10')}
+  ${L('')}${L('<span class="cm"># 偏好：用来排序</span>')}
+  ${L('<span class="kw">prefer</span> company.tier <span class="op">in</span> [<span class="s">"大厂"</span>, <span class="s">"金融科技"</span>]', '你说的')}
+  ${L('<span class="kw">prefer</span> lang <span class="s">"Go"</span> <span class="op">over</span> <span class="s">"Java"</span>', '学到的 · 已确认')}
+  ${L('')}${L('<span class="cm"># 指令</span>')}
+  ${L('<span class="k2">brief</span>.time <span class="op">=</span> <span class="s">"08:00"</span>', '你说的')}
+  ${L('<span class="k2">resume</span>.tone <span class="op">=</span> <span class="s">"谦虚"</span>', '你说的')}
+  ${L('')}${L('<span class="cm"># 关于你</span>')}
+  ${L('<span class="k2">me</span> <span class="op">=</span> { degree: <span class="s">"硕士"</span>, school: <span class="s">"浙江大学"</span>, grad: <span class="s">2027</span> }', '来自简历')}
+  ${L('')}${L('<span class="cm"># 待你确认 ↓</span>')}
+  ${L('<span class="kw">hide</span> category <span class="op">=</span> <span class="s">"销售"</span> &nbsp;<button class="btn pri" style="height:22px">确认 Y</button> <button class="btn" style="height:22px">忽略 N</button>', '学到的', 'pend')}
+  </div><div style="padding:0 24px"><div class="inp">${I('sparkles', 14)}<span>用一句话告诉我，比如“不要北京的岗位”。我会写成上面这样的规则，先给你看再保存。</span></div></div></div></div>`)
+}
+
+function login() {
+  return tb(false) + `<div class="login"><div class="lbox"><span class="sq" style="background:var(--acc);width:36px;height:36px;border-radius:9px;font-size:15px">J</span><h1>登录 job_get</h1><p>手机号 + 验证码，没有账号会自动注册。</p>
+  <div class="inp"><span>+86</span><span class="v">138 0013 8812</span></div><div style="display:flex;gap:8px"><div class="inp f" style="flex:1"><span class="v">4 8 2 1</span><span style="opacity:.4">_ _</span></div><button class="btn" style="height:40px;margin-top:12px;width:88px;justify-content:center;flex-shrink:0">52s 重发</button></div>
+  <button class="btn pri">登录 / 注册 <span class="k">↵</span></button>
+  <div style="display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:var(--tx2)"><span class="sq" style="background:var(--acc);width:14px;height:14px;border-radius:3px">${I('check', 10, 3)}</span>已同意《用户协议》和《隐私政策》</div>
+  <div class="term"><b>✓</b> ${JG.stats.sources} 个招聘源，每天自动读取<br><b>✓</b> 记住你的要求，不再重复筛选<br><b>✓</b> 按岗位改简历，只用真实经历</div></div></div>`
+}
+function palette() {
+  const R = (ic, t, sub, k, on) => `<div class="pi ${on ? 'on' : ''}"><span class="pic">${I(ic, 15)}</span><span class="pt">${t}</span><span class="ps">${sub || ''}</span>${k ? `<span class="k">${k}</span>` : ''}</div>`
+  return jobs() + `<div class="pscrim"></div><div class="pal"><div class="pin">${I('search', 16)}<span class="pq">腾讯</span><span class="caret"></span><span class="k" style="margin-left:auto">Esc</span></div>
+  <div class="pg">岗位</div>${R('briefcase', '腾讯 · 后台开发工程师', '上海/深圳 · 92% · 3 天后截止', '↵', true)}${R('briefcase', '腾讯 · 客户端开发工程师', '深圳 · 71% · 12-28 截止')}
+  <div class="pg">操作</div>${R('bookmark', '收藏「腾讯 · 后台开发工程师」', '', 'S')}${R('edit', '为它优化简历', '本月还剩 2 次', 'R')}${R('ban', '添加规则：不要腾讯的岗位', '会先给你确认')}
+  <div class="pg">跳转</div>${R('kanban', '投递进度', '', 'G T')}${R('book', '记忆', '', 'G M')}
+  <div class="pf"><span><i class="k">↑</i><i class="k">↓</i> 选择</span><span><i class="k">↵</i> 打开</span><span><i class="k">Tab</i> 切换分类</span></div></div>`
+}
+window.extraScreens = [{ key: 'palette', label: '命令面板' }]
+window.render = (k) => ({ today, jobs, detail, tracker, memory, login, palette }[k] || today)()
+</script>
+<script src="../shared/harness.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>方案五 · 留白 Focus — job_get</title>
+<meta name="claude:search" content="An interactive mockup of one design direction for a campus job-hunting desktop app, with sample data. A floating switcher moves between the today, jobs, detail, tracker, memory and login screens.">
+<style>
+:root{
+  --bg:#f7f6f2; --card:#fffefb; --tx:#1d1c1a; --tx2:#6b6862; --tx3:#a19d95; --line:#e6e3dc; --line2:#d9d5cc;
+  --acc:#2f5d50; --acc-soft:#e6efe9; --warn:#b4690e; --warn-soft:#f7ecdc; --bad:#b3412f; --bad-soft:#f6e3df;
+  --font:'Segoe UI Variable Display','Segoe UI','Microsoft YaHei UI','Noto Sans CJK SC',system-ui,sans-serif;
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--tx);font:15px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+#app{height:100%;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.tb{height:40px;display:flex;align-items:center;padding-left:18px;flex-shrink:0}
+.tb .sp{flex:1}.win{display:flex;height:100%}.win span{width:44px;display:grid;place-items:center;color:var(--tx3)}
+.nav{display:flex;align-items:center;justify-content:center;gap:28px;height:44px;flex-shrink:0;font-size:14px}
+.nav a{color:var(--tx3);cursor:pointer;padding:4px 0;position:relative}
+.nav a:hover{color:var(--tx)}
+.nav a.on{color:var(--tx)}
+.nav a.on::after{content:'';position:absolute;left:50%;bottom:-6px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acc)}
+.nav .logo{position:absolute;left:28px;font-weight:600;color:var(--tx);display:flex;gap:8px;align-items:center}
+.nav .logo i{width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.nav .right{position:absolute;right:28px;display:flex;gap:18px;color:var(--tx3);align-items:center}
+.nav .right kbd{font:11px var(--font);border:1px solid var(--line2);border-radius:5px;padding:1px 6px;color:var(--tx3)}
+.body{flex:1;overflow:auto}
+.col{max-width:700px;margin:0 auto;padding:44px 24px 60px}
+.date{color:var(--tx3);font-size:13px;letter-spacing:.5px}
+.hello{font-size:40px;font-weight:300;line-height:1.3;letter-spacing:-.5px;margin:6px 0 0}
+.hello b{font-weight:600}
+.lede{font-size:18px;color:var(--tx2);margin:12px 0 0;font-weight:300}
+.lede b{color:var(--tx);font-weight:500}
+.q{display:flex;align-items:center;gap:12px;margin-top:22px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.q p{margin:0;flex:1;font-size:14px}
+.q .ic{color:var(--acc)}
+.lnk{color:var(--acc);font-size:14px;font-weight:500;cursor:pointer}
+.lnk.mut{color:var(--tx3);font-weight:400}
+
+.tl{margin-top:40px;position:relative}
+.day{display:grid;grid-template-columns:96px 1fr;gap:0;position:relative}
+.day .d{padding-top:2px;font-size:13px;color:var(--tx3);position:relative}
+.day .d b{display:block;font-size:15px;color:var(--tx);font-weight:600}
+.day .d.hot b{color:var(--bad)}
+.day .items{border-left:1px solid var(--line2);padding:0 0 30px 26px;position:relative}
+.day .items::before{content:'';position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--tx3)}
+.day.hot .items::before{border-color:var(--bad);background:var(--bad)}
+.job{padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.job .co{font-size:13px;color:var(--tx3)}
+.job h3{margin:2px 0 4px;font-size:19px;font-weight:500;letter-spacing:-.2px}
+.job .why{font-size:14px;color:var(--tx2)}
+.job .row{display:flex;gap:18px;align-items:center;margin-top:10px;font-size:13px;color:var(--tx3)}
+.job .row .sp{flex:1}
+.m{font-variant-numeric:tabular-nums;color:var(--acc);font-weight:600}
+.m.mid{color:var(--tx2)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--acc);display:inline-block;margin-right:6px;vertical-align:2px}
+.btn{height:34px;padding:0 16px;border-radius:17px;font-size:13px;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--card)}
+.btn.pri{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.btn.acc{background:var(--acc);color:#fff;border-color:var(--acc)}
+.sechead{display:flex;align-items:baseline;justify-content:space-between;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line2)}
+.sechead h2{margin:0;font-size:15px;font-weight:600}
+.sechead span{font-size:13px;color:var(--tx3)}
+
+/* jobs */
+.seg{display:flex;gap:4px;padding:3px;border-radius:999px;background:#ecebe5;width:max-content;font-size:13px;margin-top:18px}
+.seg span{padding:5px 14px;border-radius:999px;color:var(--tx2)}
+.seg .on{background:var(--card);color:var(--tx);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.ruleline{font-size:13px;color:var(--tx3);margin-top:12px}
+.list .it{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.list .it:hover h3{color:var(--acc)}
+.list h3{margin:0;font-size:18px;font-weight:500}
+.list .co{font-size:13px;color:var(--tx3)}
+.list .r{text-align:right;font-size:13px;color:var(--tx3)}
+.list .r .m{font-size:20px;display:block;line-height:1.2}
+.ddl{font-size:13px}.ddl.danger{color:var(--bad)}.ddl.warn{color:var(--warn)}.ddl.muted{color:var(--tx3)}
+.list .open{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:10px;font-size:14px;color:var(--tx2)}
+
+/* detail reading */
+.read h1{font-size:34px;font-weight:500;letter-spacing:-.5px;line-height:1.25;margin:8px 0 10px}
+.meta{display:flex;gap:20px;font-size:14px;color:var(--tx2);flex-wrap:wrap}
+.big-m{display:flex;align-items:baseline;gap:10px;margin-top:28px;padding:22px 0;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.big-m b{font-size:56px;font-weight:300;color:var(--acc);line-height:1;letter-spacing:-2px}
+.big-m p{margin:0;color:var(--tx2);font-size:15px;max-width:440px}
+.read h4{font-size:13px;color:var(--tx3);font-weight:500;margin:32px 0 8px;letter-spacing:.5px}
+.read ul{margin:0;padding-left:18px}.read li{margin:4px 0}
+.fit{display:flex;flex-wrap:wrap;gap:8px}
+.fit span{font-size:13px;padding:4px 12px;border-radius:999px;background:var(--acc-soft);color:var(--acc)}
+.fit span.n{background:#efede7;color:var(--tx2)}
+.bar{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:28px 0 18px;display:flex;gap:10px}
+
+/* tracker as pipeline per job */
+.pipe{margin-top:30px}
+.pr{display:grid;grid-template-columns:180px 1fr 120px;align-items:center;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pr .n b{display:block;font-weight:500}.pr .n small{color:var(--tx3);font-size:13px}
+.steps{display:flex;align-items:center}
+.st{display:flex;align-items:center;flex:1}
+.st i{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--line2);background:var(--bg);flex-shrink:0}
+.st .l{flex:1;height:1.5px;background:var(--line2)}
+.st.done i{background:var(--acc);border-color:var(--acc)}.st.done .l{background:var(--acc)}
+.st.cur i{background:var(--card);border:3px solid var(--acc);width:14px;height:14px}
+.st.x i{background:var(--bad);border-color:var(--bad)}
+.st:last-child{flex:0}
+.legend{display:grid;grid-template-columns:180px 1fr 120px;gap:20px;font-size:12px;color:var(--tx3);margin-top:28px}
+.legend .ls{display:flex;justify-content:space-between}
+.pr .when{font-size:13px;text-align:right;color:var(--tx2)}.pr .when.hot{color:var(--warn);font-weight:500}
+
+/* memory prose */
+.prose{font-size:22px;font-weight:300;line-height:1.9;margin-top:26px}
+.prose u{text-decoration:none;border-bottom:1.5px solid var(--acc);color:var(--tx);font-weight:400;cursor:text;padding-bottom:1px}
+.prose .rule u{border-bottom-color:var(--bad)}
+.legend2{display:flex;gap:18px;font-size:13px;color:var(--tx3);margin-top:16px}
+.legend2 span::before{content:'';display:inline-block;width:14px;height:2px;background:var(--acc);vertical-align:4px;margin-right:6px}
+.legend2 span.r::before{background:var(--bad)}
+.input{display:flex;align-items:center;gap:10px;margin-top:34px;border-bottom:1.5px solid var(--tx);padding:10px 0;font-size:16px;color:var(--tx3)}
+.input .sp{flex:1}
+
+/* login */
+.login{flex:1;display:flex;align-items:center;justify-content:center}
+.lc{width:380px;text-align:center}
+.lc .mark{width:12px;height:12px;border-radius:50%;background:var(--acc);margin:0 auto}
+.lc h1{font-size:32px;font-weight:300;margin:20px 0 6px;letter-spacing:-.3px}
+.lc p{color:var(--tx2);margin:0 0 30px}
+.fi{height:50px;border-radius:25px;background:var(--card);border:1px solid var(--line2);display:flex;align-items:center;padding:0 20px;gap:12px;margin-top:12px;color:var(--tx3);text-align:left}
+.fi .v{color:var(--tx)}.fi .r{margin-left:auto;color:var(--acc);font-size:14px}
+.lc .btn{width:100%;height:50px;border-radius:25px;justify-content:center;font-size:15px;margin-top:20px}
+.lc .tos{font-size:12px;color:var(--tx3);margin-top:16px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/data.js"></script>
+<script>
+const { icon: I } = JG
+function tb() { return `<header class="tb"><div class="sp"></div><div class="win"><span>${I('min', 14, 1.5)}</span><span>${I('max', 11, 1.5)}</span><span>${I('x', 14, 1.5)}</span></div></header>` }
+function nav(active) {
+  return `<nav class="nav"><span class="logo"><i></i>job_get</span>${JG.nav.map((n) => `<a class="${n.key === active ? 'on' : ''}" data-go="${n.key}">${n.label}</a>`).join('')}<span class="right">${I('search', 16)}<kbd>Ctrl K</kbd><span>设置</span></span></nav>`
+}
+const page = (a, inner) => tb() + nav(a) + `<div class="body">${inner}</div>`
+const jobBlock = (j) => `<div class="job"><div class="co">${j.isNew ? '<span class="dot"></span>' : ''}${j.company} · ${j.cities.join('、')}</div><h3>${j.title}</h3><div class="why">${j.reason}</div>
+<div class="row"><span class="m ${j.match < 85 ? 'mid' : ''}">${j.match}% 匹配</span><span>${j.sources} 个来源</span><span class="sp"></span><span class="lnk mut">已投递</span><span class="lnk mut">收藏</span><span class="lnk" data-go="detail">去投递 →</span></div></div>`
+
+function today() {
+  const J = JG.jobs
+  return page('today', `<div class="col"><div class="date">${JG.today.full}</div><div class="hello">晚上好，<b>${JG.user.name}</b>。</div>
+  <p class="lede">今天有 <b>12 个新岗位</b>符合你的要求。<b>2 个明天截止</b>，别忘了。</p>
+  <div class="q"><span class="ic">${I('sparkles', 16)}</span><p>这周你隐藏了 6 个销售岗位。以后不再推销售类岗位？</p><span class="lnk mut">先不用</span><span class="lnk">好</span></div>
+  <div class="tl">
+   <div class="day hot"><div class="d hot"><b>明天</b>12月18日</div><div class="items">${[J[1], J[2]].map(jobBlock).join('')}</div></div>
+   <div class="day"><div class="d"><b>周日</b>12月20日</div><div class="items">${[J[0], J[3]].map(jobBlock).join('')}</div></div>
+   <div class="day"><div class="d"><b>下周</b>12月26日起</div><div class="items" style="padding-bottom:0">${[J[4]].map(jobBlock).join('')}<div style="margin-top:16px"><span class="lnk" data-go="jobs">还有 8 个新岗位 →</span></div></div></div>
+  </div></div>`)
+}
+
+function jobs() {
+  return page('jobs', `<div class="col" style="padding-top:36px"><div style="display:flex;align-items:baseline;justify-content:space-between"><div class="hello" style="font-size:32px">岗位</div><span style="color:var(--tx3);font-size:14px">${JG.stats.jobs} 个 · ${JG.stats.companies} 家公司</span></div>
+  <div class="seg"><span class="on">最匹配</span><span>截止最近</span><span>最新</span></div>
+  <div class="ruleline">只看上海、杭州 · 不要外包 · 校招 &nbsp;<span class="lnk">改</span></div>
+  <div class="list" style="margin-top:14px">${JG.jobs.map((j, i) => `<div class="it" data-go="detail"><div><div class="co">${j.isNew ? '<span class="dot"></span>' : ''}${j.company} · ${j.cities.join('、')}</div><h3>${j.title}</h3></div><div class="r"><span class="m ${j.match < 85 ? 'mid' : ''}">${j.match}</span><span class="ddl ${JG.ddlLevel(j.days)}">${JG.ddlText(j.days)}</span></div>${i === 0 ? `<div class="open">${j.reason}。<span class="lnk" style="margin-left:8px">展开 →</span></div>` : ''}</div>`).join('')}</div></div>`)
+}
+
+function detail() {
+  const j = JG.jobs[0]
+  return page('jobs', `<div class="col read" style="padding-top:30px"><span class="lnk mut" data-go="jobs">← 岗位</span><div class="date" style="margin-top:22px">${j.company} · ${j.team}</div><h1>${j.title}</h1>
+  <div class="meta"><span>${j.cities.join('、')}</span><span>${j.grad} · ${j.degree}</span><span class="ddl warn">截止 ${j.ddl}，${JG.ddlText(j.days)}</span></div>
+  <div class="big-m"><b>${j.match}%</b><p>${j.reason}。唯一的缺口是 Kafka。</p></div>
+  <div style="display:flex;gap:10px;margin-top:22px"><button class="btn pri">去官网投递 ${I('ext', 13)}</button><button class="btn">按岗位改简历</button><button class="btn">收藏</button><button class="btn" style="border-color:transparent;color:var(--tx3)">不感兴趣</button></div>
+  <h4>AI 摘要</h4><ul>${j.summary.map((s) => `<li>${s}</li>`).join('')}</ul>
+  <h4>和你的简历</h4><div class="fit">${j.hits.map((h) => `<span>✓ ${h}</span>`).join('')}${j.miss.map((h) => `<span class="n">没写 ${h}</span>`).join('')}</div>
+  <h4>任职要求（原文）</h4><p style="margin:0;color:var(--tx2)">2027 届本科及以上，计算机相关专业；熟悉 Go 或 C++；了解分布式系统、缓存、消息队列者优先；有大型互联网公司实习经历者优先。</p>
+  <h4>来源</h4><p style="margin:0;color:var(--tx2);font-size:14px">careers.tencent.com · 浙江大学就业网 · 国聘 &nbsp;<span style="color:var(--tx3)">2 小时前核对</span></p>
+  <div style="height:40px"></div></div>`)
+}
+
+function tracker() {
+  const stages = ['收藏', '投递', '笔试', '面试', 'Offer']
+  const rows = [
+    { c: '美团', t: '后端开发（到店）', s: 2, when: '笔试 12-19 19:00', hot: true },
+    { c: '阿里巴巴', t: '后端开发', s: 3, when: '一面 12-22 14:00' },
+    { c: '字节跳动', t: '后端开发', s: 1, when: '12-02 投递' },
+    { c: '腾讯', t: '后台开发', s: 0, when: '截止 12-20', hot: true },
+    { c: '小红书', t: '后端研发', s: 0, when: '截止 12-31' },
+    { c: '京东', t: '后端开发', s: 1, x: true, when: '12-10 未通过' },
+  ]
+  return page('tracker', `<div class="col" style="max-width:860px"><div class="hello" style="font-size:32px">投递进度</div><p class="lede" style="font-size:16px">6 个岗位在路上。<b>周六晚上有一场笔试</b>。</p>
+  <div class="legend"><span></span><div class="ls">${stages.map((s) => `<span>${s}</span>`).join('')}</div><span></span></div>
+  <div class="pipe">${rows.map((r) => `<div class="pr"><div class="n"><b>${r.c}</b><small>${r.t}</small></div><div class="steps">${stages.map((s, i) => `<div class="st ${r.x && i === r.s + 1 ? 'x' : i < r.s ? 'done' : i === r.s ? 'cur' : ''}"><i></i>${i < stages.length - 1 ? '<span class="l"></span>' : ''}</div>`).join('')}</div><div class="when ${r.hot ? 'hot' : ''}">${r.when}</div></div>`).join('')}</div>
+  <div style="margin-top:22px"><span class="lnk">＋ 手动添加一个岗位</span></div></div>`)
+}
+
+function memory() {
+  return page('memory', `<div class="col"><div class="hello" style="font-size:32px">我记得</div><p class="lede" style="font-size:16px">这些会用在每次搜索、排序和改简历里。点下划线的地方就能改。</p>
+  <div class="prose"><span class="rule">你<u>只看上海和杭州</u>的岗位，<u>不要外包公司</u>。</span>你偏好<u>大厂和金融科技</u>，比起 Java 更喜欢 <u>Go</u>。你是<u>浙江大学</u>的<u>计算机硕士</u>，<u>2027</u> 年毕业。你希望我每天<u>早上 8 点</u>发简报，改简历时<u>语气谦虚</u>。</div>
+  <div class="legend2"><span class="r">一定遵守</span><span>偏好和事实</span></div>
+  <div class="q" style="margin-top:30px"><span class="ic">${I('sparkles', 16)}</span><p>我还注意到你常隐藏销售岗位。要加上“不推销售类岗位”吗？</p><span class="lnk mut">不用</span><span class="lnk">加上</span></div>
+  <div class="input">告诉我一件事……<span class="sp"></span><span class="lnk">记住</span></div></div>`)
+}
+
+function login() {
+  return tb() + `<div class="login"><div class="lc"><div class="mark"></div><h1>找工作，可以安静一点。</h1><p>job_get 替你读招聘网站，只留下值得看的。</p>
+  <div class="fi"><span>+86</span><span class="v">138 0013 8812</span></div><div class="fi"><span>验证码</span><span class="r">获取</span></div>
+  <button class="btn pri">登录 / 注册</button><label class="tos" style="display:flex;gap:8px;justify-content:center;align-items:center"><span style="width:14px;height:14px;border-radius:4px;background:var(--acc);color:#fff;display:grid;place-items:center">${I('check', 10, 3)}</span>我已阅读并同意《用户协议》和《隐私政策》</label></div></div>`
+}
+window.render = (k) => ({ today, jobs, detail, tracker, memory, login }[k] || today)()
+</script>
+<script src="../shared/harness.js"></script>
+</body>
+</html>
