@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>job_get · 5 个界面设计方向</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--tx:#18191c;--tx2:#5b5f68;--tx3:#8b8f98;--line:rgba(0,0,0,.08);--acc:#3f51d8}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:15px/1.6 'Segoe UI','Microsoft YaHei UI','Noto Sans CJK SC',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:48px 28px 80px}
+header h1{font-size:34px;margin:0 0 6px;letter-spacing:-.5px}
+header p{margin:0;color:var(--tx2);max-width:760px}
+.rec{margin:28px 0 8px;padding:18px 20px;border-radius:14px;background:#eef0fd;border:1px solid #dde1fb}
+.rec b{color:var(--acc)}
+.dir{display:grid;grid-template-columns:560px 1fr;gap:28px;padding:32px 0;border-top:1px solid var(--line)}
+.dir:first-of-type{border-top:0}
+.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.08);background:#fff}
+.shot img{display:block;width:100%}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.thumbs a{display:block;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.thumbs img{display:block;width:100%}
+.n{font:600 12px/1 ui-monospace,monospace;color:var(--tx3);letter-spacing:1px}
+.dir h2{margin:6px 0 4px;font-size:24px}
+.dir .sub{color:var(--tx2);margin:0 0 14px}
+.kv{display:grid;grid-template-columns:72px 1fr;gap:6px 12px;font-size:14px;margin:0 0 16px}
+.kv dt{color:var(--tx3)}.kv dd{margin:0}
+.sw{display:flex;gap:6px;margin:0 0 16px}.sw i{width:22px;height:22px;border-radius:6px;border:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:6px}
+.links a{font-size:13px;text-decoration:none;color:var(--tx);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.links a.go{background:var(--tx);color:#fff;border-color:var(--tx)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:6px;background:#e3f4ea;color:#0f7b45;margin-left:8px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+th{background:#fafafa;color:var(--tx2);font-weight:600;border-top:0}
+h3{margin:44px 0 0;font-size:20px}
+footer{margin-top:40px;color:var(--tx3);font-size:13px}
+@media (max-width:980px){.dir{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>job_get 界面重设计 · 5 个方向</h1>
+  <p>同一份数据（浙大计算机硕士小林，2027 届，611 个岗位），用 5 种完全不同的风格、版式和字体各做了 6 屏：今日、岗位、详情、投递进度、记忆、登录。窗口按原型文档的 1200×780。点大图进入可交互的预览，右下角可以切换页面。</p>
+</header>
+
+<div class="rec">我的推荐：<b>以「云母」为主体</b>，把「早报」的写作口吻用在今日简报和推送里，「夜航」的命令面板做成 Ctrl+K。云母最接近原型文档和现在的 Tailwind 配色，改到真实 React 代码里成本最低，还顺手带了深色模式。</div>
+
+<section class="dir">
+  <div>
+    <a class="shot" href="01-mica/index.html#today"><img src="shots/01-mica--today.jpg" alt="云母 今日"></a>
+    <div class="thumbs">
+      <a href="01-mica/index.html#jobs"><img src="shots/01-mica--jobs.jpg" alt=""></a>
+      <a href="01-mica/index.html#detail"><img src="shots/01-mica--detail.jpg" alt=""></a>
+      <a href="01-mica/index.html#tracker"><img src="shots/01-mica--tracker.jpg" alt=""></a>
+      <a href="01-mica/index.html#dark"><img src="shots/01-mica--dark.jpg" alt=""></a>
+      <a href="01-mica/index.html#login"><img src="shots/01-mica--login.jpg" alt=""></a>
+    </div>
+  </div>
+  <div>
+    <span class="n">01</span>
+    <h2>云母 Mica <span class="tag">推荐</span></h2>
+    <p class="sub">像一个原生的 Windows 11 应用：半透明底色、圆角内容层、左侧导航，安静可靠。</p>
+    <dl class="kv"><dt>版式</dt><dd>侧栏 + 内容层；岗位页是左列表右详情；详情也能从右侧抽屉滑出</dd><dt>字体</dt><dd>Segoe UI Variable / 微软雅黑 UI</dd><dt>适合</dt><dd>天天打开、长时间用的主力工具</dd><dt>代价</dt><dd>风格稳，记忆点不如其他几个强</dd></dl>
+    <div class="sw"><i style="background:#3f51d8"></i><i style="background:#eef1f7"></i><i style="background:#fff"></i><i style="background:#0f7b45"></i><i style="background:#c42b1c"></i><i style="background:#1c1f26"></i></div>
+    <div class="links"><a class="go" href="01-mica/index.html#today">打开预览</a><a href="01-mica/index.html#jobs">岗位</a><a href="01-mica/index.html#detail">详情</a><a href="01-mica/index.html#tracker">投递进度</a><a href="01-mica/index.html#memory">记忆</a><a href="01-mica/index.html#login">登录</a><a href="01-mica/index.html#dark">深色</a></div>
+  </div>
+</section>
+
+<section class="dir">
+  <div>
+    <a class="shot" href="02-editorial/index.html#today"><img src="shots/02-editorial--today.jpg" alt="早报 今日"></a>
+    <div class="thumbs">
+      <a href="02-editorial/index.html#jobs"><img src="shots/02-editorial--jobs.jpg" alt=""></a>
+      <a href="02-editorial/index.html#detail"><img src="shots/02-editorial--detail.jpg" alt=""></a>
+      <a href="02-editorial/index.html#tracker"><img src="shots/02-editorial--tracker.jpg" alt=""></a>
+      <a href="02-editorial/index.html#memory"><img src="shots/02-editorial--memory.jpg" alt=""></a>
+      <a href="02-editorial/index.html#login"><img src="shots/02-editorial--login.jpg" alt=""></a>
+    </div>
+  </div>
+  <div>
+    <span class="n">02</span>
+    <h2>早报 Editorial</h2>
+    <p class="sub">把每天的岗位做成一份报纸：报头、头条、编者按、分栏和细线，宋体标题配朱红色。</p>
+    <dl class="kv"><dt>版式</dt><dd>顶部横向菜单，今日页三栏排版；岗位是带细线的表格；投递进度是台账加本周日程</dd><dt>字体</dt><dd>思源宋体（标题）+ 无衬线正文</dd><dt>适合</dt><dd>想让产品有态度、有辨识度；也适合做每日推送邮件和营销图</dd><dt>代价</dt><dd>信息密度高，新用户第一眼需要适应；高频操作的按钮不够显眼</dd></dl>
+    <div class="sw"><i style="background:#f5f0e6"></i><i style="background:#1c1a17"></i><i style="background:#b8321f"></i><i style="background:#a8650a"></i></div>
+    <div class="links"><a class="go" href="02-editorial/index.html#today">打开预览</a><a href="02-editorial/index.html#jobs">岗位</a><a href="02-editorial/index.html#detail">详情</a><a href="02-editorial/index.html#tracker">投递进度</a><a href="02-editorial/index.html#memory">记忆</a><a href="02-editorial/index.html#login">登录</a></div>
+  </div>
+</section>
+
+<section class="dir">
+  <div>
+    <a class="shot" href="03-night/index.html#today"><img src="shots/03-night--today.jpg" alt="夜航 今日"></a>
+    <div class="thumbs">
+      <a href="03-night/index.html#jobs"><img src="shots/03-night--jobs.jpg" alt=""></a>
+      <a href="03-night/index.html#palette"><img src="shots/03-night--palette.jpg" alt=""></a>
+      <a href="03-night/index.html#tracker"><img src="shots/03-night--tracker.jpg" alt=""></a>
+      <a href="03-night/index.html#memory"><img src="shots/03-night--memory.jpg" alt=""></a>
+      <a href="03-night/index.html#login"><img src="shots/03-night--login.jpg" alt=""></a>
+    </div>
+  </div>
+  <div>
+    <span class="n">03</span>
+    <h2>夜航 Command</h2>
+    <p class="sub">深色、荧光绿、等宽字体，像给工程师用的指挥台。键盘优先，Ctrl+K 命令面板能做所有事。</p>
+    <dl class="kv"><dt>版式</dt><dd>52px 图标栏 + 顶部命令栏；今日页右侧是 AI 助手栏；记忆写成配置代码</dd><dt>字体</dt><dd>等宽（元数据）+ 无衬线</dd><dt>适合</dt><dd>主打计算机方向的同学，强调效率和"极客感"</dd><dt>代价</dt><dd>受众偏窄，非技术岗用户可能觉得冷</dd></dl>
+    <div class="sw"><i style="background:#0b0d10"></i><i style="background:#161a20"></i><i style="background:#c4f24a"></i><i style="background:#ff6b5e"></i></div>
+    <div class="links"><a class="go" href="03-night/index.html#today">打开预览</a><a href="03-night/index.html#jobs">岗位</a><a href="03-night/index.html#palette">命令面板</a><a href="03-night/index.html#tracker">投递进度</a><a href="03-night/index.html#memory">记忆</a><a href="03-night/index.html#login">登录</a></div>
+  </div>
+</section>
+
+<section class="dir">
+  <div>
+    <a class="shot" href="04-bento/index.html#today"><img src="shots/04-bento--today.jpg" alt="元气 今日"></a>
+    <div class="thumbs">
+      <a href="04-bento/index.html#jobs"><img src="shots/04-bento--jobs.jpg" alt=""></a>
+      <a href="04-bento/index.html#detail"><img src="shots/04-bento--detail.jpg" alt=""></a>
+      <a href="04-bento/index.html#tracker"><img src="shots/04-bento--tracker.jpg" alt=""></a>
+      <a href="04-bento/index.html#memory"><img src="shots/04-bento--memory.jpg" alt=""></a>
+      <a href="04-bento/index.html#login"><img src="shots/04-bento--login.jpg" alt=""></a>
+    </div>
+  </div>
+  <div>
+    <span class="n">04</span>
+    <h2>元气 Bento</h2>
+    <p class="sub">便当格布局、粗黑描边、硬阴影和糖果色，年轻、有活力，像一款学生会爱发朋友圈的 App。</p>
+    <dl class="kv"><dt>版式</dt><dd>顶部胶囊导航；今日页是大小不一的格子；岗位是三列卡片；记忆是便利贴</dd><dt>字体</dt><dd>粗体无衬线，大字号</dd><dt>适合</dt><dd>面向大学生的品牌感和传播，小红书、海报很好看</dd><dt>代价</dt><dd>一屏能放的信息少；天天用可能会觉得吵</dd></dl>
+    <div class="sw"><i style="background:#fbf6ee"></i><i style="background:#ffe066"></i><i style="background:#8be3c4"></i><i style="background:#ff8a6b"></i><i style="background:#c3b1ff"></i><i style="background:#191919"></i></div>
+    <div class="links"><a class="go" href="04-bento/index.html#today">打开预览</a><a href="04-bento/index.html#jobs">岗位</a><a href="04-bento/index.html#detail">详情</a><a href="04-bento/index.html#tracker">投递进度</a><a href="04-bento/index.html#memory">记忆</a><a href="04-bento/index.html#login">登录</a></div>
+  </div>
+</section>
+
+<section class="dir">
+  <div>
+    <a class="shot" href="05-focus/index.html#today"><img src="shots/05-focus--today.jpg" alt="留白 今日"></a>
+    <div class="thumbs">
+      <a href="05-focus/index.html#jobs"><img src="shots/05-focus--jobs.jpg" alt=""></a>
+      <a href="05-focus/index.html#detail"><img src="shots/05-focus--detail.jpg" alt=""></a>
+      <a href="05-focus/index.html#tracker"><img src="shots/05-focus--tracker.jpg" alt=""></a>
+      <a href="05-focus/index.html#memory"><img src="shots/05-focus--memory.jpg" alt=""></a>
+      <a href="05-focus/index.html#login"><img src="shots/05-focus--login.jpg" alt=""></a>
+    </div>
+  </div>
+  <div>
+    <span class="n">05</span>
+    <h2>留白 Focus</h2>
+    <p class="sub">没有侧栏，大量留白，墨绿点缀。今日页是一条按截止日排的时间线，"找工作，可以安静一点"。</p>
+    <dl class="kv"><dt>版式</dt><dd>居中文字导航，单栏阅读；投递进度用每个岗位的阶段条，不用看板</dd><dt>字体</dt><dd>细体大标题 + 无衬线正文</dd><dt>适合</dt><dd>想减轻求职焦虑、突出"替你筛好了"的定位</dd><dt>代价</dt><dd>一屏信息最少，岗位多时要滚动；对重度用户偏慢</dd></dl>
+    <div class="sw"><i style="background:#f7f6f2"></i><i style="background:#2f5d50"></i><i style="background:#1d1c1a"></i><i style="background:#b4690e"></i></div>
+    <div class="links"><a class="go" href="05-focus/index.html#today">打开预览</a><a href="05-focus/index.html#jobs">岗位</a><a href="05-focus/index.html#detail">详情</a><a href="05-focus/index.html#tracker">投递进度</a><a href="05-focus/index.html#memory">记忆</a><a href="05-focus/index.html#login">登录</a></div>
+  </div>
+</section>
+
+<h3>放在一起比</h3>
+<table>
+  <tr><th></th><th>云母</th><th>早报</th><th>夜航</th><th>元气</th><th>留白</th></tr>
+  <tr><td>一屏信息量</td><td>中高</td><td>高</td><td>高</td><td>低</td><td>低</td></tr>
+  <tr><td>辨识度</td><td>中</td><td>很高</td><td>高</td><td>很高</td><td>中</td></tr>
+  <tr><td>离原型文档多远</td><td>最近</td><td>中</td><td>中</td><td>远</td><td>中</td></tr>
+  <tr><td>改进 React 的工作量</td><td>小</td><td>中</td><td>中</td><td>中</td><td>小</td></tr>
+  <tr><td>深色模式</td><td>已做</td><td>难</td><td>本身就是</td><td>难</td><td>容易</td></tr>
+  <tr><td>最适合</td><td>主力工具</td><td>简报和推送</td><td>技术岗用户</td><td>品牌和营销</td><td>减压定位</td></tr>
+</table>
+
+<footer>静态 HTML 设计稿，放在仓库的 design/ 目录，用的是假数据，还没接到真实的 React 代码。分支 design/ui-directions。</footer>
+</div>
+</body>
+</html>

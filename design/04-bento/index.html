@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>方案四 · 元气 Bento — job_get</title>
+<style>
+:root{
+  --bg:#fbf6ee; --ink:#191919; --ink-2:#55524c; --ink-3:#8f8a80; --card:#ffffff;
+  --lemon:#ffe066; --mint:#8be3c4; --coral:#ff8a6b; --lilac:#c3b1ff; --sky:#8fd0ff; --pink:#ffb3cf;
+  --line:2px solid var(--ink); --sh:4px 4px 0 var(--ink); --sh-s:2px 2px 0 var(--ink);
+  --font:'HarmonyOS Sans SC','MiSans','Microsoft YaHei UI','Noto Sans CJK SC',system-ui,sans-serif;
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 var(--font);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(25,25,25,.07) 1px,transparent 1px);background-size:18px 18px}
+#app{height:100%;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.tb{height:40px;display:flex;align-items:center;padding-left:16px;flex-shrink:0}
+.tb .sp{flex:1}.win{display:flex;height:100%}.win span{width:44px;display:grid;place-items:center}
+.top{display:flex;align-items:center;gap:14px;padding:0 28px 14px;flex-shrink:0}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px;letter-spacing:-.3px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--lemon);border:var(--line);box-shadow:var(--sh-s);display:grid;place-items:center;font-style:normal;font-size:15px;transform:rotate(-6deg)}
+.pills{display:flex;gap:4px;padding:4px;border:var(--line);border-radius:999px;background:#fff;box-shadow:var(--sh-s);margin-left:14px}
+.pills a{height:32px;display:flex;align-items:center;gap:6px;padding:0 14px;border-radius:999px;font-weight:700;font-size:13px;cursor:pointer;color:var(--ink-2)}
+.pills a:hover{background:#f3eee4}
+.pills a.on{background:var(--ink);color:#fff}
+.top .sp{flex:1}
+.ibtn{width:38px;height:38px;border:var(--line);border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:var(--sh-s)}
+.av{width:38px;height:38px;border:var(--line);border-radius:50%;background:var(--pink);display:grid;place-items:center;font-weight:800}
+.vip{height:38px;padding:0 14px;border:var(--line);border-radius:12px;background:var(--lemon);font-weight:800;display:flex;align-items:center;gap:6px;box-shadow:var(--sh-s)}
+.body{flex:1;overflow:auto;padding:4px 28px 32px}
+
+.b{background:var(--card);border:var(--line);border-radius:22px;box-shadow:var(--sh);padding:18px;position:relative;overflow:hidden}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(0,auto);gap:16px}
+.lab{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;padding:3px 10px;border:var(--line);border-radius:999px;background:#fff}
+.big{font-size:34px;font-weight:900;line-height:1.15;letter-spacing:-.5px;margin:10px 0 6px}
+.huge{font-size:84px;font-weight:900;line-height:.9;letter-spacing:-3px}
+.btn{height:38px;display:inline-flex;align-items:center;gap:6px;padding:0 16px;border:var(--line);border-radius:12px;font-weight:800;background:#fff;box-shadow:var(--sh-s);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.lemon{background:var(--lemon)}.btn.mint{background:var(--mint)}
+.sticker{position:absolute;font-weight:900;font-size:13px;padding:6px 12px;border:var(--line);border-radius:999px;background:var(--coral);box-shadow:var(--sh-s);transform:rotate(8deg)}
+.mk{width:44px;height:44px;border:var(--line);border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:18px;flex-shrink:0}
+.chip{display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:700;border:1.5px solid var(--ink);background:#fff}
+.chip.hot{background:var(--coral)}.chip.warm{background:var(--lemon)}.chip.ok{background:var(--mint)}.chip.soft{background:#f1ece2;border-color:transparent;color:var(--ink-2)}
+
+/* today */
+.greet{grid-column:span 7;background:var(--lilac);min-height:208px}
+.greet .huge{font-size:56px;letter-spacing:-1.5px}
+.count{grid-column:span 5;background:var(--coral);display:flex;flex-direction:column}
+.count .row{display:flex;align-items:flex-end;gap:10px;margin-top:6px}
+.count .huge{font-size:96px}
+.count .t{font-weight:800;font-size:20px;line-height:1.2;padding-bottom:10px}
+.count .sp{flex:1}
+.mini{grid-column:span 3;min-height:140px;display:flex;flex-direction:column;justify-content:space-between}
+.mini b{font-size:44px;font-weight:900;letter-spacing:-1px;line-height:1}
+.mini span{font-weight:700;color:var(--ink-2)}
+.agent{grid-column:span 6;background:var(--mint)}
+.bubble{background:#fff;border:var(--line);border-radius:18px 18px 18px 4px;padding:12px 14px;font-weight:700;font-size:15px;margin:12px 0}
+.jobt{grid-column:span 4;display:flex;flex-direction:column;gap:10px}
+.jobt .h{display:flex;gap:12px;align-items:center}
+.jobt .h b{display:block;font-weight:900;font-size:16px;line-height:1.25}
+.jobt .h small{font-weight:700;color:var(--ink-2)}
+.why{background:#f6f1e7;border-radius:14px;padding:10px 12px;font-size:13px;font-weight:600}
+.ring{width:56px;height:56px;border:var(--line);border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:15px;margin-left:auto;flex-shrink:0}
+.sec-t{grid-column:span 12;display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.sec-t h2{margin:0;font-size:22px;font-weight:900}
+
+/* jobs */
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.fchip{height:36px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border:var(--line);border-radius:999px;background:#fff;font-weight:800;font-size:13px}
+.fchip.on{background:var(--ink);color:#fff}
+.rule{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ink-2);margin-left:auto}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.jc{display:flex;flex-direction:column;gap:12px;padding:16px}
+.jc .h{display:flex;gap:12px;align-items:flex-start}
+.jc .h b{display:block;font-weight:900;font-size:16px;line-height:1.3}
+.jc .h small{font-weight:700;color:var(--ink-2)}
+.jc .f{display:flex;gap:8px;margin-top:auto}
+.jc .f .btn{height:34px;padding:0 12px;font-size:13px}
+.newb{position:absolute;top:-2px;right:18px;background:var(--lemon);border:var(--line);border-top:0;border-radius:0 0 10px 10px;font-weight:900;font-size:11px;padding:2px 8px}
+
+/* sheet */
+.scrim{position:fixed;inset:40px 0 0 0;background:rgba(25,25,25,.35)}
+.sheet{position:fixed;left:50%;top:70px;transform:translateX(-50%);width:820px;bottom:24px;background:var(--bg);border:var(--line);border-radius:26px;box-shadow:8px 8px 0 var(--ink);overflow:auto}
+.sheet .hd{background:var(--sky);border-bottom:var(--line);padding:22px 26px;display:flex;gap:16px;align-items:center;position:relative}
+.sheet .hd h1{margin:0;font-size:28px;font-weight:900;letter-spacing:-.5px}
+.sheet .bd{padding:20px 26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tick{display:flex;gap:8px;align-items:center;font-weight:700;padding:4px 0}
+.tick i{width:22px;height:22px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-style:normal;font-size:12px;background:var(--mint)}
+.tick.n i{background:#fff}
+
+/* tracker */
+.lanes{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.lane{border:var(--line);border-radius:20px;padding:10px;min-height:400px;background:rgba(255,255,255,.55)}
+.lane h3{margin:0 0 10px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:900;padding:6px 8px;border-radius:12px;border:var(--line)}
+.lane h3 span{margin-left:auto;background:#fff;border:1.5px solid var(--ink);border-radius:999px;font-size:12px;padding:0 8px}
+.kc{background:#fff;border:var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px;box-shadow:var(--sh-s)}
+.kc b{display:block;font-weight:900}.kc small{font-weight:700;color:var(--ink-2)}
+.kc.alert{background:var(--lemon);transform:rotate(-1.5deg)}
+.drop{border:2px dashed var(--ink-3);border-radius:14px;height:80px;display:grid;place-items:center;font-weight:800;color:var(--ink-3)}
+
+/* memory */
+.notes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.note{border:var(--line);border-radius:6px 6px 20px 6px;padding:14px;min-height:130px;box-shadow:var(--sh);display:flex;flex-direction:column}
+.note b{font-size:16px;font-weight:900;line-height:1.35;flex:1}
+.note small{font-weight:700;color:rgba(0,0,0,.55);margin-top:10px;display:flex;justify-content:space-between}
+.chatbar{display:flex;align-items:center;gap:10px;border:var(--line);border-radius:18px;background:#fff;box-shadow:var(--sh);padding:8px 8px 8px 16px;font-weight:700;color:var(--ink-3)}
+.chatbar .sp{flex:1}
+
+/* login */
+.login{flex:1;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;padding:10px 40px 40px;align-items:center}
+.login h1{font-size:68px;font-weight:900;line-height:1.05;letter-spacing:-2px;margin:14px 0}
+.login h1 mark{background:var(--lemon);padding:0 8px;border:var(--line);border-radius:14px;display:inline-block;transform:rotate(-2deg)}
+.login p{font-size:17px;font-weight:600;color:var(--ink-2);max-width:460px}
+.form{background:#fff;border:var(--line);border-radius:26px;box-shadow:8px 8px 0 var(--ink);padding:28px}
+.form h2{margin:0 0 4px;font-size:24px;font-weight:900}
+.inp{height:48px;border:var(--line);border-radius:14px;display:flex;align-items:center;gap:10px;padding:0 14px;margin-top:12px;font-weight:700;color:var(--ink-3)}
+.inp .v{color:var(--ink)}
+.form .btn{width:100%;justify-content:center;height:50px;font-size:16px;margin-top:18px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/data.js"></script>
+<script>
+const { icon: I } = JG
+const pal = ['var(--sky)', 'var(--lilac)', 'var(--mint)', 'var(--lemon)', 'var(--pink)', 'var(--coral)']
+const mk = (j, i = j.id) => `<span class="mk" style="background:${pal[i % pal.length]}">${j.mark}</span>`
+const ddlChip = (d) => `<span class="chip ${d <= 1 ? 'hot' : d <= 3 ? 'warm' : 'soft'}">${I('clock', 12, 2.2)}${JG.ddlText(d)}</span>`
+const ringBg = (m) => (m >= 85 ? 'var(--mint)' : m >= 70 ? 'var(--sky)' : '#eee')
+function tb() { return `<header class="tb"><span style="font-weight:800;font-size:12px;color:var(--ink-3)">job_get</span><div class="sp"></div><div class="win"><span>${I('min', 14, 2)}</span><span>${I('max', 11, 2)}</span><span>${I('x', 14, 2)}</span></div></header>` }
+function topbar(active) {
+  return `<div class="top"><div class="logo"><i>J</i>job_get</div><nav class="pills">${JG.nav.slice(0, 5).map((n) => `<a class="${n.key === active ? 'on' : ''}" data-go="${n.key}">${n.label}</a>`).join('')}</nav><div class="sp"></div><span class="ibtn">${I('search', 18, 2.2)}</span><span class="ibtn">${I('plus', 18, 2.2)}</span><span class="vip">${I('star', 16, 2.2)}VIP</span><span class="av">林</span></div>`
+}
+const page = (a, inner) => tb() + topbar(a) + `<div class="body">${inner}</div>`
+function jobTile(j, span = 4, i) {
+  return `<article class="b jobt" style="grid-column:span ${span}">${j.isNew ? '<span class="newb">NEW!</span>' : ''}<div class="h">${mk(j, i)}<div><b>${j.title}</b><small>${j.company} · ${j.cities.join('/')}</small></div></div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap">${ddlChip(j.days)}<span class="chip ok">${j.match}% 匹配</span></div><div class="why">✨ ${j.reason}</div>
+  <div style="display:flex;gap:8px;margin-top:auto"><button class="btn" style="height:34px">${I('bookmark', 14, 2.2)}</button><button class="btn dark" style="height:34px;flex:1;justify-content:center" data-go="detail">看看</button></div></article>`
+}
+
+function today() {
+  const J = JG.jobs
+  return page('today', `<div class="bento">
+  <section class="b greet"><span class="lab">${JG.today.date} · ${JG.today.weekday}</span><div class="huge" style="margin-top:14px">晚上好，${JG.user.name} 👋</div><p style="font-weight:700;font-size:16px;margin:10px 0 0;max-width:440px">今天帮你捞到 <b style="background:#fff;padding:0 6px;border-radius:6px;border:1.5px solid var(--ink)">12</b> 个新岗位，都按“只看上海、杭州，不要外包”筛过了。</p>
+  <div style="display:flex;gap:10px;margin-top:16px"><button class="btn dark" data-go="jobs">看新岗位 ${I('arrow', 15, 2.2)}</button><button class="btn">${I('bell', 15, 2.2)}简报设置</button></div><span class="sticker" style="right:22px;top:20px">本周 3 个截止</span></section>
+  <section class="b count"><span class="lab">${I('flame', 13, 2.2)}最急的</span><div class="row"><span class="huge">1</span><div class="t">天后<br>截止</div></div><div style="font-weight:900;font-size:17px">蚂蚁集团 · 服务端研发</div><div style="font-weight:700;opacity:.75">还有字节跳动也是明天</div><div class="sp"></div><div style="display:flex;gap:8px;margin-top:12px"><button class="btn lemon">去投递 ${I('ext', 14, 2.2)}</button><button class="btn">已投递</button></div></section>
+  <section class="b mini" style="background:var(--lemon)"><span class="lab">投递中</span><div><b>5</b><span> 份申请</span></div></section>
+  <section class="b mini" style="background:var(--sky)"><span class="lab">笔试</span><div><b>12·19</b><span> 19:00 美团</span></div></section>
+  <section class="b agent"><span class="lab">${I('sparkles', 13, 2.2)}我注意到</span><div class="bubble">这周你隐藏了 6 个销售岗位。以后不再给你推销售类岗位？</div><div style="display:flex;gap:8px"><button class="btn dark">好，不再推</button><button class="btn">先不用</button></div></section>
+  <div class="sec-t"><h2>今天给你挑的 ✨</h2><button class="btn" data-go="jobs">全部 ${JG.stats.jobs} 个 ${I('arrow', 14, 2.2)}</button></div>
+  ${[J[0], J[7], J[3]].map((j, i) => jobTile(j, 4, i)).join('')}
+  </div>`)
+}
+
+function jobs() {
+  return page('jobs', `<div class="filters"><span class="fchip on">全部 ${JG.stats.jobs}</span><span class="fchip">✦ 新岗位 12</span><span class="fchip">本周截止 3</span><span class="fchip">上海 · 杭州 ▾</span><span class="fchip">校招 ▾</span><span class="rule">${I('book', 14, 2.2)}按你的规则：不要外包 · <u>改</u></span></div>
+  <div class="grid3">${JG.jobs.slice(0, 6).map((j, i) => `<article class="b jc">${j.isNew ? '<span class="newb">NEW!</span>' : ''}<div class="h">${mk(j, i)}<div style="flex:1;min-width:0"><b>${j.title}</b><small>${j.company}</small></div><span class="ring" style="background:${ringBg(j.match)}">${j.match}</span></div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip soft">${I('pin', 12, 2.2)}${j.cities.join('/')}</span>${ddlChip(j.days)}</div><div class="why">✨ ${j.reason}</div>
+  <div class="f"><button class="btn">${I('eye', 14, 2.2)}</button><button class="btn">${I('bookmark', 14, 2.2)}收藏</button><button class="btn dark" style="flex:1;justify-content:center" data-go="detail">详情</button></div></article>`).join('')}</div>`)
+}
+
+function detail() {
+  const j = JG.jobs[0]
+  return jobs() + `<div class="scrim"></div><div class="sheet"><div class="hd">${mk(j, 0)}<div style="flex:1"><div style="font-weight:800">${j.company} · ${j.team}</div><h1>${j.title}</h1><div style="display:flex;gap:6px;margin-top:8px"><span class="chip">${I('pin', 12, 2.2)}${j.cities.join('、')}</span><span class="chip">${j.degree}</span>${ddlChip(j.days)}</div></div><span class="ring" style="width:80px;height:80px;font-size:24px;background:var(--mint);box-shadow:var(--sh-s)">${j.match}%</span><span class="ibtn" style="position:absolute;right:18px;top:16px;width:32px;height:32px">${I('x', 16, 2.4)}</span></div>
+  <div style="padding:16px 26px 0;display:flex;gap:10px"><button class="btn dark">去官网投递 ${I('ext', 14, 2.2)}</button><button class="btn lemon">${I('sparkles', 14, 2.2)}按岗位改简历</button><button class="btn">${I('bookmark', 14, 2.2)}收藏</button></div>
+  <div class="bd"><div class="b" style="background:var(--lilac)"><span class="lab">AI 帮你划重点</span><ul style="font-weight:700;padding-left:18px;margin:10px 0 0">${j.summary.map((s) => `<li>${s}</li>`).join('')}</ul></div>
+  <div class="b" style="background:var(--mint)"><span class="lab">为什么是你</span><div style="margin-top:8px">${j.hits.map((h) => `<div class="tick"><i>✓</i>${h}</div>`).join('')}${j.miss.map((h) => `<div class="tick n"><i>?</i>简历里没写 ${h}</div>`).join('')}</div></div>
+  <div class="b" style="grid-column:span 2"><span class="lab">岗位要求 · 原文</span><p style="margin:10px 0 0;font-weight:600;color:var(--ink-2)">2027 届本科及以上，计算机相关专业；熟悉 Go 或 C++；了解分布式系统、缓存、消息队列者优先；有大型互联网公司实习经历者优先。</p><p style="margin:10px 0 0;font-size:12px;font-weight:700;color:var(--ink-3)">来源：careers.tencent.com · 浙江大学就业网 · 国聘 · 2 小时前核对</p></div></div></div>`
+}
+
+function tracker() {
+  const bg = { saved: '#fff', applied: 'var(--sky)', test: 'var(--lemon)', interview: 'var(--lilac)', offer: 'var(--mint)', rejected: '#eee' }
+  const em = { saved: '⭐', applied: '📮', test: '✍️', interview: '🎤', offer: '🎉', rejected: '🫠' }
+  return page('tracker', `<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px"><div style="font-size:26px;font-weight:900">投递进度 <span style="font-size:15px;color:var(--ink-2)">8 份在路上，冲！</span></div><button class="btn dark">＋ 手动添加</button></div>
+  <div class="lanes">${JG.tracker.map((c, ci) => `<section class="lane"><h3 style="background:${bg[c.key]}">${em[c.key]} ${c.name}<span>${c.items.length}</span></h3>${c.items.length ? c.items.map((k) => `<div class="kc ${k.alert ? 'alert' : ''}"><b>${k.c}</b><small>${k.t}</small><div style="margin-top:6px"><span class="chip soft">${I(k.alert ? 'bell' : 'cal', 12, 2.2)}${k.meta}</span></div></div>`).join('') : '<div class="drop">拖过来 🎯</div>'}</section>`).join('')}</div>`)
+}
+
+function memory() {
+  const M = JG.memory
+  const n = (it, bg, tag) => `<div class="note" style="background:${bg}"><span class="lab" style="align-self:flex-start;margin-bottom:10px">${tag}</span><b>${it.text}</b><small><span>${it.src}</span><span>${I('edit', 14, 2.2)} ${I('trash', 14, 2.2)}</span></small></div>`
+  return page('memory', `<div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px"><div><div style="font-size:30px;font-weight:900;letter-spacing:-.5px">我记住的关于你 🧠</div><div style="font-weight:700;color:var(--ink-2)">每次帮你找岗位、改简历都照着来。不对就撕掉重写。</div></div><span class="lab" style="background:var(--mint);height:30px">从操作中学习 · 开</span></div>
+  <div class="chatbar" style="margin-top:18px">${I('sparkles', 18, 2.2)}跟我说一句，比如“不要北京的岗位”<div class="sp"></div><button class="btn dark">记住</button></div>
+  <div class="b" style="background:var(--lemon);margin-top:18px;display:flex;align-items:center;gap:14px;padding:14px 18px"><span style="font-size:26px">🤔</span><div style="flex:1;font-weight:800;font-size:16px">我学到一条新规律：以后不再推销售类岗位？</div><button class="btn dark">好</button><button class="btn">不用</button></div>
+  <div class="notes">${M.rules.map((it) => n(it, 'var(--coral)', '🚫 规则')).join('')}${M.prefs.map((it) => n(it, 'var(--pink)', '💗 偏好')).join('')}${M.instr.map((it) => n(it, 'var(--sky)', '⏰ 指令')).join('')}${M.facts.map((it) => n(it, 'var(--mint)', '🎓 关于你')).join('')}<div class="note" style="background:#fff;border-style:dashed;box-shadow:none;align-items:center;justify-content:center;color:var(--ink-3);font-weight:900">＋ 新便签</div></div>`)
+}
+
+function login() {
+  return tb() + `<div class="login"><div><span class="lab" style="background:var(--mint)">🎓 校招 AI 助手 · 内测中</span><h1>网申截止日<br><mark>不再错过</mark></h1><p>${JG.stats.sources} 个招聘源汇成一个列表，记住你的要求，按岗位改简历。每天早上一份新岗位简报。</p>
+  <div style="display:flex;gap:10px;margin-top:22px"><span class="chip ok" style="height:32px;font-size:13px">📋 ${JG.stats.jobs} 个在招岗位</span><span class="chip warm" style="height:32px;font-size:13px">🏢 ${JG.stats.companies} 家公司</span></div></div>
+  <div class="form"><h2>登录 / 注册 👋</h2><div style="font-weight:700;color:var(--ink-2)">用手机号就行，没账号会自动注册</div>
+  <div class="inp"><span>+86</span><span class="v">138 0013 8812</span></div><div style="display:flex;gap:10px"><div class="inp" style="flex:1">短信验证码</div><button class="btn" style="height:48px;margin-top:12px;width:auto">获取验证码</button></div>
+  <button class="btn dark">开始找工作 ${I('arrow', 16, 2.4)}</button><div style="display:flex;gap:8px;align-items:center;margin-top:14px;font-size:12px;font-weight:700;color:var(--ink-2)"><span class="chip ok" style="width:20px;height:20px;padding:0;justify-content:center">${I('check', 11, 3)}</span>我已阅读并同意《用户协议》和《隐私政策》</div></div></div>`
+}
+window.render = (k) => ({ today, jobs, detail, tracker, memory, login }[k] || today)()
+</script>
+<script src="../shared/harness.js"></script>
+</body>
+</html>
