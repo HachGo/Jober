@@ -94,36 +94,27 @@ export function Login() {
   const benefits: MessageKey[] = ['login.benefit1', 'login.benefit2', 'login.benefit3']
 
   return (
-    <div className="flex h-full flex-col">
+    <div className="flex h-full flex-col bg-[radial-gradient(600px_420px_at_25%_30%,rgb(91_108_240/0.5),transparent_70%),radial-gradient(520px_420px_at_78%_70%,rgb(176_112_240/0.4),transparent_70%),radial-gradient(400px_300px_at_70%_20%,rgb(120_200_255/0.45),transparent_70%)]">
       <TitleBar showSearch={false} />
-      <div className="flex min-h-0 flex-1">
-        <aside className="relative hidden flex-1 flex-col justify-center overflow-hidden bg-gradient-to-br from-[#4F46E5] via-[#6366F1] to-[#818CF8] px-14 text-white md:flex">
-          <div className="absolute -right-24 -top-24 size-80 rounded-full bg-white/10" />
-          <div className="absolute -bottom-32 -left-16 size-96 rounded-full bg-white/5" />
-          <h1 className="relative text-3xl font-semibold">job_get</h1>
-          <p className="relative mt-2 text-white/80">{t('app.tagline')}</p>
-          <ul className="relative mt-10 space-y-4">
+      <div className="flex min-h-0 flex-1 items-center justify-center overflow-y-auto px-6 py-8">
+        <section className="animate-enter w-full max-w-[400px] rounded-[14px] border border-selected bg-surface/85 px-9 pb-7 pt-9 shadow-[0_24px_60px_rgb(30_40_90/0.18)] backdrop-blur-[30px]">
+          <span className="grid size-10 place-items-center rounded-[10px] bg-gradient-to-br from-[#5b6cf0] to-[#3f51d8] text-lg font-bold text-white shadow-[0_2px_6px_rgb(63_81_216/0.4)]">
+            J
+          </span>
+          <h1 className="mt-4 text-[22px] font-semibold">{t('login.title')}</h1>
+          <p className="mt-0.5 text-muted">{t('app.tagline')}</p>
+          <ul className="mt-4 space-y-1.5 text-[13px] text-muted">
             {benefits.map((k) => (
-              <li key={k} className="flex items-center gap-3">
-                <span className="grid size-6 place-items-center rounded-full bg-white/20">
-                  <Check size={14} strokeWidth={2.5} />
-                </span>
+              <li key={k} className="flex items-center gap-2">
+                <Check size={14} strokeWidth={2.5} className="shrink-0 text-primary" />
                 {t(k)}
               </li>
             ))}
           </ul>
-        </aside>
-
-        <section className="flex flex-1 items-center justify-center bg-surface px-8">
-          <form onSubmit={submit} noValidate className="animate-enter w-full max-w-sm space-y-4">
-            <div className="mb-8 md:hidden">
-              <h1 className="text-2xl font-semibold">job_get</h1>
-              <p className="text-muted">{t('app.tagline')}</p>
-            </div>
-
+          <form onSubmit={submit} noValidate className="mt-6 space-y-4">
             <div>
               <div className="flex">
-                <span className="grid h-10 place-items-center rounded-l-[8px] border border-r-0 border-border bg-bg px-3 text-muted">
+                <span className="grid h-10 place-items-center rounded-l-[8px] border border-b-2 border-r-0 border-border border-b-border-strong bg-neutral-soft px-3 text-muted">
                   +86
                 </span>
                 <Input
