@@ -16,8 +16,8 @@ interface Usage {
 
 function Row({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <div className="flex min-h-12 items-center justify-between gap-4 border-b border-border py-2 last:border-0">
-      <span className="text-muted">{label}</span>
+    <div className="flex min-h-14 items-center justify-between gap-4 border-b border-border py-2 last:border-0">
+      <span>{label}</span>
       <div className="flex items-center gap-2">{children}</div>
     </div>
   )
@@ -33,14 +33,14 @@ function Segmented<T extends string>({
   onChange: (v: T) => void
 }) {
   return (
-    <div role="radiogroup" className="flex rounded-[8px] border border-border p-0.5">
+    <div role="radiogroup" className="flex rounded-[8px] border border-border border-b-border-strong bg-surface p-0.5">
       {options.map((o) => (
         <button
           key={o.value}
           role="radio"
           aria-checked={value === o.value}
           onClick={() => onChange(o.value)}
-          className={`h-7 rounded-[6px] px-3 text-xs transition-colors ${value === o.value ? 'bg-primary text-white' : 'text-muted hover:text-text'}`}
+          className={`h-7 rounded-[6px] px-3 text-xs transition-colors ${value === o.value ? 'bg-primary text-on-primary' : 'text-muted hover:text-text'}`}
         >
           {o.label}
         </button>
@@ -72,11 +72,11 @@ export function Settings() {
   }
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6 px-8 py-6">
-      <h1 className="text-2xl font-semibold">{t('nav.settings')}</h1>
+    <div className="mx-auto max-w-3xl space-y-6 px-8 py-7">
+      <h1 className="text-[26px] font-semibold">{t('nav.settings')}</h1>
 
       <section>
-        <h2 className="mb-2 text-lg font-semibold">{t('settings.account')}</h2>
+        <h2 className="mb-2 text-[15px] font-semibold">{t('settings.account')}</h2>
         <Card>
           <Row label={t('settings.phone')}>{me.data?.phone ?? '—'}</Row>
           <Row label={t('settings.plan')}>
@@ -104,7 +104,7 @@ export function Settings() {
       </section>
 
       <section>
-        <h2 className="mb-2 text-lg font-semibold">{t('settings.appearance')}</h2>
+        <h2 className="mb-2 text-[15px] font-semibold">{t('settings.appearance')}</h2>
         <Card>
           <Row label={t('settings.theme')}>
             <Segmented<Theme>

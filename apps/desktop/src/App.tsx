@@ -2,8 +2,12 @@ import { Navigate, Route, Routes, useLocation } from 'react-router'
 import { AppShell } from './components/AppShell'
 import { useSession } from './lib/session'
 import { Login } from './pages/Login'
-import { Jobs, Memory, Resume, Sources, Today, Tracker } from './pages/Placeholders'
+import { Jobs } from './pages/Jobs'
+import { Memory } from './pages/Memory'
+import { Resume, Sources } from './pages/Placeholders'
 import { Settings } from './pages/Settings'
+import { Today } from './pages/Today'
+import { Tracker } from './pages/Tracker'
 
 function RequireAuth({ children }: { children: React.ReactNode }) {
   const loggedIn = useSession((s) => !!s.refreshToken)
